@@ -1,0 +1,138 @@
+EMMA: Good morning, and welcome to the Daily Treasury Brief. It's Monday, the thirtieth of November, the last day of the month. I'm Emma.
+MICHAEL: And I'm Michael. Good morning.
+EMMA: Three big things to start the week. US Treasuries sold off on Friday, giving back part of their recent rally. The FT says political meddling around Nvidia is starting to cost US stocks, after already taking some of the gloss off the dollar and Treasuries. And the week ends with the US jobs report on Friday, which could set the tone for the Fed.
+MICHAEL: Plus another big bank app outage, this time on pay day, and month-end housekeeping for the treasury team.
+EMMA: Let's start with the watchlist. J-P Morgan and Barclays.
+MICHAEL: Bloomberg reports J-P Morgan and Barclays left the failed COP climate talks eyeing what they call significant opportunities.
+EMMA: So the talks failed, but the banks still see business in the energy transition.
+MICHAEL: That's the read. My analysis: both are relationship banks for Carrier, and both are positioning to finance the transition. For an HVAC company with efficiency products, that could mean more offers of sustainability-linked financing, whether that's loans, bonds or supply chain programmes with sustainability features.
+EMMA: Is that worth pursuing?
+MICHAEL: It can be. Sustainability-linked facilities sometimes carry a small pricing benefit if targets are met. But they also come with reporting obligations, so the team needs to be confident the targets are measurable and achievable.
+EMMA: And there's a related appointment. Banking Dive reports Amalgamated Bank has hired Sean Wright, who was Morgan Stanley's global head of climate transition, to lead its climate and sustainable finance strategy. The bank has a twenty forty-five net-zero target.
+MICHAEL: Banks are building up climate finance teams, even as the global talks stall.
+EMMA: H-S-B-C next. The South China Morning Post reports police removed a card-reading device and a mini camera from an H-S-B-C cash machine, and are hunting two suspects who planted it.
+MICHAEL: Retail fraud, not a corporate issue.
+EMMA: Right. But it's a reminder for any company with corporate cards and travelling staff. Card controls, spending limits and fast reporting of suspicious transactions all matter.
+MICHAEL: Nothing material on Carrier or the peers today.
+EMMA: Rates and F-X.
+MICHAEL: Treasuries sold off on Friday. The two-year rose eight basis points to four point six nine percent. The ten-year rose nine basis points to four point nine four percent.
+EMMA: So the rally paused.
+MICHAEL: It did. Over the week, the two-year is now up six basis points and the ten-year up two. So a lot of the earlier fall has been given back.
+EMMA: What does that mean for funding?
+MICHAEL: My analysis: if there was a plan to lock in term funding while yields were lower, the window has narrowed a little. It hasn't closed. The ten-year is still below five percent. But it's a reminder that rallies can reverse quickly, and that decisions are better made with a clear plan than by waiting for the perfect level.
+EMMA: And overnight rates?
+MICHAEL: SOFR is three point nine five percent, up five basis points on the week. Effective Fed funds is three point eight eight. The euro short-term rate is two point four four five percent, and SONIA three point nine eight five five percent.
+EMMA: Currencies. The peso recovered a little.
+MICHAEL: Yes. Dollar-Mexican peso fell about eight tenths of a percent to nineteen point five one. But over the week, the peso is still down about two and a third percent against the dollar.
+EMMA: So a partial bounce.
+MICHAEL: A partial bounce. My analysis: if hedges were added at weaker levels last week, this bounce makes them look slightly less good on paper. But the point of hedging is certainty, not timing the bottom.
+EMMA: The euro and sterling.
+MICHAEL: Euro-dollar is at one point oh nine five seven, down a little on the day. Sterling-dollar rose about a seventh of a percent to one point three one two two. And euro-sterling fell about a third of a percent to nought point eight three five, so sterling firmed against the euro.
+EMMA: Yen and renminbi.
+MICHAEL: Dollar-yen rose about a fifth of a percent to one hundred and fifty-nine point five four, up a bit over half a percent on the week. Dollar-renminbi eased to six point six five four four, down about a third of a percent on the week, so a firmer renminbi.
+EMMA: And the Bank of Japan.
+MICHAEL: Governor Ueda was scheduled to speak at five past one this morning, Dublin time. We don't have his comments in our inputs, so check what he said before trading yen.
+EMMA: Big stories. Let's start with politics and markets.
+MICHAEL: The FT has a piece arguing that Trump's Nvidia intervention has a cost for US stocks. It says political meddling has already rubbed some of the gloss off the dollar and US Treasuries, and now it's hitting equities.
+EMMA: That's a significant argument.
+MICHAEL: It is. The idea is that when politics intervenes in markets or companies in unpredictable ways, investors demand a premium for holding those assets. That premium shows up as weaker prices or higher yields.
+EMMA: And there's a Fed angle.
+MICHAEL: There is. CNBC's Liesman writes that the Nvidia whiplash tests Fed Chairman Kevin Warsh's push to read market signals. The extreme market swings and the drama around Nvidia have highlighted the dilemma facing the Fed chairman.
+EMMA: So what does it mean for Carrier's treasury?
+MICHAEL: My analysis: if there's a political risk premium building on US assets, it's an argument for thinking carefully about where surplus cash and hedges sit. Most US companies naturally default to the dollar. That's usually right, but it's worth making sure the cash and investment policy has some diversification by currency, counterparty and instrument, rather than assuming all dollar assets are equally safe.
+EMMA: And it affects the dollar outlook for hedging too.
+MICHAEL: It can. If the dollar loses some of its safe-haven status, the usual pattern of the dollar strengthening in a sell-off might not hold as reliably. That matters when deciding how much to hedge European earnings.
+EMMA: Second big story. The stock market correction.
+MICHAEL: CNBC reports the November sell-off has pushed the S-and-P five hundred into a correction. But CNBC notes history shows a correction doesn't always lead to a bear market, or to a recession.
+EMMA: And the latest swing was upward.
+MICHAEL: Yes. The FT reports US tech stocks rose in the latest swing, as the A-I trade has been eclipsed by wild moves in a market struggling to price future earnings. And the FT reports tech stocks climbed in Asia as South Korea readied a fifteen billion dollar backstop fund, after a rebound in US shares on Friday.
+EMMA: So volatility in both directions.
+MICHAEL: Exactly. My analysis: for a treasury team, equity volatility matters because it can spill into credit markets. When equities swing, credit spreads can widen, and that affects the cost of issuing bonds or commercial paper. Keeping funding plans flexible, with backup lines in place and not too much maturing at once, is the right posture.
+EMMA: And there's a pension angle too, if Carrier has defined benefit schemes.
+MICHAEL: Good point. Equity swings affect pension asset values, which can affect funding requirements. That's usually a conversation for the pensions team, but treasury often provides the cash.
+EMMA: Third big story. Another bank outage.
+MICHAEL: Finextra reports Lloyds Bank customers were hit by another app outage, leaving thousands unable to access their accounts on pay day.
+EMMA: On pay day is the worst possible timing.
+MICHAEL: It is. And this keeps happening. We've seen outages at several big banks in recent weeks. My analysis: for a corporate, the lesson is to make sure payroll and critical supplier runs have a fallback. If the main bank's channel fails on a critical day, can payments go through a second bank? Is there a manual process people know how to use?
+EMMA: And timing matters.
+MICHAEL: Yes. Sending payroll files a day early, where possible, gives a buffer if something goes wrong. It's a simple step that can save a lot of stress.
+EMMA: And there's a cyber angle in the news too.
+MICHAEL: There is. The FT asks whether A-I can crack encryption, as new models' advancing capabilities raise concerns about data leaks in banking and commerce. And Finextra reports Binance withdrawals are back online after the six point three billion dollar loss in last month's cyberattack.
+EMMA: Fourth big story. US housing.
+MICHAEL: Fortune reports Zillow says US mortgage rates will stay above seven percent until at least mid-twenty twenty-seven.
+EMMA: Why does that matter for Carrier?
+MICHAEL: My analysis: high mortgage rates weigh on housing turnover and new building. When fewer homes are bought and sold, and fewer new homes are built, there's less demand for new HVAC systems and replacements tied to home sales. So it's a headwind for the residential side.
+EMMA: Is there an offset?
+MICHAEL: Possibly. When people stay in their homes longer, some choose to upgrade rather than move. That can support replacement demand. But the net effect is worth stress-testing in the twenty twenty-seven plan.
+EMMA: And in the UK?
+MICHAEL: The FT reports UK housebuilders have embarked on a share buyback spree, after the sector was hit hard by economic uncertainty, higher interest rates and lower consumer confidence.
+EMMA: Buybacks rather than building.
+MICHAEL: That's one reading. When builders return cash instead of building more, it suggests they don't see strong demand ahead.
+EMMA: Before the quick round, I want to go back to the peso, because it's been the story of the month for anyone with Mexican operations.
+MICHAEL: Go on.
+EMMA: Over the past couple of weeks the peso has moved several percent against the dollar, and it's been one of the biggest moves among the currencies Carrier cares about. So a few questions for the team. How much of next year's Mexican cost base is already hedged? At what average rate? And did the hedging policy give the team enough flexibility to act when the peso weakened?
+MICHAEL: That last one is important. Policies often set hedge ratios by tenor, say a certain percentage for the next twelve months, and less further out. When the currency moves sharply in your favour, the policy may or may not let you add cover beyond those bands.
+EMMA: Exactly. If the team wanted to add more and couldn't, that's useful feedback for the next policy review. And if they could but didn't, it's worth understanding why.
+MICHAEL: And there's the budget angle. If the twenty twenty-seven budget rate for the peso was set a couple of months ago, it may now be quite different from the market. That gap flows straight into the expected dollar cost of Mexican operations.
+EMMA: Which is a conversation for F-P-and-A and treasury together, before the budget is finalised.
+MICHAEL: Right. And the same applies to the euro and sterling, just with smaller moves this month.
+EMMA: Let's do a quick round of treasury, payments and banking.
+MICHAEL: Go.
+EMMA: Payments infrastructure first. Finextra reports Sweden will join the Eurosystem's T2 real-time gross settlement system, after the E-C-B struck a deal with the Riksbank.
+MICHAEL: Relevant if Carrier has Swedish entities or Swedish krona flows.
+EMMA: Indeed. Deutsche Börse has received unconditional merger clearance from the European Commission for its acquisition of Allfunds. And B-B-V-A is modernising its banking platform with Finastra across thirteen international offices of its corporate and investment bank.
+MICHAEL: Agentic payments.
+EMMA: TrueLayer, working with Lloyds, completed an agentic Pay by Bank payment at Papa John's in the UK. That's an A-I agent initiating a bank payment, not a card payment.
+MICHAEL: That's a real-world example of where things are heading.
+EMMA: It is. And a Finextra piece on agentic commerce argues trust is the new foundation for payments in Europe. Another community piece asks whether A-I assistants are a threat or an opportunity for banks.
+MICHAEL: Fintech.
+EMMA: Briqs, a start-up founded by former Adyen staff, has raised one and a half million euros to let payment companies offer financing under their own brand. Paysafe has partnered with The5ers, a funded trading company. And Intermex is suing Western Union to enforce the terms of their five hundred million dollar merger agreement.
+MICHAEL: And competition in UK banking.
+EMMA: The FT argues it's not fintechs but Victorian building societies that are driving UK competition, and that challengers have found it hard to catch up with banks established generations ago.
+MICHAEL: The E-C-B.
+EMMA: The Wall Street Journal reports the E-C-B saw the need for another rate hike unless the inflation outlook improved significantly. The E-C-B published its latest consumer expectations survey. And the FT says the new E-C-B team could quickly be tested. Vujčić also gave an interview to Kurier.
+MICHAEL: For the Dublin team, the message is unchanged. Euro rates are likely heading higher.
+EMMA: Agreed.
+MICHAEL: Okay. Strategy corner.
+EMMA: Over to you.
+MICHAEL: Let's start with an H-B-R piece that I think every finance team should read. New research shows generative A-I is giving superstar companies an even bigger edge. Big firms' A-I-ready workforces, data expertise and operational know-how have further widened the gap between them and their competitors.
+EMMA: So the rich get richer, in A-I terms.
+MICHAEL: That's the finding. My analysis: for treasury and F-P-and-A, the competitive advantage comes from data. If cash forecasts depend on spreadsheets stitched together from different systems, A-I can't help much. If the data is clean and joined up, A-I can improve forecasting, working capital analysis and risk management.
+EMMA: So the first step is fixing the data.
+MICHAEL: Exactly. And H-B-R's list of its most popular articles in November includes one on what it calls the human-in-the-loop fallacy, which fits the same theme.
+EMMA: And A-I and jobs.
+MICHAEL: Finextra reports, citing Bloomberg, that SAP may cut ten thousand jobs to make room for A-I. And the FT reports A-I disruption is prompting US law firms to delay private equity deals, as investors seek assurance that firms will adapt, with new billing practices.
+EMMA: Europe's industry.
+MICHAEL: Il Sole twenty-four Ore reports the value of European cars is plummeting despite tariffs and subsidies. The FT reports the E-U is weighing tighter export controls to stop battery waste going to China. The so-called black mass contains key minerals, which are often processed abroad and the metals re-exported to Europe.
+EMMA: That's a supply chain sovereignty story.
+MICHAEL: It is. Critical minerals are becoming a policy priority. For any manufacturer that uses batteries or electronics, it's worth watching.
+EMMA: Energy.
+MICHAEL: The FT reports European petrol prices are near the lows seen during the Iran war, as refineries crank up production, are well stocked with crude, and margins remain attractive. And ninety-two Labour MPs have called for the Rosebank oilfield to be rejected, saying approval would permanently damage the UK's climate credentials.
+EMMA: And US agriculture.
+MICHAEL: The FT reports US corn farmers are pushing for year-round sales of E fifteen fuel, an ethanol blend, as a lifeline, which is annoying oil refiners. Farmers are struggling to cover input costs.
+EMMA: And a couple of others.
+MICHAEL: The FT reports China is widening its lead in clinical trials as the West falls behind, with European drugmakers warning the continent risks losing out on medical innovation. And there's a colourful one: author Margaret Atwood is taking on trading titan Donald Wilson over a plan for a radio tower to speed up data transmission, which she says threatens a key migratory habitat on a Canadian island.
+EMMA: High-frequency trading meets birdwatching.
+MICHAEL: Exactly. And Fortune has published Fastenal's earnings call transcript, though we don't have the details in our inputs.
+EMMA: Before the calendar, it's month end today. Michael, what should be on the treasury checklist?
+MICHAEL: Three things. First, revaluation. Currencies have moved a lot this month, especially the peso. Intercompany balances and loans in foreign currencies will be revalued, so the controllers should know which positions are hedged and which aren't.
+EMMA: Second?
+MICHAEL: Cash positioning. Month end often brings large receipts and payments. Make sure cash is where it needs to be, and that any surplus is swept or invested.
+EMMA: And third?
+MICHAEL: Year-end planning. December is a short month in practice, with holidays and lower liquidity. If there's commercial paper maturing around year end, or funding to put in place, it's better to do it early in December than late.
+EMMA: Good list. Let's do the calendar.
+MICHAEL: Today, the Bank of Japan's Governor Ueda was due to speak at five past one this morning, Dublin time. Later this week, the big one is Friday at half past one, Dublin time: the US jobs report.
+EMMA: The numbers?
+MICHAEL: Non-farm payrolls are forecast at ninety-two thousand, down from one hundred and sixty-five thousand last time. The unemployment rate is forecast at four point one percent, unchanged. And average hourly earnings are forecast to rise point three percent, after point four.
+EMMA: And the FT has a preview.
+MICHAEL: It does, asking whether US jobs data will ease calls for higher interest rates. My analysis: a weak jobs number could pull Treasury yields lower and soften the dollar, as markets question how far the Fed can go. A strong number would back the hawks.
+EMMA: And what would the jobs number mean for Carrier specifically?
+MICHAEL: Two things, as analysis. On rates, a weak number might pull term yields lower again, which could reopen the window for term funding that narrowed on Friday. On the dollar, a weaker dollar would help the translated value of European earnings, after a month in which the euro and sterling have been under pressure.
+EMMA: So it's worth having funding and hedging decisions teed up before Friday, so the team can act on the outcome rather than scrambling.
+MICHAEL: Exactly. Know in advance what you'd do if the number is weak, and what you'd do if it's strong. Then Friday afternoon is about execution, not debate.
+EMMA: Let's close with the question for the office.
+MICHAEL: Go on.
+EMMA: It's month end, markets are swinging, and another big bank has had an outage on pay day. So here's the Monday question. If our main bank's channels went down tomorrow, which payments would we absolutely need to make, and how would we make them?
+MICHAEL: A simple question with a lot behind it. And it's much better to answer it calmly at the start of December than in the middle of a year-end payment run, when everyone is stretched and the banks are short-staffed.
+EMMA: That's it for today. Thanks for listening.
+MICHAEL: See you tomorrow.
