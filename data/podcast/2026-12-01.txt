@@ -1,0 +1,146 @@
+EMMA: Good morning, and welcome to the Daily Treasury Brief. It's Tuesday, the first of December. I'm Emma.
+MICHAEL: And I'm Michael. Good morning, and welcome to the last month of the year.
+EMMA: Three big things today. Futures traders now see a one hundred percent chance that the Fed hikes on the ninth of December. Ghana has limited bank withdrawals after so-called agent swarm cyber attacks, which shows how cyber risk can turn into liquidity risk. And the dollar strengthened again, pushing euro-dollar down to one point oh eight nine.
+MICHAEL: Plus several items on our relationship banks, including a cyber incident at Barclays and a first-of-its-kind trade finance deal from H-S-B-C.
+EMMA: Let's start with the watchlist. Barclays first.
+MICHAEL: Banking Dive's weekly round-up says FinCEN, StanChart and Barclays all saw cyber incidents. It says Treasury's suspicious activity unit took some systems offline while investigating an incident, one bank's crypto unit saw a breach, and two exposures were disclosed at another lender.
+EMMA: We don't know from that summary exactly which incident applies to which bank, so let's not guess.
+MICHAEL: Right. But Barclays is named, and it's a relationship bank. My analysis: the practical step is to ask the Barclays coverage team whether any corporate channels or client data were affected. And it's a good moment to re-confirm callback controls on any changes to payment instructions, because data exposures tend to be followed by phishing attempts.
+EMMA: H-S-B-C next, and this one is more positive.
+MICHAEL: The South China Morning Post reports H-S-B-C has completed Hong Kong's first warehouse-finance deal. The headline calls it liquid metal.
+EMMA: Explain warehouse finance.
+MICHAEL: In general terms, warehouse finance means lending against inventory held in a warehouse, using the goods as collateral. It's a way to turn stock into working capital.
+EMMA: Why does it matter for Carrier?
+MICHAEL: My analysis: Carrier holds a lot of inventory in its supply chain. If a relationship bank is building inventory-backed financing in Asia, that could become a working capital option for regional inventory. It's worth asking H-S-B-C how the structure works and whether it could apply to finished goods or components held in Asian warehouses.
+EMMA: And there's a less positive H-S-B-C item.
+MICHAEL: Yes. The South China Morning Post reports H-S-B-C has suspended cards as police hunt two suspects over an A-T-M skimming device.
+EMMA: Retail fraud. The bank is acting quickly to protect customers.
+MICHAEL: Right.
+EMMA: J-P Morgan.
+MICHAEL: Bloomberg reports J-P Morgan is channelling ten billion dollars into UK defence as part of a security push.
+EMMA: That's a sizeable commitment.
+MICHAEL: It is. It shows where J-P Morgan's UK balance sheet is going. Not directly relevant to Carrier, but it's a sign of how banks are aligning lending with government priorities. And there are other J-P Morgan items. Bloomberg reports J-P Morgan says ASML's twenty twenty-eight sales could face a ten percent cut under the Match Act. And Bloomberg reports J-P Morgan and Barclays left the failed COP climate talks eyeing significant opportunities.
+EMMA: And Barclays in Asia.
+MICHAEL: Bloomberg reports Barclays is weighing a return to wealth management in Hong Kong after rebuilding in Singapore.
+EMMA: Rates and F-X.
+MICHAEL: Let's start with the front end of the Treasury curve. The two-year Treasury yield rose five basis points to four point seven four percent. Over the week, it's up eleven basis points. The ten-year is steady at four point nine three percent.
+EMMA: So the curve is flattening at the front.
+MICHAEL: It is. That's what you'd expect when markets are pricing a near-certain Fed hike. Short-term rates rise, while long-term rates stay put.
+EMMA: And overnight rates.
+MICHAEL: SOFR is at three point nine eight percent, up six basis points on the week, ahead of the expected hike. Effective Fed funds is three point eight eight. The euro short-term rate is two point four four three percent, and SONIA three point nine eight five seven percent.
+EMMA: Currencies. The dollar strengthened.
+MICHAEL: It did. Euro-dollar fell about six tenths of a percent to one point oh eight nine four. Sterling-dollar fell a similar amount, to one point three oh four eight.
+EMMA: For Carrier, that means another hit to the dollar value of European earnings.
+MICHAEL: Right. My analysis: December is when a lot of year-end conversions happen. If euro or sterling cash is due to be converted to dollars this month, it's worth checking how much is hedged at better levels, and whether the team wants to add cover or wait.
+EMMA: The peso.
+MICHAEL: Dollar-Mexican peso rose almost one percent to nineteen point seven. Over the week, the peso is down about two and a third percent.
+EMMA: So the peso weakened again after last week's bounce.
+MICHAEL: Yes. Mexican costs are cheaper in dollar terms again.
+EMMA: Yen and renminbi.
+MICHAEL: Dollar-yen is at one hundred and fifty-nine point six four. Dollar-renminbi is at six point six five two five, slightly firmer renminbi over the week. And euro-sterling is at nought point eight three four nine.
+EMMA: And gold.
+MICHAEL: Bloomberg reports gold is holding its drop, as rate-hike bets offset a recovery in equities.
+EMMA: Big stories. Let's start with the Fed.
+MICHAEL: CFO Dive reports futures traders put the odds that the Fed will hike its benchmark rate on the ninth of December at one hundred percent.
+EMMA: One hundred percent. That's as certain as markets get.
+MICHAEL: It is. And CFO Dive quotes Brookings Institution senior fellow Robin Brooks saying, quote, if the Fed really wants to slow underlying inflation, recession is unavoidable.
+EMMA: That's a stark view.
+MICHAEL: It is. And Barron's December outlook says Wall Street is weighing Fed rate hikes against A-I turmoil.
+EMMA: So what does a near-certain December hike mean for Carrier's treasury?
+MICHAEL: My analysis: plan for higher SOFR from mid-December. That affects commercial paper rolled after the meeting, revolver drawings, floating-rate notes and intercompany loans priced off SOFR. It's worth running the numbers now, so the forecast reflects the higher rate from the right date.
+EMMA: And on the cash side?
+MICHAEL: Dollar money market fund yields and deposit rates should rise after the hike. If you have surplus dollar cash, keeping it short through the meeting lets you capture the higher rate.
+EMMA: And the recession warning?
+MICHAEL: That's the other side. If Brooks is right, the Fed might hike into a slowdown. That would argue for some longer-dated protection too, because long-term yields usually fall in a recession. So a mix of short and long, rather than all short, could make sense for the investment portfolio.
+EMMA: And there's a more bullish view out there.
+MICHAEL: There is. CNBC reports Bill Ackman sees a bull run to end twenty twenty-six, and Fortune says the correction is over and the next leg of the bull market is beginning. The FT reports US tech stocks rose at the end of a bruising month.
+EMMA: Markets disagree, in other words.
+MICHAEL: Very much.
+EMMA: Second big story. Europe.
+MICHAEL: Bloomberg reports German inflation has slowed but stays well above the E-C-B's two percent target.
+EMMA: So the E-C-B isn't going to ease.
+MICHAEL: That's the implication. My analysis: keep euro surplus cash on short tenors and budget for steady to higher euro funding costs. And E-C-B President Lagarde appeared before the European Parliament's economic and monetary affairs committee, while board member Piero Cipollone gave an interview to The Asian Banker.
+EMMA: For the Dublin team, the picture is consistent. Higher rates on both sides of the Atlantic, and a strong dollar.
+MICHAEL: Exactly.
+EMMA: Third big story. Cyber attacks becoming liquidity events.
+MICHAEL: Finextra reports the Bank of Ghana has put a temporary limit on how much money customers can withdraw from bank accounts and mobile wallets, in response to what it describes as agent swarm cyber attacks on local financial institutions over the weekend.
+EMMA: Agent swarm, meaning A-I agents attacking in large numbers.
+MICHAEL: That's what the term suggests, though we don't have technical details in our inputs. And the FT has a big piece on how A-I became the biggest threat to global finance, saying the technology could cause bank runs, market meltdowns and major security breaches, and asking whether regulators need to do more.
+EMMA: And there's a private equity angle.
+MICHAEL: Yes. The FT reports Bain Capital managing partner David Gross warns A-I hacking is pushing up costs for companies, while also saying the technology has helped expand potential buyout targets for private equity.
+EMMA: So why does this matter for Carrier's treasury team?
+MICHAEL: My analysis: the Ghana example shows that a cyber attack on banks can quickly become a liquidity problem, with withdrawals limited and cash trapped. For a multinational, the lesson is diversification. Spread cash across several banks and countries, make sure no single bank holds too much, and have more than one payment channel available.
+EMMA: And make sure the team knows what to do if access to a bank is suddenly limited.
+MICHAEL: Exactly. A playbook for a bank outage or restriction, tested in advance, is worth a lot.
+EMMA: And there's a sanctions-related bank failure too.
+MICHAEL: Yes. The FT reports the UK arm of Iran's Bank Sepah has collapsed after being hit by sanctions, and the Bank of England has issued a statement. And separately, Banking Dive reports First Citizens has acquired the assets of a failed Indiana bank, United Fidelity Bank, which it describes as the biggest bank failure since twenty twenty-four, and the seventh this year.
+EMMA: Seven bank failures this year. Counterparty discipline matters.
+MICHAEL: It does.
+EMMA: Fourth big story. Technology export controls and trade.
+MICHAEL: CNBC reports China is restricting exports of humanoid robots and the underlying technology. The controls focus on the most powerful robots, and are China's latest measures to stop its technology going overseas.
+EMMA: Why does that matter for a manufacturer?
+MICHAEL: My analysis: many factories are planning automation investments. If some of that equipment or technology comes from China, tighter export controls could affect availability, cost or timing. It's worth checking whether any automation projects rely on Chinese equipment.
+EMMA: And there's some good news on tariffs.
+MICHAEL: A little. The FT reports France's trade minister, Nicolas Forissier, says the US is ready to lower its ten percent tariff on champagne, and that Washington is starting to move. And a Washington Post opinion piece argues Democrats should end Trump's tariffs.
+EMMA: And Payments Dive on credit cards.
+MICHAEL: Yes. Payments Dive reports President Trump and Democrats are targeting credit cards. The president and Congress could agree on measures affecting interest rates and swipe fees.
+EMMA: Before the quick round, let's join up the rates and currency picture, because December decisions depend on it.
+MICHAEL: Go on.
+EMMA: We have a near-certain Fed hike, the E-C-B unlikely to ease, a dollar that strengthened again yesterday, and a peso that keeps sliding. For a US multinational with big European and Mexican operations, those all land in the same place: the year-end cash and currency plan.
+MICHAEL: So what would you look at first?
+EMMA: Three things. First, year-end conversions. Many companies repatriate or convert foreign cash in December. With the dollar strong, each euro or pound converts into fewer dollars. If conversions aren't urgent, it's worth asking whether to hold some foreign cash in local currency for now, or to convert gradually.
+MICHAEL: Second?
+EMMA: Intercompany funding. With SOFR about to rise, entities that borrow intercompany in dollars will pay more. If some of those entities have local currency surpluses, it might be cheaper to fund them locally. That's a question for the netting and in-house bank team.
+MICHAEL: And third?
+EMMA: Hedge ratios for twenty twenty-seven. If the budget is being finalised this month, the hedge programme for next year should match it. A stronger dollar and a weaker peso both change the economics, so the hedge ratios, tenors and budget rates need to line up.
+MICHAEL: That's a very practical way to frame December.
+EMMA: Let's do a quick round of treasury, payments and banking.
+MICHAEL: Go.
+EMMA: Third-party risk. Payments Dive reports several payments industry groups are bringing fintechs and banks together to simplify the process of vetting and accessing third parties. That's relevant for any treasury that onboards payment vendors.
+MICHAEL: B2B payments.
+EMMA: Verto, a B2B global payments platform, has secured a payments institution licence in Malta. And Visa and Rally have formed a long-term collaboration to bring Rally's Visa fuel and business expense cards to more businesses across Europe and the UK.
+MICHAEL: Fleet and expense cards matter for companies with service technicians on the road.
+EMMA: They do. That's very relevant for an HVAC company with large service fleets. Next, credit. Euronet has partnered with Upgrade on revolving credit programmes.
+MICHAEL: Crypto and custody.
+EMMA: Deutsche Bank has chosen Elliptic for on-chain risk monitoring in its digital asset custody service. And a Finextra community piece looks at bank crypto custody growing in the E-U under MiCA.
+MICHAEL: A-I in finance.
+EMMA: Amazon Web Services has launched a financial services catalogue for its Quick A-I workspace, with pre-built plugins, agents and connectors. And a Finextra community piece asks who governs the agreement when A-I agents initiate payments and get it wrong.
+MICHAEL: A very good question for treasury.
+EMMA: It is. And Payments Dive argues that when A-I agents shop, the payment moment still belongs to the customer. Another piece says card-not-present fraud is evolving as A-I gives old tactics new power.
+MICHAEL: Fintech funding.
+EMMA: U-A-E fintech Ziina has raised fifty-two million dollars in a Series B. A-I investing start-up Supertake has raised twenty million dollars. And Briqs has raised one and a half million euros to let payment companies offer financing under their own brands.
+MICHAEL: Bank leadership and regulation.
+EMMA: CFO Dive reports NatWest has hired former BBVA C-F-O Luisa Gomez-Bravo to succeed retiring C-F-O Katie Murray. The O-C-C has terminated a consent order with U-S-A-A. And the FT says Deutsche Bank's chief executive, Christian Sewing, shouldn't rest easy, because recent revelations point to a toxic legacy and new risks.
+MICHAEL: Okay. Strategy corner.
+EMMA: Over to you.
+MICHAEL: Let's start with a metric. CFO Dive argues R-O-I-C, return on invested capital, is the critical performance metric that most E-R-P systems still don't report. It says four metrics the E-R-P doesn't see can reveal where cash is tied up and how to improve R-O-I-C.
+EMMA: That's directly relevant to F-P-and-A.
+MICHAEL: It is. My analysis: with funding costs rising, every dollar tied up in inventory or receivables costs more. If systems can show return on invested capital by business, plant and customer, management can see where cash is earning its keep and where it isn't. That's the foundation for good working capital and capex decisions.
+EMMA: And a related one on procurement.
+MICHAEL: Yes. CFO Dive has a piece on using pricing intelligence to see vendor prices in perspective and find savings in purchases and quotes. And H-B-R has a guide to negotiating when an A-I supplier wants your data, based on an analysis of twenty-eight companies' agreements.
+EMMA: That one matters for treasury tech contracts too.
+MICHAEL: Very much. Treasury data, bank balances and payment flows are sensitive. Any A-I vendor contract needs clear limits on how that data can be used.
+EMMA: M-and-A.
+MICHAEL: Manufacturing Dive reports Clariant will buy US specialty chemicals maker Ashland for four point seven billion dollars, while carving out its adsorbents business to focus on consumer-related markets like pharmaceuticals and cosmetics. And Airbus will sell its US space unit to Cerberus Capital Management.
+EMMA: Portfolio reshaping again.
+MICHAEL: Yes. And on defence finance, the FT reports Healey has vowed to use a new European defence bank to fund Britain's armed forces, describing it as a way to fund a big increase in military spending while maintaining sustainable public finances.
+EMMA: Energy.
+MICHAEL: The FT reports Eni will build the world's largest floating L-N-G project, in Argentina, which could generate about ten billion dollars a year in export revenue over two decades. And the FT reports a long-awaited gas boom is taking shape in the Mediterranean, though other offshore developments still face obstacles. European petrol prices are near their Iran war lows as refineries ramp up production.
+EMMA: And Iran.
+MICHAEL: The FT reports Iran's currency has fallen to a record low, past three million rials to the dollar, as a US blockade pushes economic pain to historic levels. And the gold industry is calling for a crackdown on a ninety billion dollar illicit trade, citing money laundering, sanctions evasion and fraud.
+EMMA: And leadership.
+MICHAEL: H-B-R argues that most C-E-Os joining the board when they step down is a mistake, using Tim Cook's decision to stay on at Apple, and the challenge for John Ternus, as an example. And CFO Dive reports Qualcomm has granted its C-E-O and C-F-O a combined sixty-five million dollars in incentive awards, tied to stock price targets.
+EMMA: And a quick one on Argentina.
+MICHAEL: The New York Times reports Chinese car brands are shaking up Argentina, with consumers saying cars are cheaper now. Another example of Chinese manufacturers expanding into new markets.
+EMMA: Let's do the calendar.
+MICHAEL: Nothing high-impact on our calendar today. The big release this week is Friday at half past one Dublin time, the US jobs report. Non-farm payrolls are forecast at ninety-four thousand, down from one hundred and sixty-five thousand. Unemployment is forecast at four point one percent, unchanged. And average hourly earnings are forecast to rise point three percent, after point four.
+EMMA: And the Fed meeting on the ninth.
+MICHAEL: Right. With a hike priced at one hundred percent, Friday's jobs data is the last big test before the meeting. A weak number won't stop the hike, but it could shape expectations for what comes after.
+EMMA: And for the treasury team, December is year-end month.
+MICHAEL: Exactly. Year-end funding, commercial paper maturities around the turn of the year, and where surplus cash sits over the holidays should all be decided early in the month.
+EMMA: Let's close with the question for the office.
+MICHAEL: Go on.
+EMMA: A Fed hike looks certain, cyber attacks are restricting bank withdrawals in Ghana, and seven US banks have failed this year. So here's the question for the first day of December. If one of our banks suddenly limited withdrawals or payments over the year-end period, how much of our cash would be trapped, and how quickly could we move the rest?
+MICHAEL: A good one to answer before the holidays. And if the answer is uncomfortable, December is still early enough to move some balances and open a backup channel before the year-end rush.
+EMMA: That's it for today. Thanks for listening.
+MICHAEL: See you tomorrow.
