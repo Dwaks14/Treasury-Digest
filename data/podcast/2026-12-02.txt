@@ -1,0 +1,132 @@
+EMMA: Good morning, and welcome to the Daily Treasury Brief. It's Wednesday, the second of December. I'm Emma.
+MICHAEL: And I'm Michael. Good morning.
+EMMA: Three big things today. Carrier's board has raised the quarterly dividend. Euro area inflation has eased, but not enough to stop a December rate hike from the E-C-B. And the Fed has opened its FedNow instant payment system to intermediaries, while US borrowing costs jumped to a two-week high.
+MICHAEL: Plus warnings from the top of UK banking about A-I, quantum computing and encryption. And the passing of Warren Buffett, at ninety-six.
+EMMA: Let's start with the watchlist, and with Carrier itself.
+MICHAEL: A Carrier press release says its board of directors has announced an increase in the quarterly dividend to twenty-five cents per share.
+EMMA: Good news for shareholders.
+MICHAEL: It is. And it signals confidence in cash generation. My analysis: for the treasury team, a higher dividend means a higher recurring cash call every quarter. That needs to be built into the cash forecast and the liquidity plan.
+EMMA: And with rates rising, timing matters.
+MICHAEL: Exactly. If dividend payments are funded partly from commercial paper or short-term borrowing at certain points in the year, the cost of that funding is going up as SOFR rises. It's worth checking that the liquidity buffer around dividend dates is sized for the new payout.
+EMMA: And for F-P-and-A?
+MICHAEL: Capital allocation. A higher dividend is a commitment. Markets tend to see dividend cuts as a negative signal, so the board will want confidence it can sustain the new level through a cycle. That makes the twenty twenty-seven cash flow plan, and the stress cases, even more important.
+EMMA: Next, J-P Morgan.
+MICHAEL: Bloomberg reports J-P Morgan is channelling ten billion dollars into UK defence as part of a security push. It shows where the bank is putting its UK balance sheet. No direct impact on Carrier's coverage.
+EMMA: And several other J-P Morgan items.
+MICHAEL: Yes. Reuters reports J-P Morgan expects Anthropic to join the Nasdaq one hundred in the annual reshuffle. CNBC has J-P Morgan's stock picks going into twenty twenty-seven. And CNBC and the FT carry Jamie Dimon's comments on the death of Warren Buffett, with industry titans from Dimon to Bill Gates remembering him.
+EMMA: Barclays.
+MICHAEL: Bloomberg reports Barclays is weighing a return to wealth management in Hong Kong, after rebuilding in Singapore. A wealth strategy story, not corporate banking.
+EMMA: Rates and F-X.
+MICHAEL: A note first: today's market snapshot doesn't include Treasury yields. But the FT reports US borrowing costs rose to their highest level in two weeks, with the two-year Treasury yield jumping zero point one one percentage points after a data release.
+EMMA: Eleven basis points in a day on the two-year.
+MICHAEL: Yes. And CFO Dive reports job openings exceeded forecasts, countering fears of what it calls an A-I jobs apocalypse. Bill Adams, chief US economist at Fifth Third Commercial Bank, says employers are looking for workers who can use A-I to solve bread-and-butter business problems.
+EMMA: So a stronger labour market supports the case for a Fed hike.
+MICHAEL: Right. And overnight dollar funding is already moving. SOFR rose five basis points to four point oh three percent, up eleven basis points on the week. Effective Fed funds is three point eight nine percent, up one.
+EMMA: SOFR above four percent for the first time in a while.
+MICHAEL: That's what the snapshot shows. My analysis: the market is pricing the hike before it happens. For any floating-rate borrowing or commercial paper rolling now, costs are already higher. If there's dollar funding to lock in before the meeting, sooner is likely better than later.
+EMMA: And Europe and the UK.
+MICHAEL: The euro short-term rate is two point four four five percent, and SONIA three point nine eight five nine percent. Both steady.
+EMMA: Currencies. The dollar steadied.
+MICHAEL: It did. Euro-dollar rose about a tenth of a percent to one point oh nine oh seven. Over the week it's down about half a percent. Sterling-dollar is at one point three oh five six, slightly firmer. Euro-sterling is at nought point eight three five four.
+EMMA: Yen and renminbi.
+MICHAEL: Dollar-yen rose a little to one hundred and fifty-nine point eight seven, up half a percent on the week and edging close to one hundred and sixty. Dollar-renminbi is at six point six six four six.
+EMMA: And the peso.
+MICHAEL: Dollar-Mexican peso fell about six tenths of a percent to nineteen point five eight. Still up about one and a half percent on the week. So a partial recovery for the peso.
+EMMA: And some interesting bond market views.
+MICHAEL: Yes. Bloomberg reports Bob Michele sees a good-as-it-gets bond market before the Fed hike. And Bloomberg reports traders are placing a big options bet on Fed cuts as soon as late twenty twenty-seven.
+EMMA: So hikes now, cuts later, in the market's view.
+MICHAEL: That's what those options bets suggest. My analysis: if markets expect hikes now and cuts in a year or so, that argues for keeping some flexibility in the funding mix. Locking everything at fixed rates now might mean paying more than necessary if rates fall later.
+EMMA: Big stories. Let's start with the E-C-B.
+MICHAEL: Reuters and CNBC report euro zone inflation has eased, but a December rate hike is still likely. The Irish Independent puts it as euro area inflation slowing, but not enough to stall the next E-C-B rate hike.
+EMMA: So the E-C-B is still on track.
+MICHAEL: Yes. And the FT has a piece on the real challenge for Hernández de Cos at the E-C-B. It says the euro zone's new central bank president has an opportunity to transform the euro. And board member Piero Cipollone gave an interview to The Banker.
+EMMA: For the Dublin team, what's the takeaway?
+MICHAEL: My analysis: keep euro surplus cash on short tenors to capture the December hike, and budget for higher euro borrowing costs into twenty twenty-seven. Any intercompany loans priced off euro benchmarks will cost more for the borrowing entities.
+EMMA: And the new president is a longer-term theme.
+MICHAEL: Right. A new E-C-B president with ambitions for the euro could mean changes in policy style, in the digital euro, and in how the euro's international role is promoted. Worth watching over the next year.
+EMMA: Second big story. FedNow.
+MICHAEL: The Federal Reserve Board has finalised a rule that will let US banks and credit unions use intermediaries to transfer funds through the FedNow service, the Fed's instant payments infrastructure. Bloomberg describes it as the Fed expanding bank and credit union use of the payment network.
+EMMA: Why does that matter for a corporate?
+MICHAEL: My analysis: one of the barriers to instant payments in the US has been that not every bank connects directly. Allowing intermediaries should widen FedNow's reach, particularly among smaller banks and credit unions. For a company like Carrier, that could mean more suppliers and customers reachable by instant payment.
+EMMA: So the practical step?
+MICHAEL: Ask the relationship banks whether they support FedNow for corporate payments, and what the value limits and use cases are. Instant payments could help with urgent supplier payments, intercompany funding and end-of-day liquidity positioning.
+EMMA: And payments are getting more programmable.
+MICHAEL: Yes. Finextra has an interview with Visa's Mathieu Altwegg on how payments are shifting from transactions to programmability, and what that could mean for businesses.
+EMMA: Third big story. Encryption and quantum.
+MICHAEL: Finextra reports the chief executive of the Prudential Regulation Authority, Katharine Braddick, and Lloyds Bank chief executive Charlie Nunn have both sounded the alarm on the threat to encryption from A-I and quantum computing.
+EMMA: And Nunn has a specific warning about timing.
+MICHAEL: Yes. The FT reports Nunn says banks must speed up efforts to protect encryption against the quantum threat. The industry was set to upgrade systems in the twenty-thirties, but he warns that timeframe will need to be brought forward.
+EMMA: And there's a quantum voice from another bank.
+MICHAEL: Banking Dive reports B-M-O's chief A-I and quantum officer says banks should prepare now for a quantum future, and that people are choosing to ignore quantum because the hardware moment hasn't arrived yet, which is a mistake.
+EMMA: So what does it mean for Carrier's treasury?
+MICHAEL: My analysis: payment files, bank connections and treasury systems all rely on encryption. If banks are bringing forward upgrades, corporate clients may need to update their own connections and certificates too. It's worth adding encryption readiness to the review of banks and treasury management system vendors. When are they upgrading, and what will they need from Carrier?
+EMMA: And A-I cyber risk more broadly.
+MICHAEL: Yes. The FT's piece on how A-I became the biggest threat to global finance is in the news again, warning of bank runs, market meltdowns and security breaches. H-B-R says A-I agents are changing cybersecurity risk, because they can discover a company's exposed credentials, vulnerable services or poorly governed automated systems, even when they're pursuing a different target. And Payments Dive warns that agentic fraud is creeping into the holiday season.
+EMMA: Fourth big story. Warren Buffett.
+MICHAEL: The FT and CNBC report Warren Buffett has died, aged ninety-six. The FT says the death of the former Berkshire Hathaway chief and legendary investor marks the end of an era for the conglomerate. CNBC describes him as an affable tycoon and philanthropist who became one of the world's richest and most respected investors.
+EMMA: A huge figure in finance.
+MICHAEL: He was. And the tributes from leaders like Jamie Dimon and Bill Gates show how widely his influence was felt across American business.
+EMMA: Before the quick round, let's pull the rates and currency picture together, because it's December and decisions are coming.
+MICHAEL: Go on.
+EMMA: SOFR is already above four percent and rising, the two-year Treasury jumped eleven basis points, the E-C-B looks set to hike, and the dollar is broadly strong, with euro-dollar down about half a percent on the week. So what should the team be doing this month?
+MICHAEL: I'd split it into funding, cash and currencies. On funding, any commercial paper maturing around year end should be refinanced early, before the Fed meeting if possible, and before year-end liquidity gets thin. Backup lines should be confirmed as available.
+EMMA: On cash?
+MICHAEL: Keep dollar and euro surplus on short tenors through the central bank meetings, so it reprices upwards. But think about whether some longer tenor makes sense too, given those options bets on cuts in late twenty twenty-seven. A ladder gives you both.
+EMMA: And currencies?
+MICHAEL: Year-end conversions of euro and sterling into dollars happen at weaker levels than earlier in the autumn. If they're not urgent, staggering them reduces the risk of converting everything at a bad moment. And the peso has bounced a little, so if there are peso cost hedges still to place, a slightly stronger peso makes them a bit less attractive than last week, but still much better than a month ago.
+EMMA: And the dividend fits into all of that.
+MICHAEL: It does. The new dividend level is a fixed call on cash. Knowing exactly when it falls, and which entity funds it, makes the rest of the plan easier.
+EMMA: Let's do a quick round of treasury, payments and banking.
+MICHAEL: Go.
+EMMA: A-I in business payments. Payments Dive reports Airwallex has created a chief A-I officer post, tasking Lance Co Ting Keh with expanding A-I capabilities across its software products. And CFO Dive has a piece by Sage's chief technology officer, Aaron Harris, arguing that finance's next A-I hurdle is trusted agents, with reliable results, defined boundaries and accountability.
+MICHAEL: Trusted agents is the key phrase for treasury.
+EMMA: It is. Agentic commerce. Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce. And a Finextra piece on building the agentic future offers a blueprint for European banks moving agentic A-I from experiments to business-ready adoption.
+MICHAEL: Stablecoins and digital assets.
+EMMA: Aracore and Bloquo have signed a memorandum to explore stablecoin payments linked to Brazil's Pix system. Uphold has bought Germany's DLT Finance. And a Finextra community piece notes that bitcoin fell twenty-three percent in November while stablecoin payments didn't flinch.
+MICHAEL: F-X trading technology.
+EMMA: Trading Technologies now lets institutional clients trade LMAX Group's F-X, precious metals and digital asset markets through its platform. And Monzo has expanded its multi-currency account, letting personal and business customers hold, convert, send and spend eight foreign currencies.
+MICHAEL: Bank deals and leadership.
+EMMA: The O-C-C approved the EverBank-WaFd deal, the year's third-largest banking tie-up, forty-seven days after receiving the application. A Washington state credit union, Peak Credit Union, is buying an Arizona bank, the twelfth bank acquisition by a credit union announced this year. NatWest's new C-F-O, Luisa Gomez-Bravo, will join in January, with Katie Murray leaving after the full-year results. And A2X Markets has appointed Alasdair Haynes as chairman.
+MICHAEL: Regulation.
+EMMA: The S-E-C has charged three Morgan Stanley entities with security-based swap reporting violations, in a settled case. And Bloomberg reports the return-to-office drive at Europe's banks is narrowing the gap with Wall Street.
+MICHAEL: Fraud.
+EMMA: Veridox has raised six and a half million dollars for an A-I platform to help banks and insurers detect fraud. And the FT says stopping the scam surge needs closer co-operation between banks and social media companies.
+MICHAEL: Okay. Strategy corner.
+EMMA: Over to you.
+MICHAEL: Let's start with energy infrastructure, because it matters for an HVAC company. The FT reports the US has approved a sweeping overhaul of energy infrastructure development. The landmark reforms could unleash billions in investment, though they've divided environmental groups over weakened protections.
+EMMA: What's the HVAC angle?
+MICHAEL: My analysis: faster energy infrastructure development can mean more grid capacity over time. That matters for electrification, including heat pumps, which depend on reliable power. And faster permitting can shorten project timelines for new factories and data centres, which drive HVAC demand.
+EMMA: And there's an HVAC-specific story.
+MICHAEL: Yes. ACHR News says winter could provide new heat pump opportunities. We don't have details in our inputs, but the theme is seasonal demand and the push for heat pumps.
+EMMA: A-I and the workforce.
+MICHAEL: CFO Dive reports a Gartner survey finding seventy percent of companies expect A-I adoption to drive selling, general and administrative headcount reductions next year, with workforce cuts expected to fund bigger A-I budgets in twenty twenty-seven.
+EMMA: That's a big number.
+MICHAEL: It is. For a treasury team, the question is which routine tasks are candidates for A-I, such as cash positioning, reconciliations and payment exceptions, and which controls must stay human. And H-B-R has a sponsored piece on the true cost of A-I and the value needed to justify it.
+EMMA: And skilled trades.
+MICHAEL: Manufacturing Dive reports Nvidia is partnering with colleges and universities to develop training courses for trades such as electricians and maintenance, as it and suppliers including TSMC and Micron build out the chip supply chain. Another piece asks whether manufacturers in sensitive industries are prepared for A-I risks, including data integrity and unpredictability.
+EMMA: Skilled trades are a constraint for HVAC too.
+MICHAEL: Very much. Installers and service technicians are hard to find. Industry-wide training efforts help everyone.
+EMMA: Governance.
+MICHAEL: CFO Dive looks at what Jensen Huang's return as Nvidia chief executive means for corporate governance, with takeaways for succession planning. And H-B-R has a conversation with Nir Halevy arguing hierarchies aren't bad, most just need fixing.
+EMMA: Markets and geopolitics.
+MICHAEL: The FT reports BlackRock has turned bullish on US stocks after the tech sell-off, saying broader adoption of A-I has boosted their appeal. Another FT piece argues equity bears have it wrong and a collapse isn't on the cards. Asian stocks picked up as A-I demand resumed, with South Korea's Kospi rising for a fifth day. And the FT asks, will Kevin Warsh ruin Christmas, wondering whether a Fed rate increase could trigger another market sell-off.
+EMMA: And energy politics.
+MICHAEL: The FT reports Trump's diesel deal with Putin is dead in the water as the last tanker changed course. The plan for Russian imports to ease inflation has fallen flat. And on trade, the South China Morning Post looks at why Chinese electric vehicle makers' push to profit from Canada's low tariffs has hit snags. And CNBC reports China is restricting exports of humanoid robots and the underlying technology.
+EMMA: And Spain.
+MICHAEL: The FT reports business hopes are rising from Spain's political shift, but plans to restrict immigration might affect the growth of the economy.
+EMMA: One more consumer angle before the calendar. MarketWatch asks whether people should try to get a mortgage ahead of the expected Fed hike this month.
+MICHAEL: That's relevant for us, as analysis. Housing activity drives a lot of residential HVAC demand, from new builds to replacements when homes change hands. If higher rates push mortgage costs up further, that could weigh on housing transactions next year, and with them some residential HVAC demand.
+EMMA: Is there an offset?
+MICHAEL: Possibly. Homeowners who stay put sometimes invest in upgrades instead, including more efficient heating and cooling. So the effect on Carrier's residential business may be mixed rather than simply negative. But it's worth reflecting in the twenty twenty-seven demand scenarios.
+EMMA: And on culture, H-B-R has a piece on the ripple effects of gratitude, saying it can catalyse a healthy workplace culture, but only if employees have the time and space to notice it.
+MICHAEL: A nice thought for a busy December.
+EMMA: Let's do the calendar.
+MICHAEL: Nothing high-impact today. The big release is Friday at half past one Dublin time, the US jobs report. Payrolls are forecast at ninety-two thousand, down from one hundred and sixty-five thousand. Unemployment is forecast at four point one percent, and average hourly earnings at point three percent.
+EMMA: And then the Fed meeting next week.
+MICHAEL: Right. After the strong job openings data, a solid payrolls number would reinforce the case for a hike. A weak one wouldn't stop it, but could shape expectations for what comes next.
+EMMA: Let's close with the question for the office.
+MICHAEL: Go on.
+EMMA: Carrier has raised its dividend, SOFR is above four percent and rising, and bank chiefs are warning about encryption. So here's the question. Is our quarterly cash plan, including the new dividend, robust to higher short-term rates and to a bank or payment channel being unavailable on a dividend date?
+MICHAEL: A good question for a Wednesday.
+EMMA: That's it for today. Thanks for listening.
+MICHAEL: See you tomorrow.
