@@ -1,0 +1,124 @@
+EMMA: Good morning, it's Thursday the third of December, and this is your Daily Treasury Brief. Today: markets now expect the Fed to raise rates this month and again early next year, the yen has broken through one hundred and sixty to the dollar, and European power prices have hit a four-year high as the cold sets in.
+MICHAEL: Morning, Emma. A lot of rates news today, with both the Fed and the E-C-B leaning towards hikes. And tomorrow brings a US jobs report that could shake things up.
+EMMA: Let's start with the watchlist as usual. Michael, there's a peer deal.
+MICHAEL: There is. Trane Technologies has completed its acquisition of Cancoil. That's all we have in today's input, just the completion. No price and no detail on the business.
+EMMA: So what's the read for us?
+MICHAEL: It's another bolt-on from a direct competitor. Peers are steadily adding capability through smaller, targeted deals. For Carrier, that's a useful benchmark. If the strategy team is weighing similar tuck-ins, Trane's pace of execution is part of the competitive picture.
+EMMA: And from a treasury angle, every bolt-on a peer closes reminds us to keep our own deal readiness in shape. Cash at hand, committed facilities, and the ability to move funds to wherever a target sits without weeks of paperwork.
+MICHAEL: Agreed. Next is one of your relationship banks.
+EMMA: H-S-B-C has launched a one billion dollar credit line for clean power in Mexico. That tells you something about H-S-B-C's appetite for energy-transition lending in a market where Carrier has operations and peso exposure.
+MICHAEL: Would that matter to us directly?
+EMMA: Possibly. If there are plant energy projects in Mexico, like on-site solar or efficiency upgrades, it's worth asking whether that kind of financing is on the table. More broadly, it shows where H-S-B-C wants to deploy its balance sheet. Banks that want to lend in a sector tend to be more flexible on pricing and structure there.
+MICHAEL: Good point for the next relationship review. H-S-B-C was busy yesterday, in fact. It also rolled out Apple Pay for credit card customers in India. And Hong Kong police arrested a man over a hidden card reader on an H-S-B-C cash machine.
+EMMA: Both are consumer stories and not material for a corporate client. I'll note them and move on.
+MICHAEL: Then J-P Morgan. Senator Warren is questioning J-P Morgan and Citigroup about Venezuela funds.
+EMMA: That's political scrutiny, not a credit question. We have no detail beyond the headline. I wouldn't expect any impact on our banking with J-P Morgan, but compliance stories can widen, so it's worth keeping an eye on.
+MICHAEL: Some other J-P Morgan items. Their economist Hanson is joining Mizuho to lead US economic research. J-P Morgan sees crop prices rising in twenty twenty-seven on weather and war risks. And their chief climate adviser told CNBC that investors are worried about, quote, events they've never seen before.
+EMMA: The crop-price view matters more for food companies than for us, but it does feed into the general inflation picture. Anything on Johnson Controls?
+MICHAEL: Just a people story. The trade group W-H-V-A-C-R has named a Johnson Controls executive as president-elect. That's industry networking, not material. Nothing on Lennox, B-N-P Paribas, UniCredit or Barclays today.
+EMMA: And nothing directly on Carrier. Let's move on to rates and FX.
+MICHAEL: Let's start with the dollar money markets. SOFR is at four point zero two percent. It's down one basis point on the day but up eight basis points on the week, which is a fair move for overnight funding. Effective Fed funds is at three point eight nine percent, up just one basis point on the week.
+EMMA: So SOFR is sitting about thirteen basis points above effective Fed funds. When repo trades that far above the policy rate, it usually points to some tightness in dollar funding.
+MICHAEL: That's how I'd read it, though our input doesn't say why. Either way, for anything priced off SOFR, like floating-rate debt, intercompany loans or the dollar leg of the cash pool, you're paying a bit more this week than last.
+EMMA: In Europe, the euro short-term rate is at two point four four four percent, with no change on the day or the week. SONIA is at three point nine eight five five percent, also flat.
+MICHAEL: So euro funding stays much cheaper than dollar funding, a gap of roughly one hundred and fifty-eight basis points between SOFR and the euro short-term rate.
+EMMA: And that gap matters for the in-house bank. Euro cash earns well below dollar cash, so there's a structural pull towards dollar deposits. But moving euros into dollars for yield means taking currency risk or hedging it, and the hedge costs roughly that same rate difference. You don't get the extra yield for free.
+MICHAEL: That's the textbook point, but people forget it every quarter. Now the currencies. The big one is the yen. Dollar-yen jumped zero point nine three percent yesterday to one hundred and sixty-one point three six. On the week, it's up one point two eight percent.
+EMMA: Breaking through one hundred and sixty is a psychological line for the yen. What does that mean for us?
+MICHAEL: In plain terms, the yen is weaker. If Carrier pays for yen-priced components, those inputs get cheaper in dollar terms. If we sell into Japan in yen, those revenues are worth fewer dollars.
+EMMA: The other thing I'd flag, and this is analysis rather than anything in today's news, is that moves past round numbers like this tend to bring talk of official intervention. That's what makes the yen harder to hedge. A currency can go a long way in one direction and then snap back very quickly.
+MICHAEL: So, keep the yen hedges under review.
+EMMA: Exactly. Check the hedge ratios, and check whether any forward contracts roll in the next few weeks. A sharp reversal right as a forward rolls would be costly.
+MICHAEL: Now the euro. Euro-dollar fell zero point four seven percent yesterday to one point zero eight five six. On the week, it's down zero point seven two percent.
+EMMA: For a Dublin-based team with euro-functional entities, that's significant. A weaker euro means euro earnings translate into fewer dollars at the parent. It also makes dollar-priced inputs more expensive for our European plants.
+MICHAEL: Sterling also slipped. Cable fell zero point two eight percent to one point three zero one nine, down zero point three one percent on the week. Euro-sterling is at zero point eight three three eight, so the euro also weakened against the pound, down zero point four two percent on the week.
+EMMA: The dollar firmed broadly against Europe. Our input does note that US Treasury and euro-zone bond yields rose on equity gains and on rate-hike prospects. I should say that we don't have the actual US Treasury yield levels in today's snapshot, so I won't guess at them.
+MICHAEL: Fair. Moving to Asia, dollar-renminbi is at six point six six zero five. It's down zero point zero six percent on the day and zero point two three percent on the week, so the renminbi is a little firmer. It's a calm, slightly stronger renminbi, while the yen is moving sharply the other way.
+EMMA: That divergence is interesting. Yen weakening fast, renminbi steady and firming. For Asia-Pacific supply chains it changes relative costs at the margin. Japanese suppliers get more competitive against Chinese ones in dollar terms.
+MICHAEL: And then the peso. Dollar-peso is at nineteen point six one zero. It's up zero point one four percent on the day but down zero point four six percent on the week, so the peso has gained a little over the week.
+EMMA: A steady peso is helpful for anyone with Mexican manufacturing costs and pesos to buy. Together with the H-S-B-C story, Mexico looks like a market where banks are leaning in.
+MICHAEL: Let's move to the big stories, starting with the Fed.
+EMMA: A Reuters poll finds economists expect the Fed to raise interest rates this month and again early next year. That's the headline.
+MICHAEL: And that's a big statement, because it's two hikes, not one. If that happens, SOFR moves up with the policy rate. Every floating-rate dollar borrowing gets more expensive, and every dollar deposit earns more.
+EMMA: So, what should a treasury team at a US multinational actually do with that?
+MICHAEL: Start by mapping exposure. How much of the debt is floating versus fixed? How much intercompany lending is priced off SOFR? If the answer is a lot, two hikes is a meaningful step up in interest cost, and that flows straight into the F-P-and-A forecast.
+EMMA: And on the investment side, if dollar rates are expected to rise, there's no hurry to lock in long tenors on dollar cash. Shorter maturities let you roll into higher yields. With borrowing, it's the opposite. If you have near-term funding needs, locking in sooner may make sense.
+MICHAEL: There's a twist, though. Bloomberg reports traders placing a big options bet on Fed cuts as soon as late twenty twenty-seven. So the market sees hikes now, then a turn lower further out.
+EMMA: Which fits a rise-then-fall story. That matters for hedging. If you're thinking about swapping floating debt to fixed, the shape of that path drives the price.
+MICHAEL: The Financial Times also has a piece asking how tight US financial conditions actually are, arguing that the Fed can't outsource monetary policy. The idea, as I read the headline, is that the Fed can't rely on markets to do the tightening for it.
+EMMA: Which brings us neatly to the E-C-B, where that exact argument is happening.
+MICHAEL: Exactly. Two stories from the E-C-B's chief economist, Philip Lane. In one, he tells Die Zeit he backs a December rate hike. In the other, reported by the Wall Street Journal, he says financial tightening may ease the need for rate rises.
+EMMA: Both from the same person, so it's a nuanced message. Yes to December, but tighter financial conditions might mean fewer hikes after that.
+MICHAEL: And then there's Kocher. He says the November inflation drop is not a game changer for the E-C-B. So inflation fell in November, but at least one policymaker doesn't think it changes the plan.
+EMMA: Lane also gave a speech comparing the euro yield curve in twenty twenty-six with twenty nineteen. We only have the title, so I won't speculate on the content. But it shows how much the E-C-B is thinking about the overall shape of rates, not just the policy rate.
+MICHAEL: So what's the practical takeaway for euro cash?
+EMMA: A December hike looks likely, and the path after that is less certain. For me, that argues for keeping euro cash on short, rolling tenors. If the E-C-B hikes, you roll into the higher rate quickly. If they stop after December, you haven't missed much by staying short.
+MICHAEL: It's interesting that the euro short-term rate hasn't moved on the week. The market is clearly waiting for the meeting itself.
+EMMA: Right. It's an overnight rate, so it won't move until the policy rate does. And the last point on the E-C-B is a bigger one for the dollar. If both the Fed and the E-C-B hike, the rate gap between them doesn't necessarily narrow. That's one reason the euro could stay under pressure against the dollar.
+MICHAEL: Story three is energy. The Financial Times reports cold weather has sent European power prices to a four-year high. Low wind speeds and winter chill have pushed electricity to its highest levels since twenty twenty-two.
+EMMA: This one cuts two ways for Carrier.
+MICHAEL: Right. On the cost side, European plants pay more for power, which squeezes margins and is worth flagging for the F-P-and-A team's energy assumptions. On the revenue side, high energy prices make efficient heating more attractive. Heat pumps and efficient HVAC look better when electricity is expensive and buyers are paying attention to running costs.
+EMMA: Although there's a nuance. Heat pumps run on electricity, so high electricity prices aren't automatically good for them. It depends on the gas-to-power price ratio, which we don't have today.
+MICHAEL: Fair, that's an important qualifier. What's clear is that energy costs are top of mind again for European buyers, and in that environment efficiency is the main selling point.
+EMMA: For treasury, I'd think about whether energy costs at European sites are hedged at all, or simply passed through to the operating budget. A four-year high in power prices is a good prompt to ask.
+MICHAEL: Story four is trade. The Financial Times reports that Vietnam is racing to secure a US trade deal. It faces fresh tariff threats and is a vital production hub for manufacturers moving away from China.
+EMMA: That last part is the important one for us.
+MICHAEL: Exactly. A lot of the supply-chain story over the last few years has been diversification out of China, and Vietnam has been one of the big winners. Fresh US tariff threats on Vietnam would hit the economics of that strategy.
+EMMA: For Carrier, the question is how much sourcing or component supply runs through Vietnam. If the answer is meaningful, Vietnam belongs in the tariff scenarios. And from a working capital angle, tariffs often lead to inventory pre-building ahead of deadlines, which ties up cash.
+MICHAEL: There's another trade story worth pairing with it. China is restricting exports of humanoid robots and the underlying technology. The controls focus on the most powerful robots, and CNBC calls it China's latest move to stop its technology going overseas.
+EMMA: Not directly relevant to HVAC, but the direction is the same. Both the US and China are using trade controls more often, in more sectors.
+MICHAEL: And for a manufacturer with supply chains across both, that's a structural risk, not a one-off.
+EMMA: Let's do a quicker round of treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: First, the E-C-B has published a new progress report on the digital euro. We don't have the contents, but it's worth noting that the project is still moving forward. Over time, a digital euro could affect how corporates hold and move euro liquidity.
+MICHAEL: Related to that, a Finextra community piece asks whether Europe is out of step on stablecoins, noting that, quote, Europe's next central banker prefers tokenised deposits.
+EMMA: Which is a debate to watch. Tokenised deposits keep money inside the banking system, while stablecoins sit outside it. For corporate treasury, tokenised deposits would likely fit more naturally with existing bank relationships.
+MICHAEL: Next, Banco do Brasil has partnered with Wise Platform on a global multi-currency account, initially for high-income retail customers.
+EMMA: It's a retail product, but the pattern is interesting. Big incumbent banks are licensing fintech payment rails instead of building their own. That's also happening in the corporate space, and it's worth asking our banks whose infrastructure sits behind their cross-border offering.
+MICHAEL: Payments Dive has a piece on how B2B payments are evolving. It argues that new technology may finally move business-to-business payments onto electronic rails, which would help both suppliers and buyers.
+EMMA: For us, that's the accounts payable side. Fewer cheques, faster settlement and richer remittance data. That ties in with the ISO twenty twenty-two migration, which is ultimately about carrying more structured data with each payment.
+MICHAEL: Airwallex has joined France's Cartes Bancaires network, the domestic card and mobile payment scheme. And Mastercard is working with the Thai lender Krungthai to bring bank account payments into agentic commerce.
+EMMA: Agentic commerce comes up again and again in today's coverage. There's also a Finextra piece arguing that trust is the new foundation for payments as agentic commerce moves from experiments towards real-world use. For a treasury team, AI agents initiating payments raise questions about authorisation limits and controls.
+MICHAEL: On controls, there's a cautionary tale. Cumberland Farms says a former Rosen chief financial officer acted alone in a fuel-card fraud, a four million dollar embezzlement scheme. The retailer said the electrical company lacked safeguards to protect its fuel cards.
+EMMA: That's a reminder that payment controls apply all the way to the top. Segregation of duties and card limits need to cover senior people too.
+MICHAEL: The UK's AI minister has advised Brits to consider opening a second bank account to protect against AI-powered cyber attacks.
+EMMA: That's advice for consumers, but corporates should think about it too. Do we have enough bank redundancy in each country that matters? If one bank goes down for a few days, can payroll still run? Bank concentration risk is a real resilience issue.
+MICHAEL: On bank supervision, the heads of the O-C-C and the F-D-I-C testified about the United Fidelity bank failure. They pointed to very poor asset quality and declining capital ratios, and the O-C-C's Jonathan Gould said, quote, we were dealing with a bank that could not meet its obligations on a daily basis.
+EMMA: A small bank failure, but a good prompt to review counterparty limits and the credit quality of every bank holding our cash.
+MICHAEL: Meanwhile the F-D-I-C has terminated its consent order on Cross River, the fintech partner bank. And a US Treasury office will review how the O-C-C approved a US banking licence for UBS.
+EMMA: One more that caught my eye. The FT reports your stodgy bond fund may be turning into a bet on AI. IT and data technology bonds now make up six point three percent of the FTSE US broad investment-grade index, up from four point two percent last year.
+MICHAEL: That's worth knowing if short-term investment funds track that kind of index. The sector mix is shifting without anyone deciding to shift it.
+EMMA: Exactly. Check what's actually inside the money market and short-duration funds. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. I want to talk about data centres, and then capital allocation. Manufacturing Dive reports that data centre development is in flux after the midterm election results. An expert at a Rockwell Automation conference in Boston said policies that pass utility costs to the data centre owner and restrict clean-water use will help ease local concerns and ultimately benefit project development.
+EMMA: Why does that matter for an HVAC company?
+MICHAEL: Because cooling is one of the biggest utility costs for a data centre, both power and water. If owners have to carry more of those costs themselves, instead of spreading them across local ratepayers, efficient cooling becomes more valuable to them. That's analysis, but it follows directly from the policy.
+EMMA: So the pitch moves from upfront price to total cost of ownership.
+MICHAEL: Exactly. If data centre owners pay for every kilowatt-hour and every litre of water, the cooling system that uses less of both wins, even at a higher sticker price. The question for Carrier's strategy team is whether the data centre pitch is built around lifetime cost.
+EMMA: And for F-P-and-A, that could change deal structures. Longer service contracts, performance guarantees, maybe even energy-savings sharing. All of those affect revenue timing and working capital.
+MICHAEL: Now the other theme, capital allocation. The FT reports that Exxon and Chevron are holding back on capital spending despite an Iran war windfall. The US oil majors are prioritising paying down debt and returning cash to shareholders.
+EMMA: Disciplined, even with higher prices.
+MICHAEL: And that's a signal about how big industrial companies think right now. With rates expected to rise, deleveraging looks more attractive. Every dollar of floating debt you pay down is a dollar that won't cost more when the Fed hikes.
+EMMA: Which links back to the rates conversation. Higher funding costs raise the bar for any investment.
+MICHAEL: On M-and-A, a couple of data points. EY-Parthenon has rolled out AI agents for M-and-A advisory work, part of a broader push by consulting firms to use AI across the deal lifecycle. And Elliott wants Northern Star to open takeover talks with Gold Fields, saying the improved bid of thirty-eight point five billion Australian dollars is good enough to start talks.
+EMMA: Activists pushing for deals is a reminder that boards are under pressure to do something with their balance sheets.
+MICHAEL: And with Trane closing the Cancoil deal, the HVAC sector is clearly still active on bolt-ons. On sector pricing, ACHR News has published its HVAC price increase list for December twenty twenty-six. We don't have the detail, but price-increase announcements across the industry matter for both revenue forecasting and competitive positioning.
+EMMA: Worth asking the commercial team how Carrier's pricing compares.
+MICHAEL: One last thing, which isn't strictly strategy but is hard to leave out. CNBC reports that Warren Buffett has died at age ninety-six. Jamie Dimon paid tribute, saying he was always an inspiration.
+EMMA: For anyone in finance, that's a big moment. There's a lot of tribute coverage, including an HBR collection on his approach to management, long-term investing and writing to shareholders in plain English.
+MICHAEL: Plain English to shareholders is a lesson every F-P-and-A team could use.
+EMMA: Agreed. Let's look at the calendar.
+MICHAEL: Nothing on today's calendar in our input. Tomorrow is the big one. Friday at one thirty Dublin time, we get the US jobs report.
+EMMA: What's the forecast?
+MICHAEL: Non-farm payrolls are expected at ninety-two thousand, down from one hundred and sixty-five thousand last month. Unemployment is forecast at four point one percent, unchanged. Average hourly earnings are forecast up zero point three percent on the month, after zero point four percent last time.
+EMMA: Ninety-two thousand would be a sharp slowdown.
+MICHAEL: It would. And recall the gold story. Reuters reports gold gained as soft US jobs data eased the higher-for-longer rates outlook. So the market is already sensitive to labour data.
+EMMA: So what's the setup for tomorrow?
+MICHAEL: A weak number, well below ninety-two thousand, would put pressure on the case for two Fed hikes. That could soften the dollar and give the euro and the pound some relief. A strong number would reinforce the hike story and could push the dollar higher again, especially against the yen, which has already broken through one hundred and sixty.
+EMMA: And wages matter for the Fed too. If earnings rise faster than expected, that would back the hawks even if payrolls are soft.
+MICHAEL: Right. For anyone with FX trades to execute, I'd avoid the minutes around half past one tomorrow unless you have to.
+EMMA: Good advice. Spreads widen and prices jump. If a hedge or a large conversion can be done in the morning, do it then. And beyond tomorrow, the next big date is the E-C-B's December meeting, where Lane has said he backs a hike. We don't have the date in today's calendar, but it's clearly the one to watch this month.
+MICHAEL: Along with the Fed's own meeting, where the Reuters poll expects a hike.
+EMMA: Let's close. Here's a question to take into the office. If both the Fed and the E-C-B raise rates this month, with SOFR already up eight basis points this week, is our cash positioned the right way? Is dollar cash short enough to roll into higher yields, and is floating debt either hedged or worth paying down?
+MICHAEL: A good one. And I'd add: does anyone own the yen risk if dollar-yen keeps moving or suddenly reverses?
+EMMA: Two good questions. That's the brief for Thursday the third of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, after the jobs numbers.
