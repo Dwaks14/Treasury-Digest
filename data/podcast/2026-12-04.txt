@@ -1,0 +1,112 @@
+EMMA: Good morning, it's Friday the fourth of December, and this is your Daily Treasury Brief. Today: the Fed has opened its instant payments system to cross-border flows, banks are bracing for a big cyber-security bill as AI raises fears about encryption, and US yields have jumped ahead of this afternoon's jobs report.
+MICHAEL: Morning, Emma. Jobs Friday, so all eyes are on half past one this afternoon. But there's plenty to get through before then, starting with a real drama at one of your relationship banks.
+EMMA: There certainly is. Let's start with the watchlist. UniCredit and Commerzbank.
+MICHAEL: Right. UniCredit is pushing for no-confidence votes on Commerzbank's executives. Bloomberg says UniCredit is signalling the ouster of Commerzbank's entire leadership. Il Sole twenty-four Ore says the motion against the German board will be put to the shareholders' meeting. And Commerzbank has called a vote on February the fourth on a new board.
+EMMA: That's an aggressive move. Effectively, UniCredit is trying to replace the whole management team at a bank it wants more influence over.
+MICHAEL: It is. What does it mean for Carrier as a UniCredit client?
+EMMA: Directly, probably very little in the short term. Cash management and payments don't stop because of a boardroom fight. But a long governance battle takes management attention, and it could shape UniCredit's priorities and capital use for months. So I'd watch two things: service levels, and appetite for credit.
+MICHAEL: And if UniCredit ends up with more control over Commerzbank, the bank's footprint in Germany would look quite different.
+EMMA: That's true. If Carrier has German entities banking with Commerzbank as well as UniCredit, that's worth noting, because consolidation can shrink your panel of banks without you choosing it.
+MICHAEL: Good point. Next is H-S-B-C, which had a busy day.
+EMMA: Three items. First, H-S-B-C has launched Hong Kong's first bank-issued stablecoin. The South China Morning Post describes it as bringing digital currency to the masses.
+MICHAEL: And second?
+EMMA: H-S-B-C has named Laura Cao as its first chief AI officer for Asia and the Middle East. Both moves show where H-S-B-C is putting money in its transaction-banking business, in digital money and AI.
+MICHAEL: Is there anything practical for a corporate treasury team there?
+EMMA: I'd ask the coverage team whether the token has a corporate use case. A bank-issued token could in time help with faster intra-group settlement in Asia. But that's analysis, not anything in today's story. For now it's mostly a retail headline.
+MICHAEL: And the third H-S-B-C item?
+EMMA: H-S-B-C and Natixis have closed seven hundred and fifty-four million dollars of green financing for Zelestra, covering almost five hundred megawatts of solar in Texas. It's another sign of H-S-B-C's appetite for renewables lending, this time in the US.
+MICHAEL: Following on from Mexico, it looks like a consistent pattern. Then B-N-P Paribas. Bloomberg reports that Portugal's Caixa Geral is said to have bid for B-N-P's Cetelem unit.
+EMMA: Cetelem is consumer lending, so it's not part of the corporate relationship. If it goes ahead, it could free up capital for B-N-P's core businesses. I wouldn't expect any change to how B-N-P serves Carrier.
+MICHAEL: Then J-P Morgan. Bloomberg reports J-P Morgan is signalling that its Qualtrics loan will stay hung after low bids.
+EMMA: Explain hung for anyone who doesn't live in leveraged finance.
+MICHAEL: A hung loan is one a bank has committed to underwrite but can't sell on to investors at the price it hoped. So the bank keeps it on its own balance sheet. Low bids for a large deal suggest investor appetite for big leveraged loans is weak right now.
+EMMA: And that matters to us as a signal of the credit market. Tight credit for large deals affects acquisition financing, and it can affect banks' willingness to commit balance sheet elsewhere.
+MICHAEL: Exactly. There's also a J-P Morgan payments story. American Banker has a piece on how J-P Morgan is trying to keep agentic payments on point. We'll come back to agentic payments later.
+EMMA: A couple of smaller items: Barclays has promoted one hundred and six employees to managing director. And J-P Morgan strategists were on CNBC saying the AI trade is still fragile and to expect more volatility. Those are opinion pieces, not news about the banks. And nothing today on Carrier, Trane, Lennox or Johnson Controls.
+MICHAEL: Let's move to rates and FX.
+EMMA: Michael, start with the yields, because that's the big move of the week.
+MICHAEL: It is. The US two-year Treasury yield is at four point eight six percent, flat on the day but up twenty-five basis points on the week. The ten-year is at five point zero eight percent, up one basis point on the day and twenty-three on the week.
+EMMA: Twenty-five basis points in a week at the short end is a big move.
+MICHAEL: It is. The market is clearly pricing in more Fed tightening. The ten-year above five percent matters too. That's the benchmark for long-term corporate borrowing.
+EMMA: So, the practical consequences.
+MICHAEL: Any fixed-rate dollar bond Carrier issues now costs more than it would have a week ago. The same goes for swapping floating debt into fixed. The fixed rate you lock in is higher. If there was a plan to term out debt or put on swaps, this week has made it more expensive.
+EMMA: And on the investment side, it's good news for dollar cash. Short-term dollar instruments pay more as the two-year rises.
+MICHAEL: Now the overnight rates. SOFR is at three point nine nine percent, down three basis points on the day and up four on the week. Effective Fed funds is three point eight nine percent, up one basis point on the week.
+EMMA: Then Europe. The euro short-term rate is at two point four four four percent, unchanged. SONIA is at three point nine eight five four percent, also flat. So European overnight rates aren't moving, while US term rates are rising quickly.
+MICHAEL: And that gap is showing up in the currencies. Euro-dollar is at one point zero eight two seven, down zero point two seven percent on the day and down one point three five percent on the week.
+EMMA: That's a significant weekly fall for the euro. For our euro-functional entities, euro profits translate into fewer dollars for the parent. It's worth reviewing the translation hedges and checking how this week's moves compare with the budget rate.
+MICHAEL: Sterling also weakened. Cable is at one point two nine eight two, down zero point two eight percent on the day and zero point nine three percent on the week. Euro-sterling is at zero point eight three four, roughly flat on the day and down zero point four three percent on the week.
+EMMA: So the dollar is strengthening against both European currencies, and a bit more against the euro than the pound.
+MICHAEL: Then the yen. Dollar-yen is at one hundred and sixty point three five, down zero point six three percent on the day. So the yen has come back a little after breaking past one hundred and sixty. On the week, the dollar is still up zero point six eight percent.
+EMMA: So the yen has stabilised a bit, but it's still around one hundred and sixty. My advice hasn't changed. Keep yen hedges under review. A move like yesterday's, back from the highs, is a reminder that it can reverse quickly.
+MICHAEL: Dollar-renminbi is at six point six five eight seven, essentially flat on the day and the week. Very calm.
+EMMA: The renminbi is the quietest currency on our list. That makes life easier for anyone managing Chinese supply payments.
+MICHAEL: And dollar-peso is at nineteen point six five four, up zero point two two percent on the day and down zero point zero nine percent on the week. So it's broadly steady.
+EMMA: One more market note. CNBC reports gold jumped almost three percent as bitcoin slid on the latest encryption panic. And the FT says gold has taken a turn for the weird, with its usual relationship to equities and interest rates breaking down.
+MICHAEL: Which tells you the market is nervous, and that nervousness links to one of our big stories.
+EMMA: Let's move on to them. First, FedNow.
+MICHAEL: Payments Dive reports the Federal Reserve has finalised a new rule that lets intermediaries use the FedNow instant payments system to help move money across borders. Finextra covered it too.
+EMMA: For an international treasury team, this is potentially quite important. FedNow has been a domestic US instant payments system. Opening it to cross-border flows through intermediaries means a dollar payment could, in principle, move instantly at least on the US leg of its journey.
+MICHAEL: So what should we do with it?
+EMMA: Ask our US banks when they'll offer it and how it will work. Specifically, could it speed up dollar flows to foreign subsidiaries, or supplier payments abroad? Today, cross-border payments often take a day or more and pass through several correspondent banks. Anything that cuts that down helps cash visibility and reduces the cash held as a buffer.
+MICHAEL: And it links to the ISO twenty twenty-two work too. Instant payments only work well if the data travelling with the payment is clean and structured.
+EMMA: Exactly. Faster rails reward clean data. If remittance data is messy, faster payments simply deliver the mess faster.
+MICHAEL: Story two is the encryption and cyber theme. The FT asks whether AI can crack encryption, noting that new models' advancing capabilities raise concerns about data leaks in banking and commerce. Separately, the FT's newsletter says banks are braced for a multibillion-dollar bill to overhaul cyber security.
+EMMA: That's a huge theme if it holds. Banks rely on encryption for everything, including the payment files we send them.
+MICHAEL: And the crypto market reacted sharply. The FT reports bitcoin tumbled after an N-S-A warning sparked crypto security fears, and crypto executives see an existential risk for bitcoin. We don't cover crypto, but it shows how seriously markets are taking the encryption threat.
+EMMA: So what's the so what for us?
+MICHAEL: Expect banks to change their security and authentication requirements. That could mean new certificates, new connectivity standards and new authentication for bank portals. Each of those touches the TMS, host-to-host connections and any API links we have with banks.
+EMMA: So I'd add it to the treasury technology roadmap now. Ask each relationship bank what their plans are and when they'll need us to change anything. You don't want a forced migration landing in the middle of year-end close.
+MICHAEL: And probably talk to IT security too. If banks are spending billions on this, corporates won't be far behind.
+EMMA: Story three is sanctions. The FT reports on European companies caught up in a Kremlin money-laundering scheme. A small German machinery exporter was among hundreds of western groups whose customers paid through A7, the Russian payment provider that is now sanctioned.
+MICHAEL: That's the scary part. These were western companies, and the issue was how their customers paid them.
+EMMA: Exactly. The lesson for treasury and compliance is to check that sanctions screening covers who is actually paying you, not just the customer named on the invoice. If a payment comes in from an unexpected third party, or via an intermediary nobody recognises, that should be flagged.
+MICHAEL: For an industrial manufacturer selling through distributors in many countries, that's very relevant.
+EMMA: Very much so. Where cash application meets compliance, it's often overlooked. Unapplied cash from an unknown payer is a nuisance, but it can also be a warning sign.
+MICHAEL: Story four is trade and pricing. The FT reports that Alpek Polyester UK, a plastic producer, is accused of price-gouging in the UK. It's said to have raised prices for next year by fifty percent while ministers study a proposal for import levies.
+EMMA: Fifty percent is huge.
+MICHAEL: It is. The lesson for us is that suppliers may raise prices ahead of expected tariffs, not just after them. So input-cost forecasts should build in that risk early.
+EMMA: And from a working capital view, it's the usual pattern. Buyers rush to buy ahead of price rises, which brings inventory forward and ties up cash. Procurement and treasury need to be talking about that.
+MICHAEL: Also on trade, the FT has a piece on Peter Thiel's defence investments in Europe and what it calls Europe's sovereignty paradox. And in Australia, The Guardian reports Treasurer Jim Chalmers is preparing quite substantial cuts to fight inflation, warning of a fourteen billion dollar budget hit.
+EMMA: Inflation pressure isn't just a US and European story then. Let's move to the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: First, SGX FX has secured multilateral trading facility licences in the UK and the Netherlands. That's more competition among FX trading venues in Europe, which can mean better execution for corporates over time.
+MICHAEL: Next, agentic payments. A Finextra community piece asks who confirms agentic payments and where the agent's limit should sit. Another argues trust is the new foundation for payments as agentic commerce scales in Europe. And Lumin Digital has added AI agent detection through BioCatch.
+EMMA: For treasury, the question is controls. If software agents start initiating payments, who approves them, and what limits apply? These are the same questions we already ask about payment authorities, but applied to a machine. J-P Morgan's work on agentic payments shows big banks are taking this seriously.
+MICHAEL: H-B-R has research on how companies are organising work around agents, with lessons from Cisco, Virgin Atlantic and Chatham Financial.
+EMMA: Then bank oversight. Banking Dive reports Senator Warren has written to the O-C-C, the F-D-I-C and the Fed, asking how workforce reductions and tailored supervision may have contributed to an Indiana bank failure. She also wants the Treasury to review the failure of United Fidelity Bank.
+MICHAEL: It's a reminder that smaller-bank risk is getting political attention.
+EMMA: And that counterparty monitoring matters, especially for any local banks used for collections or payroll in the US.
+MICHAEL: The FT also reports BP has earmarked six billion dollars for outstanding Deepwater Horizon claims, as it tries to draw a line under the disaster.
+EMMA: And on the labour front, two data points. CFO Dive reports AI-related job cuts resurged in November after three quiet months. And Manufacturing Dive reports US manufacturers posted over four thousand five hundred layoffs in November, with Qualcomm, Conagra and Dole among companies filing notices of job cuts or closures expected to start in twenty twenty-seven.
+MICHAEL: That's useful context ahead of today's jobs report.
+EMMA: It is. On to you for the strategy corner, Michael.
+MICHAEL: Thanks, Emma. I want to look at three themes: reshoring, M-and-A, and a bit of HVAC optimism. Start with reshoring. Manufacturing Dive reports Johnson and Johnson is investing eight hundred and fifty million dollars to expand manufacturing in California and Puerto Rico. That's part of a broader commitment to spend fifty-five billion dollars on production, research and development and technology in the US.
+EMMA: That's a large number.
+MICHAEL: It is. Large manufacturers keep making big public commitments to US capacity. Some of that is industrial policy and tariffs, some of it is supply chain resilience. The strategic question for Carrier is whether its own capital allocation keeps up with peers on US footprint.
+EMMA: And from a treasury view, onshoring changes the flow of money. More US production can mean less intercompany trade across borders, a different FX exposure mix, and different funding needs at the subsidiary level.
+MICHAEL: Exactly. If production moves closer to the customer, some of the currency exposure disappears naturally. That's a natural hedge, which is much cheaper than a financial one.
+EMMA: The second theme?
+MICHAEL: M-and-A, and how hard it is right now. The FT says Gold Fields is going against the commodity M-and-A rule book, improving its bid for Northern Star by adding cash. And the FT notes it's unlikely to be the final word. Separately, Tata Steel has been forced to redraw its acquisition of APL Apollo.
+EMMA: And the J-P Morgan Qualtrics loan fits here too.
+MICHAEL: It does. Put those together and you have a deal market where bidders have to sweeten terms, deals get restructured, and banks struggle to sell big loans. With the ten-year above five percent, financing an acquisition is more expensive than a week ago.
+EMMA: That's a useful backdrop for any bolt-on pipeline. It may favour buyers with strong balance sheets and cash in hand.
+MICHAEL: And Synechron has agreed to acquire Mantel, an AI and cloud consultancy in Australia and New Zealand, which shows strategic buyers are still paying for AI capability.
+EMMA: And the HVAC optimism?
+MICHAEL: ACHR News carries a piece from Matt Michel titled, quote, This is the best time to be an HVAC contractor in history. We only have the headline, but it's a nice counterpoint to the gloomier macro news. If contractors are confident, that's a good sign for channel demand.
+EMMA: Although it could be worth checking whether that confidence reaches the commercial side as well.
+MICHAEL: Right. And one final note that's hard to skip. CFO Dive highlights Warren Buffett's line from his last shareholder letter, quote, this system is called capitalism. Buffett died on Tuesday at ninety-six. The FT has a piece asking whether he was a great guy or a PR genius, and how important integrity, or the appearance of it, was to Berkshire Hathaway's success.
+EMMA: A fair question for any company. Reputation is an asset you can't put on the balance sheet, but you can certainly lose it.
+MICHAEL: Agreed. Let's move to the calendar.
+EMMA: Today is US jobs day. At half past one Dublin time, three releases.
+MICHAEL: Non-farm payrolls are forecast at ninety-two thousand, down from one hundred and sixty-five thousand last month. Unemployment is forecast at four point one percent, unchanged. And average hourly earnings are forecast up zero point three percent on the month, after zero point four percent last time.
+EMMA: Given this week's moves, what's the setup?
+MICHAEL: The market has already pushed the two-year up twenty-five basis points this week, so a lot of tightening is priced in. A strong number, well above ninety-two thousand, would confirm that and could push yields and the dollar higher again. A weak number could cause a sharp reversal: lower yields, a weaker dollar, and relief for the euro and the pound.
+EMMA: And wages are the one I'd watch. If earnings come in above zero point three percent, that keeps the inflation story alive even if payrolls are soft.
+MICHAEL: Right. And remember the layoff data we just discussed. AI-related cuts and over four thousand five hundred manufacturing layoffs in November. That doesn't tell us the number, but it's part of the background.
+EMMA: On the practical side, avoid executing large FX trades or hedges in the minutes around half past one. Spreads widen and prices jump. If you need to deal today, do it this morning or wait until the market settles.
+MICHAEL: Nothing else in our calendar for today. Looking further out, the big events are the Fed and E-C-B meetings later this month. We don't have the dates in today's calendar, so watch out for those. And Commerzbank's board vote is set for February the fourth.
+EMMA: Let's close. A question to take into the office. With the Fed opening FedNow to cross-border flows and banks preparing for an encryption overhaul, is our bank connectivity ready for both changes? Do we know which banks will offer the new rails, and when they'll need us to update security?
+MICHAEL: And as a bonus, with the ten-year above five percent, is there anything in the funding plan we wish we'd locked in last week?
+EMMA: A painful question, Michael. That's the brief for Friday the fourth of December. Thanks for listening, have a good weekend, and good luck with the jobs number.
+MICHAEL: Have a good weekend, everyone. See you Monday.
