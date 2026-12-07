@@ -1,0 +1,122 @@
+EMMA: Good morning, it's Monday the seventh of December, and this is your Daily Treasury Brief. Today: H-S-B-C has frozen all non-essential tech work to focus on cyber security, the dollar is back with a vengeance after a surprise drop in US jobs, and it's a huge week, with the Fed deciding on Wednesday and US inflation data on Thursday.
+MICHAEL: Morning, Emma. Big week indeed. Fed, CPI, an E-C-B speech today, and UK growth on Friday. Let's get into it.
+EMMA: Let's start with the watchlist, and with one of the most significant bank stories in a while. Finextra, citing Sky News, reports that H-S-B-C has paused all non-mandatory technology work until the end of the year. It has told its entire tech workforce to focus on cyber-resilience, citing growing concerns about AI-powered attacks and cryptographic weaknesses.
+MICHAEL: The entire tech workforce. That's not a small adjustment.
+EMMA: No, it's a strategic pause. For a corporate client, there are a few practical implications.
+MICHAEL: Go on.
+EMMA: First, any projects we have in flight with H-S-B-C that depend on their technology teams, such as a new API connection, a host-to-host upgrade or a new liquidity structure, could slow down. If something isn't mandatory, it might simply wait until January.
+MICHAEL: So it's worth checking with the relationship team.
+EMMA: Exactly. Ask directly: are any of our projects affected? Second, if the work is about cryptographic weaknesses, it's likely to lead to new security requirements later. New certificates, new authentication, perhaps changes to how files are signed. All of that touches our TMS connectivity.
+MICHAEL: And third?
+EMMA: Third, it's a signal of how seriously big banks now take this. If H-S-B-C is willing to stop everything else, other banks may follow. Plan for a wave of bank security changes next year.
+MICHAEL: There's a smaller H-S-B-C item too. The South China Morning Post reports two H-S-B-C clients in Hong Kong say they lost money through ATM withdrawals in the UK.
+EMMA: That's consumer, and we don't have detail. I'll note it and move on.
+MICHAEL: Then B-N-P Paribas. Bloomberg reports that a drop in Australian property prices is teeing up more investments for B-N-P there.
+EMMA: That shows balance-sheet appetite, but it has no direct impact on how B-N-P serves Carrier.
+MICHAEL: And J-P Morgan. The Wall Street Journal says the sexual assault lawsuit against J-P Morgan is having one problem after another.
+EMMA: That's reputational, not a credit issue, and it doesn't affect our banking relationship. Nothing today on Carrier, Trane, Lennox, Johnson Controls, UniCredit or Barclays.
+MICHAEL: Let's move to rates and FX.
+EMMA: Let's go. Michael, start with dollar funding.
+MICHAEL: SOFR is at three point nine three percent, down six basis points on the day and two on the week. Effective Fed funds is three point eight nine percent, up one basis point on the week.
+EMMA: So SOFR has come back down towards Fed funds. That suggests whatever tightness there was in dollar repo has eased.
+MICHAEL: Right. Treasury yields are from Thursday's close: the two-year at four point eight six percent, up twenty-five basis points on the week, and the ten-year at five point zero eight percent, up twenty-three. We don't have Friday's move after the jobs number in the snapshot.
+EMMA: Worth noting, because Friday's jobs report was a surprise, and we'll come to that. In Europe, the euro short-term rate is at two point four four five percent, and SONIA is at three point nine eight five nine percent, both flat on the week.
+MICHAEL: Now the currencies, and this is where the dollar story shows up. Euro-dollar is at one point zero eight zero one, down zero point two four percent on Friday and down one point four two percent on the week.
+EMMA: One point four two percent in a week is a big move for euro-dollar. For our euro entities, it means euro profits are worth meaningfully fewer dollars at the parent than a week ago.
+MICHAEL: And if they're close to a translation hedge or budget rate, the gap is widening.
+EMMA: Right. Worth checking where we are against budget. Sterling?
+MICHAEL: Cable is at one point two nine four nine, down zero point two five percent on the day and one point three two percent on the week. Euro-sterling is at zero point eight three four one, almost unchanged.
+EMMA: So the euro and pound fell together against the dollar, and the cross barely moved. That tells you it's a dollar story, not a European one.
+MICHAEL: The yen. Dollar-yen is at one hundred and sixty-one point zero five, up zero point four four percent on the day and zero point nine five on the week. So the yen has weakened again, back above one hundred and sixty-one.
+EMMA: The yen is still around the levels that make people nervous about intervention. Keep yen hedges under review.
+MICHAEL: Renminbi. Dollar-renminbi is at six point six seven zero six, up zero point one eight percent on the day and zero point two four percent on the week. So the renminbi weakened a little, but it's still calm.
+EMMA: And the peso?
+MICHAEL: The peso had a bigger move. Dollar-peso is up zero point seven six percent on the day to nineteen point eight zero four, and up one point five percent on the week.
+EMMA: That's the biggest weekly move on our list. A weaker peso makes Mexican operating costs cheaper in dollar terms, but peso revenue is worth less. If there are peso hedges in place, this is the week to review them.
+MICHAEL: So the picture is a stronger dollar against almost everything.
+EMMA: Which brings us to the big stories, starting with why.
+MICHAEL: Story one is the US jobs report from Friday. CFO Dive reports US employers unexpectedly shed six thousand jobs last month as hiring slowed. Average hourly earnings rose just three percent in the twelve months through November, which lags inflation.
+EMMA: A negative number. The forecast was ninety-two thousand jobs added.
+MICHAEL: Exactly, so it's a big miss. And earnings growth of three percent a year, behind inflation, means real wages are falling.
+EMMA: Normally a weak jobs number would weaken the dollar. Yet the dollar strengthened. What's going on?
+MICHAEL: That's the interesting part. Manufacturing Dive adds a detail: the manufacturing industry actually added thirteen thousand jobs in November. The computer and electronic components sector added three thousand three hundred workers, while furniture lost three thousand. So it's mixed under the surface.
+EMMA: And the dollar?
+MICHAEL: That's story two. The FT says the mighty dollar is back. It puts the sharp turnaround in the greenback down to the AI boom and a reversal in US interest rate expectations.
+EMMA: So the market has moved from expecting cuts to expecting hikes, and money is flowing into US assets for AI, which pushes the dollar up.
+MICHAEL: That's what the FT says drove it. And the Fed meeting is Wednesday, where the forecast is a rise from four percent to four and a quarter.
+EMMA: So for an international treasury team at a US manufacturer, what's the so what?
+MICHAEL: Three things. First, translation. Non-US earnings convert into fewer dollars, which hits reported results. Second, competitiveness. A strong dollar makes US exports more expensive abroad, so for products made in the US and sold overseas, that's a headwind. Third, funding. If rates go up on Wednesday, floating-rate dollar debt costs more.
+EMMA: And on the hedging side, I'd revisit hedge ratios on euro, sterling and peso exposures. When the dollar moves this much in a week, the question is whether you're hedged enough on the things that just got cheaper.
+MICHAEL: There's a twist on asset flows, though. The FT also reports global pension plans are shifting away from US assets, towards Europe and emerging markets, citing Trump administration policies and market concentration risks.
+EMMA: So the long-term money moves one way and the short-term money the other.
+MICHAEL: Exactly, and that's a reason not to assume the dollar trend will last. It can turn.
+EMMA: Story three is the E-C-B. Reuters reports policymaker Moulin says the E-C-B will likely need to raise rates at its upcoming meeting.
+MICHAEL: And then today we hear from the E-C-B's president-designate, Hernandez de Cos, at half past one Dublin time.
+EMMA: Right. So the E-C-B looks set to hike too. For euro cash, that argues for keeping tenors short so you can roll into higher yields after the hike.
+MICHAEL: The Wall Street Journal reports Treasury and euro-zone bond yields have risen on equity gains and rate-hike prospects. So both sides of the Atlantic are moving the same way.
+EMMA: And yet the dollar is still winning, which suggests markets expect the Fed to move more, or that AI flows are dominating.
+MICHAEL: Probably both.
+EMMA: Story four is bank resilience, and it pairs with the H-S-B-C story. The FT reports Standard Chartered suffered a digital outage while upgrading its security systems. The bank suspended internet and mobile banking in countries across Asia and Africa.
+MICHAEL: So the security upgrade itself caused the outage.
+EMMA: That's the uncomfortable lesson. These security projects are necessary, but they're risky and they can disrupt service. For a treasury team with operations across Asia and Africa, a bank outage means payments that don't go out, collections you can't see, and possibly payroll problems.
+MICHAEL: What's the practical response?
+EMMA: Confirm you have backup payment channels in key countries. That might be a second bank, a manual fallback process, or both. Make sure the backup has been tested, not just documented. And check which countries rely on a single bank.
+MICHAEL: That ties in with an FT piece asking whether the AI panic means it's time to stash cash under the mattress. It says government advice to open a second bank account has brought the prepper mentality to personal finances.
+EMMA: For consumers, that's the mattress. For corporates, it's bank redundancy. The principle is the same.
+MICHAEL: And there's a Finextra community piece on what the N-S-A's post-quantum warning means for payments. We only have the title, but it's the same theme: concerns about encryption are now flowing into payments.
+EMMA: Let's move to the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: First, the E-C-B and the European Payments Council have signed a memorandum of understanding to reuse existing QR-code and verification of payee standards for the digital euro.
+MICHAEL: Explain verification of payee.
+EMMA: It's the check that the account name matches the account number before you send a payment. It's a big tool against fraud. Reusing the same standards for the digital euro should make it easier to plug into existing processes, and that's good news for anyone integrating it later.
+MICHAEL: Next, Russia's A7 payments group. The FT reports it met senior Ghanaians over a gold-for-oil deal, as Moscow seeks to use its money laundering network to challenge western financial dominance.
+EMMA: A sanctioned network expanding into new markets is a reminder to keep sanctions screening up to date, especially for flows touching Africa.
+MICHAEL: In regulation, the New York State Department of Financial Services is asking banks, fintechs and AI developers for details on the use and oversight of customer-facing AI.
+EMMA: And the O-C-C has given banks authority to invest in fintech-focused venture capital funds. Separately, trade groups are dropping their lawsuit over the Fed's stress tests. They said the Fed's increased transparency and public input should allow more thoughtful capital planning at banks.
+MICHAEL: More stable capital planning at banks is good for their lending capacity, in theory.
+EMMA: In theory. In payments, ACI Worldwide and Aevi have partnered to unify online and in-store payment orchestration. And Thunes has agreed to buy Januar, a European payment infrastructure provider, for cross-border stablecoin and fiat interoperability.
+MICHAEL: And some people moves. Citi promoted two hundred and seventy-seven people to managing director. U.S. Bank has named Shankar Arumugavelu, who spent thirty-one years at Verizon, as its new chief information and technology officer. And TD is shifting into growth mode, affirming US branch expansion and hiring an AI chief.
+EMMA: Interesting that so many banks are hiring tech and AI leaders at the same time as they worry about AI-driven threats. The FT also asks whether AI will kill the fine art of bank dealmaking, with banks launching training programmes to keep staff's personal skills after AI job cuts.
+MICHAEL: And on the Wall Street side, the FT reports trading on Wall Street is starting to run twenty-three hours, with US stock exchange activity moving up into the Asian morning.
+EMMA: That could eventually matter for FX and liquidity timing too. One more: the Bank of England has reappointed Nathanaël Benjamin to the Financial Policy Committee. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three themes today: China's manufacturing dominance, US industrial policy, and capital allocation. Start with the big one. The Wall Street Journal says a third of everything is now made in China, and that it's a huge problem for everyone else.
+EMMA: A third of everything.
+MICHAEL: That's the headline. We don't have the detail. But for a global manufacturer, it frames the supply chain question. You can diversify, but the gravity of Chinese production is huge.
+EMMA: And the South China Morning Post has a piece on how overseas expansion puts supply chain resilience, business agility and trust to the test.
+MICHAEL: Then there's the European angle. The FT reports Europe's carmakers, including Volkswagen and Renault, are using AI to boost productivity and match the speed of development of their Chinese rivals. The Guardian asks why Europe's carmakers are scrambling to scale back their operations. And the FT says EU capitals are in messy talks over cars and carbon, with Paris, Berlin and Rome trading concessions on combustion engines, biofuels and carbon costs in what it calls a crunch week for European industrial policy.
+EMMA: Why should an HVAC company care about cars?
+MICHAEL: Because it's the same playbook. Chinese competition, carbon policy and pressure on European manufacturing all apply to heating and cooling too. Carbon costs especially. How Europe prices carbon affects demand for efficient heating and cooling.
+EMMA: Fair point. Theme two?
+MICHAEL: US industrial policy. Manufacturing Dive reports that analysts and manufacturing groups praised the Bipartisan American Affordability and Jobs Act, a permitting bill that became law Thursday. They say it will provide certainty, lower costs and save billions a year. CNBC says Trump signed it to speed up energy projects.
+EMMA: So faster permitting.
+MICHAEL: Exactly. And faster permitting for energy projects and factories matters for anyone building plants or for customers building data centres or industrial facilities. If permitting gets faster, construction pipelines speed up, which could pull forward HVAC demand. That's analysis, but it follows.
+EMMA: And on capex: Manufacturing Dive reports Amazon is investing two billion dollars in satellite internet production and research and development. And foreign manufacturers including WuXi AppTec, Tenaris, Cortizo and FusionOne are expanding in the US.
+MICHAEL: So the US capex boom continues, at least among the big names.
+EMMA: But The Guardian reports small retailers are reeling from Trump tariffs as the holiday season heats up, with one calling it, quote, just an empty tax.
+MICHAEL: Which is the other side of industrial policy. Tariffs help some and hurt others.
+EMMA: And the third theme, capital allocation?
+MICHAEL: A few deal and balance-sheet stories. CFO Dive reports Herbalife aims to pay down debt over the next three years, using cash flow to reduce net debt to one billion dollars. The FT reports private equity group Clearlake is selling a stake to Hunter Point Capital instead of going for an IPO, raising cash from private investors for acquisitions and new funds. And the FT also looks at how Blackstone became Big Pharma's banker, with companies from Pfizer to Johnson and Johnson turning to private capital to share the cost of clinical development.
+EMMA: So private capital is becoming a real alternative to banks and public markets.
+MICHAEL: Right. For a company like Carrier, that widens the funding toolkit. For large projects, private capital partnerships are increasingly an option. With rates rising, that's worth knowing.
+EMMA: And deleveraging, like Herbalife's, makes more sense when rates are rising.
+MICHAEL: Exactly. Every dollar of debt paid down is a dollar that doesn't reprice higher.
+EMMA: And on the HVAC side?
+MICHAEL: Just one item. ACHR News has a piece on technician hiring, suggesting your next technician might already be in your network. The skilled labour shortage is still a theme for the industry.
+EMMA: Let's look at the calendar.
+MICHAEL: Today at half past one Dublin time, the E-C-B's president-designate, Hernandez de Cos, speaks. With Moulin already saying a hike is likely, listen for whether he backs that.
+EMMA: Then the big one.
+MICHAEL: Wednesday at seven in the evening Dublin time, the Fed decision. The forecast is a rise in the federal funds rate to four and a quarter percent from four percent. We also get the economic projections and the statement, and then the press conference at half past seven.
+EMMA: The FT's week-ahead piece asks whether the Fed will drop any hints about the path of interest rates in twenty twenty-seven.
+MICHAEL: Exactly. The projections will show whether more hikes are pencilled in for next year. That matters more than the hike itself, because the hike is already expected.
+EMMA: And the timing matters. Seven in the evening Dublin time is after European close, so if there's a surprise, the overnight market will react before we're back at our desks.
+MICHAEL: Good point. Then Thursday at half past one Dublin time, US CPI. Headline is forecast at minus zero point one percent on the month, after plus zero point four. Year on year, it's forecast at three point seven percent, unchanged. Core is forecast at zero point two percent on the month, after zero point three, and two point nine percent year on year, up from two point six.
+EMMA: So headline inflation is flat on the year while core rises. That's an awkward mix.
+MICHAEL: Very awkward. If core comes in hot right after a Fed hike, it supports more hikes. And remember, wages are only up three percent while inflation is at three point seven. That's a squeeze on households.
+EMMA: Then Friday at seven in the morning Dublin time, UK GDP, forecast at zero point one percent month on month, after zero point two.
+MICHAEL: Weak UK growth is worth watching for sterling.
+EMMA: And practically, avoid large FX execution around Wednesday evening and Thursday lunchtime. And make sure any hedges you need are in place before Wednesday.
+MICHAEL: Agreed.
+EMMA: Let's close. Here's a question to take into the office. With H-S-B-C pausing tech work and StanChart's security upgrade causing an outage, which of our countries relies on a single bank, and if that bank went offline for two days, how would we make payments?
+MICHAEL: A good one. And I'd add: with the dollar up more than one percent against the euro and pound this week, are the translation hedges where we want them before the Fed on Wednesday?
+EMMA: Two good questions for a busy week. That's the brief for Monday the seventh of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
