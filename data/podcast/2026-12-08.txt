@@ -1,0 +1,127 @@
+EMMA: Good morning, it's Tuesday the eighth of December, and this is your Daily Treasury Brief. Today: Carrier has launched a new residential product line, UniCredit is closing in on control of Commerzbank, and the E-C-B is all but telling markets a rate hike is coming, while the Fed decides tomorrow night.
+MICHAEL: Morning, Emma. And for once, our own company is in the news. Let's start there.
+EMMA: Let's. The watchlist, and first Carrier. PR Newswire reports that Carrier has launched WeatherMaker by Carrier, further expanding its residential HVAC product portfolio.
+MICHAEL: That's all the detail we have from the release, so I won't speculate on the product itself. But a new residential line is a meaningful event.
+EMMA: From a treasury and F-P-and-A angle, what would you look at?
+MICHAEL: Two things. First, how the launch is reflected in the residential revenue forecast, including whether it adds to existing volume or partly replaces older products. Second, working capital. New product lines usually mean inventory build ahead of sales, which ties up cash before the revenue arrives.
+EMMA: And for treasury, more inventory means more cash needed in the operating entities, so the cash forecast should reflect the launch timing.
+MICHAEL: Right. And it connects to something later in the show, a possible refrigerant transition, which could matter for any new residential line.
+EMMA: We'll come back to that in the strategy corner. Next, UniCredit, the biggest bank story for us today.
+MICHAEL: Bloomberg reports UniCredit is closing in on control of Commerzbank, with its stake nearing fifty percent. And a separate Bloomberg story says Commerzbank managers are bracing for cuts after UniCredit's victory.
+EMMA: So the governance fight we've been following looks largely won.
+MICHAEL: It does. And the practical implication for corporate clients is consolidation. If UniCredit effectively controls Commerzbank, two banks that might sit separately on a bank panel start to look like one group.
+EMMA: Which matters for counterparty limits. If Carrier has deposits or credit lines with both, the combined exposure to one group could be bigger than intended. I'd review that now, not after the integration.
+MICHAEL: And cuts at Commerzbank could affect service teams. Worth asking relationship managers about continuity.
+EMMA: Agreed. There's another UniCredit item. Reuters reports that UniCredit Russia is suing the bank's German unit for over five hundred million dollars, according to legal filings.
+MICHAEL: That's an unusual one, a subsidiary suing a sister unit.
+EMMA: It is. We don't have more detail, so I'd treat it as a litigation risk to watch. Next, J-P Morgan.
+MICHAEL: Bloomberg reports J-P Morgan has named former House Speaker Ryan to its board. It's a governance change with no direct impact on services. And there's a Bloomberg feature tracking global cyberattacks and outages, from J-P Morgan to L-G.
+EMMA: Cyber resilience keeps coming up. J-P Morgan also appeared in a few research stories: they see nearly thirty percent upside for Asian stocks but warn of Fed risk, and they downgraded G-E Vernova, citing an expected peak in AI capital spending. Those are analyst views, not news about the bank.
+MICHAEL: Although the G-E Vernova call is interesting for anyone tracking data centre demand. An expected peak in AI capex would matter for industrial suppliers.
+EMMA: Good point. Worth keeping in mind for our own data centre business. And H-S-B-C?
+MICHAEL: Forbes reports H-S-B-C signed up one hundred thousand stablecoin users in a month, and then the balances stopped growing.
+EMMA: That's telling. Lots of sign-ups but balances not growing suggests limited real demand, at least so far, for a bank-issued token among retail users.
+MICHAEL: And the South China Morning Post reports Hong Kong police are probing eleven reports of unauthorised H-S-B-C ATM withdrawals in Britain.
+EMMA: That's consumer fraud. Not material for us. Nothing today on Trane, Lennox, Johnson Controls, B-N-P Paribas or Barclays directly, though B-N-P comes up later in a tokenisation story.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead, Michael.
+MICHAEL: CNBC reports the dollar has eased ahead of a likely Fed rate hike this week. Euro-dollar rose zero point five nine percent to one point zero eight six five. On the week, it's down just zero point two seven percent.
+EMMA: So the euro has recovered some of last week's losses. It's still below where it was a week ago, but the bleeding has stopped for now.
+MICHAEL: Sterling also bounced. Cable is up zero point two nine percent to one point two nine eight six, and down zero point four eight percent on the week. Euro-sterling is up zero point three one percent to zero point eight three six seven, so the euro did a bit better than the pound.
+EMMA: And the yen?
+MICHAEL: Dollar-yen fell zero point three eight percent to one hundred and sixty point four three. So the yen firmed a little, but it's still around one hundred and sixty. On the week, the dollar is up zero point five percent.
+EMMA: Still in the zone where you keep hedges under review. And the renminbi?
+MICHAEL: Dollar-renminbi is at six point six six five seven, down zero point zero seven percent on the day and up zero point two percent on the week. Calm as usual.
+EMMA: And the peso?
+MICHAEL: Dollar-peso was flat at nineteen point eight zero four on the day, up zero point five four percent on the week. So the peso is holding at its weaker level after last week's slide.
+EMMA: Now the rates.
+MICHAEL: The two-year Treasury yield is at four point seven nine percent and the ten-year at five point zero one percent. Both were unchanged on the day, and up five and eight basis points on the week.
+EMMA: So the ten-year is just above five percent, and yields have pulled back a bit from their highs.
+MICHAEL: Right. And SOFR has slipped to three point nine one percent, down two basis points on the day and seven on the week. Effective Fed funds is three point eight nine percent.
+EMMA: So SOFR is now only two basis points above Fed funds. Dollar repo looks calm going into the meeting.
+MICHAEL: In Europe, the euro short-term rate is at two point four four five percent and SONIA at three point nine eight six percent, both unchanged.
+EMMA: So for cash, nothing has moved yet in Europe. That changes when the E-C-B hikes, which brings us to the big stories.
+MICHAEL: Story one is the E-C-B. Bloomberg reports Nagel says an E-C-B rate hike next week shouldn't come as a surprise. Reuters reports the E-C-B's next boss, de Cos, backs measured tightening. And the FT reports Pablo Hernández de Cos vowed to act decisively in the event of bond market turmoil. He stressed that the fight against inflation must not be compromised by the financing needs of heavily indebted governments.
+EMMA: That's a strong message from the incoming president. Measured tightening, but no backing down for governments with big debts.
+MICHAEL: Exactly. And when a policymaker says a hike shouldn't come as a surprise, that's about as clear as central banks get.
+EMMA: So what does it mean for treasury?
+MICHAEL: A euro hike next week looks all but certain. The euro short-term rate will move up after the meeting.
+EMMA: For euro cash, I'd keep deposits short so they roll into the higher rate quickly. Locking euro cash into a fixed term now means missing that step up.
+MICHAEL: And on the borrowing side, any euro floating-rate debt or intercompany loans priced off euro rates will cost more.
+EMMA: The bond market line also matters. If de Cos is saying the E-C-B will act if there's bond market turmoil, he's acknowledging the risk. That's analysis, but if spreads on weaker government bonds widen, banks in those countries could feel it, which matters for counterparty risk.
+MICHAEL: Story two is trade. Bloomberg reports the EU is launching a tariff and export-curb plan to break its dependence on China.
+EMMA: That's a significant change for European industrial policy.
+MICHAEL: It is. For a US manufacturer with European plants, the question is what this does to costs. If the EU puts new levies on Chinese imports, and those plants use Chinese components, input costs go up.
+EMMA: And there's the export-curb side. If Europe restricts exports to China, that could affect sales of European-made products there.
+MICHAEL: Right. It pairs with two other stories. The Wall Street Journal says a third of everything is now made in China, and that it's a huge problem for everyone else. And the FT reports the US is in talks with Glencore and First Quantum to build a copper smelter, as Washington seeks to expand domestic processing capacity to break China's dominance in metals.
+EMMA: Metals supply is worth watching for any manufacturer.
+MICHAEL: Exactly. Both the US and the EU are now actively trying to reduce reliance on China for key inputs. For procurement and for treasury's commodity and FX views, that's a structural shift.
+EMMA: And the FT also reports Chinese chip smugglers are looking to Europe after a US crackdown on illegal trading through south-east Asia. So trade controls are pushing activity to new routes.
+MICHAEL: Which is a reminder that sanctions and export-control compliance has to keep up with where trade actually flows.
+EMMA: Story three is closer to home for treasury. Banking Dive reports Bank of America is targeting treasury teams' time crunch. Its CashPro platform has added account hierarchies, among a handful of new tools to simplify digital banking administration for corporate clients.
+MICHAEL: Account hierarchies, explain why that matters.
+EMMA: For a big multinational with hundreds of accounts, the admin is painful. Who can see which accounts, who can approve which payments, how accounts are grouped by region or entity. Tools that let you organise accounts into a hierarchy make entitlements and visibility much easier to manage.
+MICHAEL: So it's a benchmark.
+EMMA: Exactly. Even if Bank of America isn't one of the core relationship banks, it's a useful reference point when you ask your own banks about their portals. If one bank offers this, ask the others when they will.
+MICHAEL: And Treasury and Risk has a piece titled trapped cash is a pervasive problem.
+EMMA: A perennial issue for any multinational. Cash stuck in countries with controls, or in entities where it's hard to move. Better account structures and visibility don't solve it, but they help you see the size of it.
+MICHAEL: Story four is tokenisation, and today it has become a corporate treasury story.
+EMMA: Several items here. Lloyds has launched a private digital asset wallet that lets corporate and institutional clients move commercial bank deposits into tokenised deposits on a public blockchain. Bloomberg covered it too.
+MICHAEL: That's the first one aimed squarely at corporate clients.
+EMMA: Right. Then the F-C-A and the Bank of England have set out a path to transform UK wholesale markets through tokenisation. LCH has completed three tokenised collateral pilots, showing how tokenisation can speed up collateral movement and improve liquidity management across markets, including outside normal settlement hours.
+MICHAEL: And one of your banks is involved too.
+EMMA: Yes. Finextra reports a group of banks, including B-N-P Paribas, Morgan Stanley and S-B-I Group, has invested in Seturion, a pan-European settlement platform for tokenised assets founded by Boerse Stuttgart Group last year.
+MICHAEL: So what's the so what for Carrier's treasury?
+EMMA: Tokenised deposits mean settlement around the clock, including weekends. For a global treasury, that could eventually mean moving cash between entities at any hour, which helps with liquidity across time zones. I'd ask the relationship banks about their roadmaps. B-N-P is clearly investing.
+MICHAEL: And on the fintech side, TreasurUp and Hercle are bringing stablecoin payments into European business banking. And Continuum has partnered with Velocity for twenty-four seven stablecoin settlement.
+EMMA: Although the H-S-B-C story is a useful reality check. Sign-ups are easy. Sustained balances are harder.
+MICHAEL: Let's do the quick round of treasury, payments and banking.
+EMMA: Go. First, security incidents. Interac, the Canadian payments network, says it has suffered an AI-assisted data security incident.
+MICHAEL: Another one. AI-assisted attacks are no longer theoretical.
+EMMA: And Metro Bank says it has finally fixed an outage that locked thousands of business customers out of their accounts for several days.
+MICHAEL: Several days is a long time for a business.
+EMMA: It is. That's the case for bank redundancy in one sentence. If your only bank in a country goes down for several days, can you still pay suppliers and staff?
+MICHAEL: On AI governance, CFO Dive reports Bain and Company says chief financial officers must manage AI agents like employees, with dedicated owners and budgets to help keep costs down. IBM expects AI token spending to rise forty-nine percent in twenty twenty-seven. And Redberry is launching liability insurance for businesses that let AI agents act on their behalf, priced on each agent's risk level.
+EMMA: Insurance for AI agents tells you where the market thinks the risk is. For treasury, any agent touching payments needs an owner, limits and a control framework.
+MICHAEL: In banking, National Bank of Canada is bringing Wise Platform's international payments technology into its retail digital banking. And U-S Bank has named Shankar Arumugavelu, a Verizon veteran, as chief information and technology officer.
+EMMA: And the BIS has warned that ballooning AI debt could crowd out weak government borrowers. It found only a small, short-lived rise in Treasury yields so far, but says bond issuance will be higher in future.
+MICHAEL: That's worth noting for anyone thinking about long-term funding costs. More competition for bond investors could mean higher borrowing costs for everyone.
+EMMA: And the FT has a related piece, investment-grade inflation, saying top credit ratings are opening the way for complex deals to fund the AI boom, and that retirement savings could be at risk.
+MICHAEL: Plus one on credit appetite. The FT reports Europe's corporate borrowers are leaning back into leverage, with the region's chief executives finally regaining their nerve.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. I want to start with HVAC, because there's a story that matters a lot for Carrier. ACHR News reports the midterm results could lead to an A3 refrigerant transition.
+EMMA: What do we know about it?
+MICHAEL: Only the headline, so I won't speculate on the details or the timing. But any refrigerant transition is a big event for HVAC manufacturers. It changes product design, certification, production lines and inventory.
+EMMA: And for treasury and F-P-and-A?
+MICHAEL: It affects capex timing, inventory planning and possibly write-downs on old stock if products have to change. And it lands right as Carrier launches a new residential line. The question for the strategy team is whether the refrigerant scenario is built into the product and inventory plan.
+EMMA: That's a good question to raise. What else?
+MICHAEL: Two more from ACHR News. A piece called Smart Chillers Go Beyond the Alarm, about smarter controls in commercial cooling. And an HVAC veteran has launched an independent distribution business. Distribution changes matter for channel strategy.
+EMMA: And on M-and-A?
+MICHAEL: Some big deals that didn't happen. The FT reports Tesla and SpaceX have ended talks on a tie-up after failing to agree terms including a valuation. It calls it Elon Musk's three point six trillion dollar merger maths collapsing. And Glencore's chief executive, Gary Nagle, says the case for a Rio Tinto mega-merger hasn't changed, even though he couldn't seal it this year.
+EMMA: So mega-deals are hard to get done.
+MICHAEL: Yes. On the private equity side, Clearlake is selling a stake to Hunter Point Capital instead of going for an IPO, and Cinven is exploring a stake sale to bolster its planned fundraising. Private equity firms are getting creative about raising money.
+EMMA: And the FT says companies are finding novel ways to use bankruptcy protection, with Chapter Eleven being used for a range of commercial goals. Sky News reports Capita's lenders have hired FTI Consulting as an emergency cash call looms.
+MICHAEL: That's worth noting for counterparty risk. If a supplier or customer uses Chapter Eleven creatively, payment terms and receivables can be affected.
+EMMA: And industrial automation?
+MICHAEL: Manufacturing Dive reports physical AI funding surged in twenty twenty-six, driven by Bezos' Prometheus startup. Industrial automation and robotics made up more than eighty-six percent of all manufacturing technology deal capital this year, according to S-and-P Global. And Archer Aviation is cutting more than four hundred workers across units it acquired from Boeing.
+EMMA: Let's look at the calendar.
+MICHAEL: Nothing major on today's calendar. Tomorrow, Wednesday, at seven in the evening Dublin time, the Fed decision. The forecast is four and a quarter percent, up from four percent, with the statement and economic projections at the same time. The press conference is at half past seven.
+EMMA: CNBC says the Fed's looming rate increase is the easy part, and what comes next will be harder.
+MICHAEL: Exactly. And Bloomberg reports bond traders guessing the Fed's path in twenty twenty-seven are casting a wide net. So the projections matter more than the hike itself.
+EMMA: Then Thursday?
+MICHAEL: US CPI at half past one Dublin time. Headline is forecast at minus zero point one percent on the month, and three point seven percent year on year, unchanged. Core is forecast at zero point two percent on the month and two point nine percent year on year, up from two point six.
+EMMA: And Friday?
+MICHAEL: UK GDP at seven in the morning, forecast at zero point one percent month on month, after zero point two.
+EMMA: And next week, the E-C-B, where Nagel says a hike shouldn't come as a surprise. Practically, get any hedges done before tomorrow evening, and avoid big FX trades around the Fed and CPI.
+MICHAEL: Agreed.
+EMMA: Before we close, let's make this practical. Michael, if you were sitting on a treasury desk today, the day before a Fed decision, what would be on your checklist?
+MICHAEL: First, the dollar funding position. With SOFR at three point nine one percent and a hike to four and a quarter forecast, floating-rate dollar costs are about to step up. I'd know exactly how much floating exposure we have and when each loan resets.
+EMMA: Second?
+MICHAEL: Second, hedges. The dollar eased yesterday, with euro-dollar back up to one point zero eight six five. If there are euro or sterling hedges planned for this month, this calmer moment before the meeting could be a reasonable window. After tomorrow night, prices could move sharply either way.
+EMMA: And from my side, cash. Dollar cash should be kept short so it reprices higher after a hike. Euro cash too, given what Nagel and de Cos are saying about next week. Neither side argues for locking in long deposits right now.
+MICHAEL: And third, communication. Make sure F-P-and-A knows the rate assumptions in the forecast may need updating after Wednesday and again after the E-C-B next week.
+EMMA: That's a good point. Two central bank hikes in two weeks is exactly the kind of thing that makes a forecast go stale quickly.
+EMMA: Let's close. A question to take into the office. With UniCredit nearing control of Commerzbank, what's our combined exposure to the group, and does that still fit our counterparty limits?
+MICHAEL: And I'd add: with a possible refrigerant transition ahead, is the WeatherMaker launch plan built to handle it?
+EMMA: Two good questions. That's the brief for Tuesday the eighth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, on Fed day.
