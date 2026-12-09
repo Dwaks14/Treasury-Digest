@@ -1,0 +1,110 @@
+EMMA: Good morning, it's Wednesday the ninth of December, and this is your Daily Treasury Brief. Today: Samsung has made a record fourteen and a half billion dollar move into data centre cooling, J-P Morgan is investigating an alleged data breach, and it's Fed day, with a rate decision tonight at seven Dublin time.
+MICHAEL: Morning, Emma. That Samsung deal lands right in Carrier's backyard, and the Fed is expected to hike tonight. Plenty to cover.
+EMMA: Let's start with the watchlist, and with J-P Morgan, which has several stories today. The main one: Reuters, CNBC and Barron's all report that J-P Morgan is investigating an alleged data breach, and says it has found no evidence of a leak.
+MICHAEL: So the bank is saying, so far, nothing has leaked.
+EMMA: That's the position. But for a corporate client, I'd still make a quick call. Confirm with the coverage team that no corporate client data or payment channels are affected, and ask whether they recommend any changes, such as rotating credentials on the host-to-host or API connections.
+MICHAEL: Is that overkill if they say there's no evidence?
+EMMA: I don't think so. It costs a phone call. And Barron's adds that Jamie Dimon has bigger tech worries, so the bank clearly sees cyber as a wider issue. Bloomberg also reports J-P Morgan shares quickly fell to a session low, leading banks lower, though we don't know whether that was connected.
+MICHAEL: Fair. Other J-P Morgan items: Banking Dive reports former House Speaker Paul Ryan has joined J-P Morgan's board, and has been appointed to the bank's risk committee. And Bloomberg reports J-P Morgan's credit-card boss is heading to Wells Fargo.
+EMMA: Governance and leadership changes, neither affecting treasury services directly. Anything else on J-P Morgan?
+MICHAEL: A J-P Morgan banker, Charlie Bouckaert, told CNBC that regulatory change has been positive for M-and-A and that will continue. That's a view, not news about the bank, but it fits today's big deal.
+EMMA: Then H-S-B-C. Bloomberg reports Wall Street veteran Ida Liu is shaking up H-S-B-C's bet on big fortunes. That's wealth management, not corporate banking, so it doesn't change much for us.
+MICHAEL: And UniCredit?
+EMMA: The Wall Street Journal reports UniCredit is pushing for no-confidence votes on Commerzbank executives. The takeover fight continues, so keep watching combined exposure if Carrier banks with both. Barclays appears only in an interview about a retailer leaving footwear, which isn't relevant to us. And nothing on Carrier, Trane, Lennox, Johnson Controls or B-N-P Paribas today.
+MICHAEL: Let's move to rates and FX.
+EMMA: One thing first. Today's snapshot has no currency data, so I can't quote euro-dollar, cable, yen, renminbi or peso this morning. We'll stick to rates and the news.
+MICHAEL: Fair enough. Starting with dollar money markets. SOFR is at three point nine one percent, unchanged on the day and down twelve basis points on the week. Effective Fed funds is at three point eight nine percent, flat.
+EMMA: So a week ago SOFR was running well above Fed funds, and now it's only two basis points above. Dollar repo has calmed right down going into the meeting.
+MICHAEL: Treasury yields. The two-year is at four point eight three percent, up four basis points on the day and down one on the week. The ten-year is at five point zero one percent, flat on the day and down five on the week.
+EMMA: The Wall Street Journal says US Treasury yields rose ahead of the Fed decision, while euro-zone bond yields fell.
+MICHAEL: Right. So rising US yields and falling euro yields means the gap between them is widening, and that usually supports the dollar.
+EMMA: Which links to one of our big stories. In Europe, the euro short-term rate is at two point four four five percent and SONIA at three point nine eight six five percent, both unchanged.
+MICHAEL: And one more market note. Reuters and CNBC report gold edged down as traders braced for the Fed's final rate decision of the year.
+EMMA: So the market is holding its breath. Let's move to the big stories, starting with the one that matters most for Carrier.
+MICHAEL: The FT reports Samsung is taking over US data centre cooling group Modexus in a record fourteen and a half billion dollar deal. It's set to be the largest takeover by a South Korean company.
+EMMA: That's a huge number for a cooling business.
+MICHAEL: It is. And it tells you how much value buyers now see in data centre cooling. A company like Samsung, with deep pockets and a big presence in electronics, entering cooling at that scale changes the competitive picture.
+EMMA: So what's the so what for Carrier?
+MICHAEL: A few things. First, competition. A well-funded new entrant in data centre cooling raises the stakes for anyone already in the segment, including Carrier. Second, valuation. Fourteen and a half billion dollars sets a marker for what data centre cooling assets are worth. That matters for any M-and-A conversations in the sector, whether Carrier is buying or thinking about how investors value its own data centre business.
+EMMA: And third?
+MICHAEL: Strategy. The question is whether Carrier's data centre offer stands out enough against a competitor with Samsung's resources. That's a question for the strategy team, not treasury, but treasury will be involved if the answer is to invest or acquire.
+EMMA: And from my side, if the sector is consolidating at these prices, deal readiness matters again. Committed facilities, access to cash, and the ability to fund a transaction quickly.
+MICHAEL: There's a counterpoint, though. Paying top prices for AI-linked assets is a bet that demand keeps growing.
+EMMA: And there's AI-market nervousness today. The FT reports the US stock rebound fizzled as Nvidia fell further, and Bloomberg says Treasuries gained across the curve as traders eyed risks to the AI trade. The FT also asks whether Oracle bonds are too big to flail, saying investors are pricing the company as a fallen angel.
+MICHAEL: A fallen angel being a company whose credit rating has been cut from investment grade to junk.
+EMMA: Right. And the FT has another piece, investment-grade inflation, saying top credit ratings are opening the way for complex deals to fund the AI boom, and that retirement savings could be at risk.
+MICHAEL: So the AI story cuts both ways. Huge deals on one side, jittery markets on the other.
+EMMA: Story two is the dollar. The FT reports the surging dollar is hitting lucrative carry trades. Growing expectations of US rate rises have made the greenback more attractive and weighed on emerging-market and commodity currencies.
+MICHAEL: Explain carry trades for anyone who hasn't traded them.
+EMMA: A carry trade is borrowing in a low-yielding currency and investing in a higher-yielding one to earn the interest difference. Emerging-market currencies are popular targets because their rates tend to be high. When the dollar surges, those trades get squeezed and investors pull out, which can make emerging-market currencies fall quickly.
+MICHAEL: And the peso is one of the big ones.
+EMMA: Right. Mexico is one of Carrier's key currencies. We don't have today's peso rate in the snapshot, but the FT story says emerging-market currencies are under pressure. So watch peso exposure closely. Carry unwinds can move a currency fast.
+MICHAEL: What's the practical response?
+EMMA: Check peso hedge cover and any forward contracts that roll soon. If there are peso payables or receivables in the next few weeks, look at whether they're hedged. And keep the Fed in mind. If the Fed sounds hawkish tonight, the pressure on emerging-market currencies could build.
+MICHAEL: And the renminbi?
+EMMA: The FT says emerging-market currencies generally. We don't have renminbi data today, so I'd just keep watching.
+MICHAEL: Story three is Europe. The Wall Street Journal reports German industrial production slumped ahead of the E-C-B rate call.
+EMMA: That's an awkward combination. The E-C-B is preparing to hike while German industry is weakening.
+MICHAEL: And Bloomberg reports Vujcic told Euronews that measured E-C-B rate increases are appropriate. So the E-C-B looks set to go ahead despite the weak data.
+EMMA: For Carrier, the issue is demand. Germany is a major industrial market. If German production is slumping, that could mean weaker orders for commercial and industrial HVAC in Europe. That's analysis, but it follows.
+MICHAEL: And on the funding side, euro rates are about to rise. So you could have weaker European demand and higher euro funding costs at the same time.
+EMMA: Which is the kind of squeeze F-P-and-A should know about. For euro cash, I'd still keep tenors short to catch the hike. For euro borrowing, the cost is going up.
+MICHAEL: The E-C-B's chief economist, Philip Lane, also gave an interview to Le Monde. We only have the title, so I won't speculate on what he said.
+EMMA: Story four is bank regulation, and it's more relevant to treasury than it sounds. The Basel Committee has published a targeted review of its Principles for Sound Liquidity Risk Management and Supervision. It says the principles remain relevant and don't need a major overhaul.
+MICHAEL: Why should a corporate treasurer care about bank liquidity rules?
+EMMA: Because they shape how banks value our deposits and price the committed credit lines they give us. When liquidity rules tighten, banks often become pickier about which corporate deposits they want, or charge more for undrawn facilities. The Basel Committee saying no major overhaul is needed suggests no big change is coming.
+MICHAEL: So stability.
+EMMA: That's my read. It's one less thing to worry about in next year's bank negotiations. There's also a Finextra community piece about the twenty twenty-seven affordability shock and why lenders need to rethink liquidity risk. We only have the title.
+MICHAEL: And regulation is keeping the pressure on banks elsewhere. The FT reports US regulators are keeping Citi under consent orders. Watchdogs told the bank it hadn't done enough to have the punitive measures lifted, which is a blow to its turnaround effort.
+EMMA: Citi isn't on our watchlist, but it's a big transaction bank for many multinationals. Consent orders can limit a bank's ability to grow or launch new products, which matters if you're relying on it.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: One for us in Dublin first. Fire, the Irish and UK payments provider, has launched SEPA Instant payments for all customers. Payments can be sent and received within seconds, twenty-four hours a day, three hundred and sixty-five days a year.
+MICHAEL: Instant euro payments around the clock.
+EMMA: And it fits a wider trend. Treasury and Risk has a piece on making cross-border instant payments a reality. Instant payments are moving from domestic to cross-border, and that will change how we think about cash buffers and cut-off times.
+MICHAEL: What does instant change for a treasury team in practice?
+EMMA: Three things. First, cut-off times start to matter less. If a supplier payment can settle in seconds at any hour, you no longer have to push everything out before mid-afternoon to make the same-day window. Second, cash buffers. Part of the reason entities hold extra cash is the uncertainty over when incoming payments will land. Faster, predictable settlement lets you run leaner balances and sweep more to the centre. Third, controls. A payment that settles in seconds can't be recalled the way a slower one sometimes can, so fraud checks, like verification of payee, have to happen before release, not after.
+MICHAEL: So faster isn't automatically safer.
+EMMA: No. Faster rewards good controls and punishes weak ones. It's worth asking our Irish banks when they'll offer SEPA Instant across all our accounts, and asking our controls team whether the approval workflow is ready for it.
+MICHAEL: In the US, Payments Dive reports Fiserv and Walmart are finally rolling out their real-time, pay-by-bank option online and in Walmart's app.
+EMMA: Pay-by-bank in retail matters more for consumer businesses than for us, but it shows real-time rails gaining scale in the US.
+MICHAEL: Then cyber, which is everywhere this week. Finextra reports the US State Department took an overseas payments system for American diplomats offline two weeks ago after a cyberattack.
+EMMA: A government payment system being hacked is a striking example. Payment systems are clearly a target.
+MICHAEL: And Coinbase's chief financial officer told a Goldman Sachs conference the company is racing to harden its systems, saying, quote, every single company out there is more vulnerable to a cyberattack. Politico reports Trump's AI task force has summoned chief executives for a cybersecurity roundtable.
+EMMA: And on the encryption theme, the Stripe-backed blockchain Tempo has launched a post-quantum security group with BitGo, Coinbase and Stripe.
+MICHAEL: So the post-quantum, AI and encryption worries we've been discussing are bringing whole industries together.
+EMMA: In AI governance, the New York State Department of Financial Services is asking banks, fintechs and AI developers to detail how agents are trained, how they decide to take action and how unauthorised actions are prevented.
+MICHAEL: That's exactly the control question for any AI agent touching payments. Payments Dive also has a piece on how to trust AI agent payments.
+EMMA: And CFO Dive argues the next finance stack will be built, not bought, as finance teams swap software licences for AI agents. Separately, an AI cost management startup, Crystil, has raised six million dollars to help track AI usage.
+MICHAEL: In payments infrastructure, MoneyGram has completed its move to fully cloud-based infrastructure, migrating its remaining mainframe applications. Pliant and Sabre are bringing virtual card payments to the US travel market.
+EMMA: Virtual cards for travel are relevant if Carrier looks at how it pays for business travel. And in market infrastructure, ClearToken, a London clearing house for digital assets, has become the first new central counterparty authorised by the Bank of England in over a decade.
+MICHAEL: And on private capital, the FT reports the US has announced final rules opening retirement funds to private equity, though they fall short of the industry's initial hopes.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. We've covered the Samsung deal, so I want to pick up three other threads: trade and China, input costs, and HVAC itself. Start with trade. IndustryWeek reports the US trade deficit has widened to its highest level in nineteen months.
+EMMA: Despite all the tariffs.
+MICHAEL: Despite the tariffs, which is notable. And a Washington Post opinion piece argues Trump's tariffs will leave the solar industry with a nasty burn. So tariffs are hurting some US industries even as the deficit grows.
+EMMA: And China?
+MICHAEL: CNBC reports, citing CSIS, that China spent more than five trillion dollars on industrial policy from twenty nineteen to twenty twenty-four, more than five times what the US spent. And the FT reports Chinese chip smugglers are looking to Europe after a US crackdown in south-east Asia.
+EMMA: Five times the US. That's a big gap.
+MICHAEL: It is. And H-B-R has a piece on how multinationals can compete with a new generation of companies in China, using examples from consumer goods, beauty and restaurants. For an industrial company, the lesson is the same: Chinese competitors are well funded and moving fast.
+EMMA: The second thread, input costs?
+MICHAEL: Manufacturing Dive reports, citing the National Association of Manufacturers, that manufacturers' fourth-quarter outlook has improved, but rising raw-material costs rank as their top business challenge. And the FT reports US diesel prices are expected to stay elevated in twenty twenty-seven, more than twenty-five percent above pre-war levels, as the Iran war reverberates and the country struggles to contain inflation.
+EMMA: Raw materials and diesel together means production and freight costs both going up.
+MICHAEL: Exactly. And small businesses are feeling it too. CFO Dive reports small business optimism has slumped to a two-year low amid labour shortages, with immigration restrictions and baby-boomer retirements shrinking the workforce. Many HVAC contractors are small businesses, so that matters for the channel.
+EMMA: So the question for F-P-and-A is whether the twenty twenty-seven budget has realistic input and freight cost assumptions.
+MICHAEL: And for treasury, whether any of those costs can be hedged. Diesel and some metals can be, at least partly.
+EMMA: And the third thread, HVAC?
+MICHAEL: Two pieces from ACHR News. One on heat pump retrofits, saying they're more than swapping boxes. And seven predictions for HVAC in twenty twenty-seven. We only have the titles, so I won't guess the content. But heat pump retrofits are clearly a theme for the industry heading into next year.
+EMMA: And with German industry slumping and power prices high in Europe, how heat pump demand holds up will be one to watch.
+MICHAEL: Agreed. One last item: H-B-R has an interview with T-S-M-C founder Morris Chang on building a company the world depends on, and enduring in a volatile world. A good read for anyone thinking about resilience.
+EMMA: Let's look at the calendar.
+MICHAEL: Tonight at seven Dublin time, the Fed decision. The forecast is a rise to four and a quarter percent from four percent. The statement and economic projections come at the same time, and the press conference is at half past seven.
+EMMA: Bloomberg has a piece suggesting the Fed will be cautious on its twenty twenty-seven rate outlook.
+MICHAEL: Right. The hike is expected. The projections and the tone of the press conference are where the surprise could come. A cautious outlook for next year could ease the pressure on the dollar. A hawkish one could add to it, and that would hit emerging-market currencies like the peso.
+EMMA: Tomorrow at half past one, US CPI.
+MICHAEL: Headline is forecast at minus zero point one percent on the month and three point seven percent year on year, unchanged. Core is forecast at zero point two percent on the month and two point nine percent year on year, up from two point six.
+EMMA: And Friday at seven in the morning, UK GDP, forecast at zero point one percent month on month, after zero point two. Then next week, the E-C-B, where a hike looks likely.
+MICHAEL: Practically, have hedges and conversions done before tonight. The Fed comes after European close, so the market will react overnight.
+EMMA: Right. If there's a big move, you'll see it when you wake up tomorrow. Better to be positioned before than to chase it after. Let's close. Here's a question to take into the office. With Samsung paying fourteen and a half billion dollars for a data centre cooling business, how does the market now value Carrier's own data centre business, and is the strategy team thinking about that?
+MICHAEL: And I'd add: with the dollar squeezing carry trades, how much of our peso exposure is hedged going into tonight's Fed decision?
+EMMA: Two good questions for Fed day. That's the brief for Wednesday the ninth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, after the Fed.
