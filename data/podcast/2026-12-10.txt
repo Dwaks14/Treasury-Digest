@@ -1,0 +1,118 @@
+EMMA: Good morning, it's Thursday the tenth of December, and this is your Daily Treasury Brief. Today: the Fed has raised rates and pencilled in two more hikes for next year, Johnson Controls has announced a nine billion dollar share buyback, and US inflation data lands at half past one this afternoon.
+MICHAEL: Morning, Emma. The Fed delivered, and it was hawkish. Plenty to unpack, and a big peer story too.
+EMMA: Let's start with the watchlist, and with that peer story. PR Newswire reports Johnson Controls has announced a nine billion dollar share repurchase programme.
+MICHAEL: Nine billion dollars is a big number for a buyback.
+EMMA: It is. Michael, what's the read for Carrier?
+MICHAEL: It's a statement about capital allocation. A direct peer is choosing to return a large amount of cash to shareholders. That tells you Johnson Controls' management thinks buying its own shares is a better use of cash than other options, at least at today's prices.
+EMMA: And for Carrier?
+MICHAEL: It sets a benchmark. Investors and the board will compare Carrier's own capital allocation with what peers are doing. Is Carrier returning enough? Is it investing enough? Is it keeping enough firepower for acquisitions? A peer buyback this size sharpens those questions.
+EMMA: And from treasury's side, a buyback that size has to be funded from cash flow, balance sheet cash or debt. With the Fed signalling more hikes, the cost of funding buybacks with debt is going up. That's analysis, not anything Johnson Controls said, but it's part of the calculation.
+MICHAEL: There's also a MarketWatch note that Johnson Controls stock underperformed competitors on Wednesday despite daily gains. That's just a market move, not news.
+EMMA: Trane comes up only in a Business Wire release about Mitsubishi Electric Trane HVAC US celebrating its elite contractors at a summit. That's marketing, not material. Next, H-S-B-C.
+MICHAEL: Bloomberg and the South China Morning Post report H-S-B-C has raised its Hong Kong prime rate for the first time in three years.
+EMMA: That matters if Carrier has any Hong Kong dollar borrowing priced off H-S-B-C's prime rate. Borrowing costs in Hong Kong dollars are going up, so check those facilities.
+MICHAEL: And it's a sign that rate rises are spreading beyond the US and Europe.
+EMMA: Right. H-S-B-C also appears in several Bloomberg pieces featuring Ida Liu, who's shaking up the wealth business. She says diversification and broad AI exposure are key, and that volatility is the new normal. That's the private bank, not corporate banking.
+MICHAEL: Then B-N-P Paribas. Bloomberg reports analysts say B-N-P faces a three billion euro litigation risk over Sudan.
+EMMA: That's a credit and reputational overhang on one of our relationship banks. It's an analyst estimate, nothing has been decided, so I'd note it and keep watching.
+MICHAEL: And J-P Morgan, which as usual has a lot going on.
+EMMA: Start with the one that matters most for us.
+MICHAEL: Fortune reports Jamie Dimon said J-P Morgan's recent outage was the bank's own mistake, and warned that AI will bring ten times more errors.
+EMMA: Ten times more errors is a striking thing for a bank chief executive to say.
+MICHAEL: It is. And American Banker reports J-P Morgan is warning of misinformation about cyber threats.
+EMMA: For a corporate client, the useful question is how the outage affected corporate payment channels. Did any payments fail or get delayed? And what are they changing to prevent it happening again?
+MICHAEL: Then spending. Bloomberg reports J-P Morgan's chief financial officer says twenty twenty-seven expenses could reach as high as one hundred and seventeen billion dollars.
+EMMA: A lot of that is likely going into technology and resilience, though the headline doesn't break it down.
+MICHAEL: And on technology, Finextra and Bloomberg report J-P Morgan is setting up an AI Market Lab to build foundation models that find predictive patterns across asset classes. CNBC also reports Jamie Dimon and Goldman Sachs' David Solomon will attend a White House AI security meeting with JD Vance and Jay Clayton.
+EMMA: AI and security everywhere. Anything else?
+MICHAEL: The Wall Street Journal reports a J-P Morgan veteran who clashed with Dimon is leaving with a one hundred and fifteen million dollar bonus. And Banking Dive repeats that Paul Ryan has joined the board. Neither matters for treasury services. Nothing on Carrier, Lennox, UniCredit or Barclays today.
+EMMA: Let's move to rates and FX.
+MICHAEL: A timing note first. The snapshot closes are from Wednesday, mostly before the Fed decision at seven in the evening Dublin time. So they show where markets stood going into the hike, not the full reaction.
+EMMA: Good point. Go ahead.
+MICHAEL: Treasury yields fell into the decision. The two-year closed at four point seven eight percent, down five basis points on the day and eight on the week. The ten-year fell nine basis points to four point nine two percent, down fifteen on the week.
+EMMA: So the ten-year has dropped back below five percent.
+MICHAEL: Right. Bloomberg reported Treasuries gained as traders eyed AI risks before the decision. Then after the decision, the FT reported US stock futures pointing lower on the hawkish projections, while another Bloomberg wrap said futures rose after the hike as Nvidia gained. So the immediate reaction was mixed.
+EMMA: And money markets?
+MICHAEL: SOFR is at three point nine one percent, down eleven basis points on the week. Effective Fed funds is three point eight nine percent. Both are pre-hike numbers, so they should move up from here.
+EMMA: In Europe, the euro short-term rate is two point four four six percent and SONIA three point nine eight five seven percent, both unchanged.
+MICHAEL: Currencies. Reuters reports the dollar jumped against the yen after the Fed delivered its hawkish hike. At Wednesday's close, dollar-yen was at one hundred and sixty-one point one nine, up zero point three three percent on the day.
+EMMA: And that's before the jump Reuters describes. So the yen is likely weaker still this morning. Keep yen hedges under review.
+MICHAEL: Euro-dollar closed at one point zero eight eight, up zero point three one percent on the day. Cable rose zero point four three percent to one point three zero four seven. Euro-sterling is at zero point eight three three nine.
+EMMA: So going into the decision, the euro and the pound were firming against the dollar. A hawkish Fed could reverse some of that today.
+MICHAEL: Dollar-peso fell zero point five percent to nineteen point seven nine six, but it's still up zero point nine five percent on the week. Dollar-renminbi is at six point six seven four four, flat.
+EMMA: The peso recovered a little on the day. But with the FT reporting that the surging dollar is hitting carry trades and weighing on emerging-market currencies, a hawkish Fed puts pressure back on it.
+MICHAEL: And one more market move. Bloomberg reports copper declined as Fed tightening pressured the demand outlook.
+EMMA: Lower copper prices could help input costs for metal-heavy manufacturers, if they last. On to the big stories.
+MICHAEL: Story one is the Fed, of course. CFO Dive reports the Fed raised its main rate by a quarter point, seeking to curb rising inflation. It says robust economic growth and labour market stability gave the central bank room to raise rates for the second time in three months.
+EMMA: And the projections?
+MICHAEL: Reuters reports Fed policymakers see two more rate hikes in twenty twenty-seven, according to their forecasts. The FT says US stocks were set to fall as the forecasts showed more rate rises to come.
+EMMA: So it's not just one hike. It's a path of hikes.
+MICHAEL: Exactly. And J-P Morgan's Bob Michele told Bloomberg the Fed's dot plot reveals, quote, how wrong we all were. He also called the Fed's inflation expectation, quote, pretty nasty.
+EMMA: That's a striking quote from a big bond investor.
+MICHAEL: It is. And CNBC has five key takeaways from the decision and Warsh's press conference. DoubleLine's Jeffrey Gundlach warned of, quote, classic signs of credit deterioration as the Fed points to more hikes.
+EMMA: So what does this mean for a treasury team at a US manufacturer?
+MICHAEL: First, funding costs. SOFR will move up with the hike, so floating-rate dollar debt and intercompany loans priced off SOFR reset higher. Second, the budget. If the Fed expects two more hikes next year, the twenty twenty-seven interest budget should assume further rises, not flat rates.
+EMMA: And on the cash side, dollar cash earns more. Keep it short so it reprices with each hike.
+MICHAEL: Third, credit markets. The FT reports yields on the lowest-rated junk issuers have pulled away sharply, with the gap between triple-C and double-B at its widest since the start of the Covid pandemic. Combined with Gundlach's warning, that suggests credit is getting tighter for weaker borrowers.
+EMMA: Which matters for counterparty risk. Suppliers and customers with weaker credit could feel the squeeze first. Worth keeping an eye on receivables from weaker customers and on critical suppliers' financial health. Before we leave the Fed, let's talk hedging, because a hawkish surprise changes the maths.
+MICHAEL: Go on.
+EMMA: When US rates rise relative to other currencies, the cost of hedging changes. For a US parent hedging euro or yen receivables, forward points move with the rate gap. As dollar rates rise faster than euro or yen rates, selling those currencies forward for dollars gets more favourable, because you pick up more of the rate difference. Buying them forward gets more expensive.
+MICHAEL: So the direction of the hedge matters.
+EMMA: Exactly. If the European and Japanese entities mainly pay dollars to the parent, the hedging economics have just improved slightly. If they mainly buy dollar inputs, it's the other way round. With two more Fed hikes pencilled in for next year and the E-C-B hiking too, it's worth rerunning the hedge cost assumptions for twenty twenty-seven rather than carrying over this year's.
+MICHAEL: And the yen is the extreme case, with the dollar already above one hundred and sixty-one.
+EMMA: Right. A big rate gap and a currency near intervention territory. That's where hedging policy really earns its keep.
+MICHAEL: Story two is the E-C-B, which is next. Reuters reports economists expect the E-C-B to raise rates on December the seventeenth and again next quarter.
+EMMA: So two hikes in Europe too, one next week and one early next year.
+MICHAEL: And Bloomberg reports Lagarde says the E-C-B's measured response on rates has left it well placed.
+EMMA: For euro cash, the advice is the same: keep it short to capture both moves. For euro floating debt and intercompany loans, costs go up. And locally, the Irish Independent reports Irish mortgage rates are now below the EU average but expected to rise as the E-C-B hikes.
+MICHAEL: Which is a reminder that this hits household budgets in Ireland too.
+EMMA: Right. And on the digital euro, Finextra reports Lagarde says digital euro holdings will be capped at around three thousand euros, to ease banks' fears about deposits draining away. The FT reports she says the digital euro will be much better than stablecoins, ahead of an expected deal between member states and the European Parliament.
+MICHAEL: A three thousand euro cap means it's clearly aimed at consumers, not corporate treasury.
+EMMA: Agreed. For us it's one to watch rather than act on. Story three is trade and supply chains.
+MICHAEL: Manufacturing Dive reports China's tightened restrictions on robots are hitting US manufacturing. The new export controls cover robotic hands, actuators and other technologies, and companies are scrambling to change their sourcing strategies.
+EMMA: Why does that matter for an HVAC manufacturer?
+MICHAEL: Automation. Factories increasingly depend on robotics and their components. If those parts come from China and exports are restricted, automation projects could be delayed, or spare parts for existing robots could get harder to find.
+EMMA: So the practical step is checking whether any automation projects or spare parts rely on Chinese components.
+MICHAEL: Exactly. And CNBC reports, citing CSIS, that China spent more than five trillion dollars on industrial policy from twenty nineteen to twenty twenty-four, more than five times the US. China is investing heavily and now controlling exports of the results.
+EMMA: Story four is cyber and AI defences, which have come up all week.
+MICHAEL: The FT reports the UK City minister, Lucy Rigby, has told UK banks to urgently boost their defences against AI, as fears grow about the future of encryption systems.
+EMMA: And the regulators are moving. The Bank of England has held the first meeting of its Systemic Resilience Council, which brings authorities and industry leaders together to strengthen the cyber and operational resilience of the UK financial system. And the E-C-B's Frank Elderson gave a speech on bank resilience in the age of AI and emerging risks to cryptography.
+MICHAEL: And in the US, Banking Dive reports the long-serving lawmaker Waters is urging regulators to prioritise AI issues in finance, citing recent disruptions at banks, ahead of the Financial Stability Oversight Council meeting on Thursday.
+EMMA: And there are real incidents. The FT reports Hargreaves Lansdown client data was obtained in a cyber attack, though customers' money and investments weren't compromised. And American Banker reports Avant, a WebBank partner, was hit by an attack affecting eleven million people.
+MICHAEL: So what's the so what for treasury?
+EMMA: Expect UK banks, and banks generally, to tighten security and authentication on corporate channels. New certificates, stronger authentication, maybe changes to how payment files are signed. Get ahead of it by asking each bank what's coming and when. And keep backup payment routes ready, because security upgrades can cause outages.
+MICHAEL: On fraud, there's a positive example. Finextra reports Mollie has built an AI model with Nvidia that it says detects twenty-seven percent more card fraud.
+EMMA: So AI cuts both ways. It creates new threats and new defences. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: ClearBank, the British real-time clearing and embedded banking player, has agreed to buy Inmar Services as it pushes into the US. Terms weren't disclosed. Anchorage Digital will issue a GENIUS Act-compliant dollar stablecoin called adiUSD with the ADI Foundation.
+MICHAEL: And Truist aims to exit its seven and a half billion dollar insurance finance business. Its chief executive said a lack of clear strategy led the bank into a scattered set of businesses, and he'll set out cost cuts and reinvestment in January.
+EMMA: Banks narrowing their focus is a theme. It's worth knowing which businesses your banks see as core, because those are the ones they'll keep investing in.
+MICHAEL: In card payments, Visa's chief executive, Ryan McInerney, said efforts to cap credit card interest rates would be terrible policy. And merchants, joined by Senator Durbin, are urging a federal appeals court to uphold Illinois' interchange fee law.
+EMMA: Card fees matter for commercial card programmes, so that's one to watch. On technology, ReconArt has launched a native Temenos integration for reconciliation, and Linedata has launched a portal to move loan servicing online.
+MICHAEL: And the FT asks whether the Federal Reserve needs a bigger balance sheet. A Finextra community piece looks at how two rate hikes shape the outlook for the Canadian dollar in early twenty twenty-seven.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. We covered the Johnson Controls buyback, so let me pick up three other threads: private equity and M-and-A, supply chain vulnerabilities, and HVAC. Start with deals. The FT reports Melrose Industries, which it calls a London raider, has received its own eight point eight billion pound takeover offer from a private equity consortium.
+EMMA: The raider facing barbarians at its own gate, as the FT's headline puts it.
+MICHAEL: Exactly. Private equity is clearly active in industrials, even with rates rising. And ACHR News has an episode asking whether AI can help HVAC contractors beat private equity.
+EMMA: So private equity is moving into the contractor channel too.
+MICHAEL: That's what the headline suggests. If private equity is buying up contractors, that changes the customer base. Bigger, more sophisticated buyers tend to negotiate harder on price and payment terms.
+EMMA: That's worth thinking about for working capital. Bigger customers often push for longer payment terms.
+MICHAEL: The second thread is supply chain vulnerabilities. The FT warns that critical chemicals are the next hidden vulnerability, and says more visibility on industry data is needed to identify risks. Separately, the FT reports Europe has become a net plastics importer as domestic production falls, and industry warns the EU risks becoming reliant on China in another vital industry.
+EMMA: Plastics and chemicals are not usually on the treasury radar.
+MICHAEL: No, but they should be on the supply-risk map. Combine that with the robot export controls and you get a picture of manufacturing dependencies that go well beyond metals and electronics.
+EMMA: And tariffs are still in the mix. Supply Chain Dive reports American Outdoor Brands is pricing tariffs into new products. And a Washington Post opinion piece argues Trump's tariffs will hurt the solar industry.
+MICHAEL: Pricing tariffs into new products is exactly the approach any manufacturer launching new lines has to consider.
+EMMA: And the third thread?
+MICHAEL: Finance and AI. Meta's accounting chief predicts AI will create more finance jobs than it eliminates, pointing to four planned AI governance hires at the company. And the SEC's enforcement chief cited the Archer-Daniels-Midland accounting case as a warning that financial reports must match what companies tell investors.
+EMMA: Good reminders for any finance team. And H-B-R says AI is making risk tolerance a core leadership skill.
+MICHAEL: Agreed. Let's look at the calendar.
+EMMA: Today at half past one Dublin time, US CPI.
+MICHAEL: Headline is forecast at minus zero point one percent on the month, after plus zero point four, and three point seven percent year on year, unchanged. Core is forecast at zero point two percent on the month, after zero point three, and two point nine percent year on year, up from two point six.
+EMMA: With the Fed now pencilling in more hikes, how does CPI land?
+MICHAEL: A hot core reading would back the Fed's hawkish path and probably push the dollar and short-term yields higher. A soft reading could give markets some relief and ease the pressure on the euro, the pound and the peso.
+EMMA: Then tomorrow at seven in the morning Dublin time, UK GDP, forecast at zero point one percent month on month, after zero point two. And next Thursday, the seventeenth, the E-C-B decision, where economists expect a hike.
+MICHAEL: Practically, avoid big FX trades around half past one today. And with the Fed decision just digested, check where the dollar opened this morning before executing anything.
+EMMA: And update the rate assumptions in the forecast now. The Fed has told us the direction. The E-C-B is about to. Let's close. Here's a question to take into the office. With Johnson Controls announcing a nine billion dollar buyback while the Fed signals two more hikes next year, how would Carrier explain its own capital allocation to an investor comparing the two?
+MICHAEL: And I'd add: is the twenty twenty-seven interest budget built on the Fed's new path, or on last month's assumptions?
+EMMA: Two good questions. That's the brief for Thursday the tenth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
