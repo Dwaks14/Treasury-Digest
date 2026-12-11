@@ -1,0 +1,116 @@
+EMMA: Good morning, it's Friday the eleventh of December, and this is your Daily Treasury Brief. Today: the dollar has surged and stocks have slid after the Fed signalled more hikes and inflation came in stubbornly high, Wall Street banks have won a sixty billion dollar capital boost, and Europe has agreed to create a digital euro.
+MICHAEL: Morning, Emma. A big end to a big week. The Fed's message has sunk in and markets don't like it. Let's get into it.
+EMMA: Let's start with the watchlist, and with a peer. Business Wire reports Mitsubishi Electric Trane HVAC US is bringing established e-Chiller technology to the US market.
+MICHAEL: That's a competitive move in Carrier's home market.
+EMMA: It is. We only have the headline, so I won't guess at the product details. But a new chiller offering from a joint venture involving Trane is worth flagging to the commercial and strategy teams, especially in commercial cooling.
+MICHAEL: And any new competitor in Carrier's home market gets attention.
+EMMA: Right. On peers, MarketWatch notes Johnson Controls stock underperformed competitors on Thursday, and A-O Smith outperformed despite losses on the day. Those are just market moves. Next, H-S-B-C.
+MICHAEL: Bloomberg reports H-S-B-C has raised its Hong Kong prime rate for the first time in three years.
+EMMA: That matters if Carrier has any Hong Kong dollar facilities priced off prime. Local borrowing costs are now rising, so check those lines. H-S-B-C's Ida Liu also told Bloomberg that cultural fluency is the new edge in private banking, which isn't relevant to us.
+MICHAEL: J-P Morgan, as usual, has plenty. The most strategic: Reuters reports J-P Morgan now has four hundred thousand Chase customers in Germany, months after opening its digital bank.
+EMMA: That's a fast start.
+MICHAEL: It is. It shows J-P Morgan pushing into European retail banking. Over time, that could widen its euro deposit base and local footprint in Germany.
+EMMA: Which is interesting for us because a bank with more local euro deposits may have more appetite for euro lending and cash management. That's analysis, not something J-P Morgan said.
+MICHAEL: And in London, J-P Morgan is planning a new office. Bloomberg, the Wall Street Journal and The Guardian all report it's a pyramid-shaped glass tower by the Thames. The FT describes Jamie Dimon's love-hate relationship with the UK: he's building a flashy new London headquarters but is frustrated with the government's tax plans.
+EMMA: A big real estate commitment to London, which is a vote of confidence even with the frustrations. What else?
+MICHAEL: Axios reports leaders from J-P Morgan and Microsoft warned Congress about AI's growing cyberthreat. J-P Morgan is also setting up an AI Market Lab to build foundation models for financial markets. It led a three hundred and thirty-five million dollar loan for a new Grand Cayman resort. And the Wall Street Journal reports a veteran who clashed with Dimon is leaving with a one hundred and fifteen million dollar bonus.
+EMMA: And a J-P Morgan strategist on CNBC says the risk of a Fed policy error is going higher. That's a view, but it fits the mood. Then UniCredit.
+MICHAEL: Fortune asks whether the UniCredit-Commerzbank deal can create the first successful pan-European bank.
+EMMA: It's an analysis piece, but it tells you the deal is increasingly seen as happening. For us, that means consolidation in the German banking panel, so plan counterparty limits on that basis. Nothing today on Carrier itself, Lennox, B-N-P Paribas or Barclays.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead, Michael.
+MICHAEL: The dollar firmed after the Fed. Euro-dollar fell zero point two three percent to one point zero eight five five. On the week, it's still up zero point two six percent.
+EMMA: So the euro gave back part of its gains after the Fed, but it's still a bit ahead on the week.
+MICHAEL: Right. Cable fell zero point two six percent to one point three zero one three, up zero point two four percent on the week. Euro-sterling is flat at zero point eight three four two.
+EMMA: And the yen?
+MICHAEL: Dollar-yen is at one hundred and sixty-one point two, unchanged on the day and up zero point five three percent on the week. The FT reports Asian markets fell on fears of further US rate rises, and the yen also struggled.
+EMMA: So the yen stays weak. Bloomberg reports Japan stocks sank as higher rate prospects hit AI shares. Keep yen hedges under review.
+MICHAEL: The peso. Dollar-peso is at nineteen point eight two, up zero point one two percent on the day and zero point eight five percent on the week.
+EMMA: So the peso has weakened through the week. Reuters says the South African rand is also under pressure as investors digest the Fed hike. Emerging-market currencies are feeling the hawkish Fed.
+MICHAEL: And the renminbi is calm, as usual, at six point six seven two two, down zero point zero three percent on the day.
+EMMA: Rates?
+MICHAEL: Bloomberg reports Treasuries slipped as CPI data backed the case for more Fed hikes. The two-year is at four point seven eight percent, unchanged, and the ten-year at four point nine three percent, up one basis point on the day but down fifteen on the week.
+EMMA: So longer yields are lower than a week ago, even with the hike. Interesting.
+MICHAEL: It is. And the money market rates are still pre-hike prints. SOFR is three point nine one percent and effective Fed funds is three point eight nine percent, both as of Wednesday. They'll move up in the next prints.
+EMMA: In Europe, the euro short-term rate is two point four four four percent and SONIA three point nine eight five six percent, both unchanged.
+MICHAEL: And commodities. CNBC reports spot gold was set for its biggest intraday drop in over a month as the Fed outlook weighed. And Bloomberg reports copper declined as Fed tightening pressures the demand outlook.
+EMMA: Lower copper could help input costs if it lasts. Let's move to the big stories.
+MICHAEL: Story one is the market reaction to the Fed. The FT reports stocks slid and the dollar surged after the Fed signalled further rate rises and data confirmed stubbornly high US inflation. Wall Street indices fell.
+EMMA: And the inflation data?
+MICHAEL: CFO Dive reports inflation receded as declining energy costs offset broad price gains. It says the price pressures across the economy affirm the Fed's unanimous decision on Wednesday to raise the main rate by a quarter point, the second time in three months.
+EMMA: So headline inflation eased because of energy, but underlying price pressure is broad. That's what the Fed is worried about.
+MICHAEL: Exactly. And Reuters reports brokerages have bumped up their rate-hike forecasts on the hawkish Fed stance. Bloomberg has a piece on how inflation in the supply-shock era is pushing central banks to hike. The FT's newsletter is titled hawks, flying in unison.
+EMMA: So for a treasury team at a US manufacturer, what's the so what?
+MICHAEL: Plan for more expensive floating-rate dollar debt. If brokerages are raising their hike forecasts, the twenty twenty-seven interest budget needs to reflect a higher path. And keep dollar cash short so it reprices with each hike.
+EMMA: And the stronger dollar matters for translation. Non-US earnings convert into fewer dollars, and with emerging-market currencies under pressure, the peso exposure deserves attention.
+MICHAEL: There's a global angle too. The FT reports Turkey held interest rates after its foreign reserves dropped, interrupting its rate-cutting cycle for the third time. Bloomberg reports Australian Treasurer Chalmers is slashing spending in the inflation fight, and Politico says Australia's mid-year budget is too late to tame inflation.
+EMMA: Inflation and tighter policy everywhere, then. And the FT reports rice prices are surging as extreme weather hits global harvests, which threatens to push up food inflation in Asia and west Africa.
+MICHAEL: Which adds to the pressure on emerging-market central banks.
+EMMA: Story two is Europe. Bloomberg reports economists have extended their E-C-B hike predictions into twenty twenty-seven, citing price risks.
+MICHAEL: So it's not just one hike at the upcoming meeting. Economists see more to come next year.
+EMMA: Exactly. For euro cash, keep deposits on short, rolling tenors to catch each move. For euro floating-rate debt and intercompany loans priced off euro rates, the cost keeps going up. Worth reviewing the euro floating-rate exposure now.
+MICHAEL: And the E-C-B's Frank Elderson gave an interview to Milano Finanza. We only have the title.
+EMMA: There's also an FT piece making the fundamental case for European equities. It says the recent pullback in cyclical stocks has come despite better earnings growth and greater corporate resilience to shocks.
+MICHAEL: That's an equity view, but it suggests European companies are in decent shape going into a hiking cycle.
+EMMA: Story three is bank capital, and it matters more for corporate treasury than it sounds.
+MICHAEL: The FT reports Wall Street banks have been given a sixty billion dollar capital boost by the final Basel rules, a major victory for lenders who'd lobbied to loosen requirements. Banking Dive reports the Fed has finalised the Basel and global systemically important bank surcharge rules, which would cut capital requirements at the largest banks by four point one percent. Three Fed governors dissented.
+EMMA: So why should a corporate treasurer care?
+MICHAEL: Because capital is what banks need to lend. If the largest US banks need less capital, they have more headroom to lend and may price credit facilities more competitively.
+EMMA: That's useful going into facility renewals. If you're renegotiating a revolving credit facility or bilateral lines with large US banks next year, more capital headroom could mean better terms or more appetite. That's analysis, but it follows.
+MICHAEL: And there's more deregulation. The FT reports US regulators plan to scale back systemic risk designations for non-banks, shifting focus from individual institutions to risky practices across markets. And the SEC is moving to ease Wall Street's record-keeping rules on messaging apps, which had led to fines.
+EMMA: So the direction in the US is lighter regulation for banks. In Europe and the UK, the focus is more on resilience and cyber. That gap is worth noticing.
+MICHAEL: Story four is the digital euro. Finextra reports EU states and the European Parliament have reached political agreement on creating the digital euro, paving the way for a twenty twenty-nine launch.
+EMMA: So it's now real, with a date.
+MICHAEL: What does it mean for Carrier?
+EMMA: Not much in the short term. Twenty twenty-nine is a long way off, and the digital euro is aimed at consumers. But expect banks to start talking about corporate use cases and integration. If you sell to consumers in the euro area, or pay many small suppliers, it could matter eventually. For now, it's one to keep on the radar.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead. A treasury people move first. Reuters reports UBS has appointed a new treasurer as part of a wave of management changes.
+MICHAEL: And TD Bank has named Jason Cowles as chief AI officer, starting January the fourth, twenty twenty-seven. Ampersand Financial, a firm focused on deposit safety and treasury management, has appointed Chris Cahill as chief deposit officer.
+EMMA: Cyber again. Finextra reports National Australia Bank says this week's disruption to its digital services was caused by a DDoS attack, and that its systems weren't hacked.
+MICHAEL: A DDoS attack means flooding systems with traffic to knock them offline. Even without a breach, it means customers can't reach their bank.
+EMMA: Which is the case for backup payment channels again. Every week this month we've had another bank outage or attack.
+MICHAEL: In data and AI, Databricks has launched Genie for Financial Services, aimed at banks, insurers and capital markets firms.
+EMMA: In payments, Flutterwave has opened an office in Abuja, deepening its commitment to Nigeria. And Sovra, a digital wallet for the Middle East and North Africa, has added MoneyGram cash-out for stablecoin balances.
+MICHAEL: On cards, Amex's chief executive says the debate over a credit card rate cap will depend on the specific limit, but called ten percent a non-starter.
+EMMA: And a funding-market curiosity: the FT explains why Britain pays banks to sell gilts through syndication. And Bloomberg reports BlackRock and banks bought part of coal miner GM3's six hundred and nineteen million dollar bond. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. I want to cover three things: trade, M-and-A and HVAC regulation. Trade first. The FT reports the UK is close to finalising plans to raise tariffs on Chinese electric vehicles, which would almost certainly mean customers pay more for Chinese cars.
+EMMA: Another country adding tariffs on China.
+MICHAEL: And it's not alone. Manufacturing Dive reports the US House has passed a bill to ban vehicles and related components from China until twenty forty-two. It also covers Russia, Iran and North Korea, and now awaits the Senate. And Bloomberg reports India has offered to scrap tariffs on some Canadian auto parts.
+EMMA: So the tariff map keeps shifting, with new barriers against China and new deals between other countries.
+MICHAEL: Right. For a global manufacturer, the takeaway is that supply chain decisions have to work across several tariff scenarios, not just one.
+EMMA: And M-and-A?
+MICHAEL: A few threads. The FT reports investors aren't buying the AI-adjacent M-and-A boom, though it says the response is in some ways reassuring. And the FT reports Japan is planning tax breaks to kick-start corporate consolidation, deferring most of the tax on disposals if the gains are used for acquisitions.
+EMMA: That's interesting. Japan encouraging companies to sell non-core units and buy others.
+MICHAEL: Exactly. It could free up Japanese industrial assets for sale, which is worth watching for anyone with an acquisition pipeline in Asia. And in banking, Pioneer Bancorp plans to buy Champlain Bank in upstate New York.
+EMMA: And funding?
+MICHAEL: The FT reports Brazil has tapped low Chinese interest rates with its first panda bond, selling four and a half billion renminbi of debt as President Lula deepens ties with China, Brazil's top trading partner.
+EMMA: That's a treasury angle I like.
+MICHAEL: Go on.
+EMMA: With US and euro rates rising, renminbi funding looks relatively cheap. For a multinational with operations in China, the question is whether some China-based funding needs could be met locally in renminbi rather than through dollar intercompany loans. It would also create a natural hedge, matching renminbi liabilities with renminbi assets.
+MICHAEL: Worth raising with the team. And on capital allocation, CFO Dive reports Nvidia gave its finance chief, Colette Kress, and three other top executives fifteen million dollar retention bonuses, and paid its chief financial officer twenty point two million dollars in awards for an eleven-day stint as interim chief executive.
+EMMA: Let's not dwell on that. And HVAC?
+MICHAEL: ACHR News reports the HVACR industry faces a growing regulatory patchwork. We only have the headline, but a patchwork of rules across states or countries usually means more compliance cost and more product variants.
+EMMA: Which matters for inventory and working capital. More variants means more stock to carry.
+MICHAEL: Right. And Manufacturing Dive reports trade groups are urging Congress to pass a Senate extension of chemical safety law fees. Chemicals regulation keeps coming up for manufacturers. And CNBC looks at what the new law to speed up energy project permitting means for consumers and businesses.
+EMMA: Faster permitting could speed up construction projects, which could help HVAC demand. That's analysis. And H-B-R has a useful piece on mistakes to avoid when launching a breakthrough product, starting with not confusing early adopters with the broader market.
+MICHAEL: Good advice for any new product line.
+EMMA: Before the calendar, let's do a quick end-of-week treasury check, because a lot has changed in five days.
+MICHAEL: Go on.
+EMMA: Start with the dollar side. The Fed has hiked and signalled more, and brokerages are raising their forecasts. So the first question is whether the floating-rate dollar debt is where we want it. If there was ever a case for fixing some of it, the hawkish signals this week make it stronger. But the ten-year is down fifteen basis points on the week, so fixing at the long end is actually a little cheaper than it was last Friday.
+MICHAEL: That's a nice nuance. Short rates going up, long rates coming down.
+EMMA: Right. Then the euro side. The E-C-B is expected to hike, with more predicted into next year. Euro cash should stay short, and euro floating debt is going to cost more, so the same question about fixing applies there.
+MICHAEL: And currencies?
+EMMA: The dollar is firm, the yen is weak at around one hundred and sixty-one, and the peso has slipped almost one percent this week. Emerging-market currencies are under pressure from the hawkish Fed. I'd check hedge cover on the peso and the yen before the weekend, because news over a weekend can move things on Monday morning.
+MICHAEL: And the operational side?
+EMMA: Bank outages and attacks have been a weekly feature, this week National Australia Bank. So check that payment backups are tested, and that the team knows the fallback process if a bank portal goes down on payroll day.
+MICHAEL: That's a solid checklist for a Friday.
+EMMA: Let's look at the calendar.
+MICHAEL: Today at seven in the morning Dublin time, UK GDP for the month, forecast at zero point one percent after zero point two percent. A weak number could weigh on sterling, so check the print before any pound conversions.
+EMMA: Anything else today?
+MICHAEL: Nothing else in our calendar. Looking ahead, the E-C-B meeting is the next big event, where economists now expect a hike, with more predicted into twenty twenty-seven. And the money market prints next week should start to show the Fed's hike feeding into SOFR and Fed funds.
+EMMA: So the practical advice for Friday: check the UK GDP number before trading sterling, make sure euro hedges are in place before the E-C-B, and update the rate assumptions in the forecast.
+MICHAEL: Agreed. And it's a good moment to step back and take stock of the week. The Fed hiked and signalled more. The E-C-B is next. The dollar is strong. And banks are dealing with outages and attacks almost every day.
+EMMA: That's a fair summary. A busy week for anyone in treasury. Let's close. Here's a question to take into the office. With US rates rising and Brazil borrowing cheaply in renminbi, could Carrier fund any of its China operations locally, and would that lower cost and reduce currency risk?
+MICHAEL: And I'd add: with US banks getting a sixty billion dollar capital boost, is now the time to push for better terms on credit facilities?
+EMMA: Two good questions to end the week. That's the brief for Friday the eleventh of December. Thanks for listening, and have a good weekend.
+MICHAEL: Have a good weekend, everyone. See you Monday.
