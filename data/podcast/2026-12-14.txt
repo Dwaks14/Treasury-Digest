@@ -1,0 +1,122 @@
+EMMA: Good morning, it's Monday the fourteenth of December, and this is your Daily Treasury Brief. Today: Washington has called Mexico's manufacturing practices unreasonable and actionable under trade law, central banks in Europe, the UK and Japan are set to hike this week, and the Fed's hike has fed straight through to dollar funding costs.
+MICHAEL: Morning, Emma. It's the last full trading week of the year, and it's a big one: three central banks on Thursday and Friday, plus a trade story that lands right on Carrier's supply chain.
+EMMA: Let's start with the watchlist. It's quiet today, with one story worth discussing. Banking Dive looks at how J-P Morgan, Wells Fargo and others prioritise cyber defences.
+MICHAEL: And the quotes are striking.
+EMMA: They are. One bank executive cited an unconstrained budget to fight cyberattacks. Another described the atmosphere as a race. And at least one big bank wants to portray itself as never down.
+MICHAEL: Never down is a bold promise, given the outages we've seen.
+EMMA: It is. For a corporate client, the useful question is what all this spending will mean for us. When banks spend heavily on security, they usually change how clients connect. So I'd ask our banks directly what changes to corporate channel security they're planning for twenty twenty-seven, and when.
+MICHAEL: Other J-P Morgan items?
+EMMA: Axios reports Tecsys is working with J-P Morgan on a sale, which is J-P Morgan acting as an adviser. Bloomberg has an opinion piece on how J-P Morgan's disastrous testimony once led to change. And The Guardian's architecture critic calls J-P Morgan's planned London pyramid a last gasp before the AI banking apocalypse. None of that changes our relationship.
+MICHAEL: And Barclays shows up in a law-firm press release inviting investors who suffered losses to get in touch. We don't have details, so I wouldn't read anything into it.
+EMMA: Agreed. Nothing on Carrier, Trane, Lennox, Johnson Controls, H-S-B-C, B-N-P Paribas or UniCredit today.
+MICHAEL: Let's move to rates and FX.
+EMMA: Michael, start with the big one, because the Fed hike has now shown up in the numbers.
+MICHAEL: It has. SOFR jumped twenty-four basis points to four point one five percent. Effective Fed funds rose twenty-five basis points to four point one four percent.
+EMMA: So the quarter-point Fed hike has passed straight through to overnight dollar funding.
+MICHAEL: Exactly. Any floating-rate dollar debt or intercompany loan priced off SOFR now resets roughly a quarter point higher. And dollar cash in short deposits or money market funds should start earning about a quarter point more.
+EMMA: And the longer end?
+MICHAEL: That's the interesting part. Longer yields fell. The two-year Treasury is at four point seven four percent, down four basis points on the day and five on the week. The ten-year is at four point eight eight percent, down five on the day and thirteen on the week.
+EMMA: So short rates up, long rates down. The curve is flattening.
+MICHAEL: Right. The practical upshot is that fixing dollar debt at the long end is cheaper than it was a week ago, even though the Fed just hiked.
+EMMA: In Europe, the euro short-term rate is at two point four four three percent and SONIA at three point nine eight five six percent, both unchanged, ahead of this week's meetings.
+MICHAEL: Currencies. The dollar firmed again. Euro-dollar fell zero point three two percent to one point zero eight two. On the week, it's still up zero point one eight percent.
+EMMA: And sterling?
+MICHAEL: We don't have cable in today's snapshot. Euro-sterling is at zero point eight three five, up zero point one percent.
+EMMA: The yen?
+MICHAEL: Dollar-yen is at one hundred and sixty-one point two, unchanged on the day. And the FT reports the yen has given up nearly all the gains sparked by intervention. It says Bessent's market interventions are fading as investors bet against the house, and Treasury buybacks have failed to lift US Treasuries.
+EMMA: So intervention bought a little time, but the yen has slipped back. With the Bank of Japan meeting on Friday, keep yen hedges under review.
+MICHAEL: The peso. Dollar-peso rose zero point four five percent to nineteen point nine one, up zero point five three percent on the week. So the peso is weakening, and that's before we get to today's Mexico story.
+EMMA: And the renminbi?
+MICHAEL: Dollar-renminbi is at six point six eight zero six, up zero point one three percent. The renminbi weakened slightly but is still calm.
+EMMA: Let's move to the big stories, starting with Mexico.
+MICHAEL: CNBC reports the US has called Mexico's manufacturing practices unreasonable and actionable under trade law.
+EMMA: That's a significant statement.
+MICHAEL: It is. In plain terms, Washington is saying it has grounds to take trade action against Mexican production. We don't have the details of what action might follow, or when. But actionable is the key word. It opens the door.
+EMMA: So for Carrier, with manufacturing in Mexico, what's the so what?
+MICHAEL: Three things to stress-test. First, sourcing. How much of what Carrier sells in the US is made in Mexico? If tariffs come, that cost goes up. Second, pricing. Could any tariff be passed on, or would it squeeze margins? Third, the peso. A trade threat against Mexico could weaken the peso further, which changes the cost of Mexican operations in dollars.
+EMMA: And from treasury's side, the peso is already down about half a percent this week. I'd check hedge cover on peso exposures and think about scenarios. If tariffs come, the peso might weaken, which partly offsets higher costs. But that's not something to rely on.
+MICHAEL: And working capital. If tariffs look likely, companies often pull forward shipments to beat them, which builds inventory and ties up cash.
+EMMA: Right. It's a classic pattern. Worth having the conversation with supply chain now.
+MICHAEL: There's a related story. CFO Dive reports Costco has recouped four hundred and eighty-nine million dollars in tariff refunds, though its chief financial officer says those inflows will ebb. Costco is using refunds to lower some prices, despite litigation.
+EMMA: That's a reminder that tariff refunds are a real cash item. If Carrier has paid tariffs that could be refunded, someone should be tracking that.
+MICHAEL: Story two is central banks. Bloomberg reports E-C-B, Bank of England and Bank of Japan rate hikes this week would complete a G-seven sweep of hikes in the finale of twenty twenty-six. And the Irish Times says a further E-C-B hike is now locked in.
+EMMA: So every major central bank will have hiked.
+MICHAEL: That's the picture. For Carrier, that means funding costs are rising across all the main currencies: dollars, euros, sterling and yen.
+EMMA: So what should we do?
+MICHAEL: Review floating-rate exposure in each currency, not just the dollar. Many treasury teams focus on dollar debt and forget local-currency facilities and intercompany loans in euros, sterling or yen. All of those are about to cost more.
+EMMA: And on the cash side, keep deposits short in every currency, so they reprice upward. The E-C-B is forecast to move its main refinancing rate from two point six five percent to two point nine percent, and the Bank of England from four percent to four and a quarter.
+MICHAEL: And the yen's the one where a hike could actually help the currency, if the market believes it.
+EMMA: Story three is the Fed's tone, which is still hawkish after the hike. CNBC reports Fed official Goolsbee worries inflation is getting worse, citing services inflation and items tied to the AI buildout. And Waller is pressing the case for more hikes.
+MICHAEL: And CFO Dive has a striking detail. Waller says he deleted an email from President Trump demanding an interest rate cut. CFO Dive says that matched comments by Fed Chair Kevin Warsh after Wednesday's hike.
+EMMA: So the Fed is signalling independence and more tightening.
+MICHAEL: Right. And Warsh said inflation has remained too high, and that it erodes people's sense of well-being.
+EMMA: So for us, expect further SOFR increases in twenty twenty-seven. Keep dollar cash short and revisit how much floating-rate debt is hedged.
+MICHAEL: There's a nuance, though. With long yields falling while the Fed is hawkish, the market may be worried about growth. CNBC reports Janus Henderson is warning about a growth scare, saying a dilemma may be unfolding for the Fed.
+EMMA: That fits. Rising short rates and falling long rates is often what you see when markets think tighter policy will slow the economy.
+MICHAEL: Exactly. And the FT reports Wall Street banks expect US stocks to shake off AI jitters with double-digit gains in twenty twenty-seven, betting the tech sell-off has run its course. So views are split.
+EMMA: Story four is energy. The FT reports oil tumbled to a four-month low on Iran peace hopes. Brent crude fell as much as seven point one percent after Benjamin Netanyahu was ousted as Israeli prime minister and the House passed a resolution to restrict US military involvement.
+MICHAEL: That's a big drop in a day.
+EMMA: It is. For a manufacturer, lower oil eases input costs, freight and energy. If it lasts, it could help margins next year.
+MICHAEL: But I'd plan around volatility rather than a lasting drop. A seven percent fall in a day can reverse just as quickly.
+EMMA: Agreed. And BP is selling its North Sea assets to Serica Energy for three point six billion dollars, ending six decades in the North Sea, according to the FT.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead. First, stablecoins and banks. The FDIC board has approved a final rule implementing the GENIUS Act for stablecoins. Banking Dive reports the FDIC is also cutting its budget and staff, with more than half of two hundred and forty-three job cuts coming from consolidating large-bank supervision, risk monitoring and resolution.
+MICHAEL: Fewer supervisors for large banks. That fits the lighter-touch direction in the US.
+EMMA: And Affirm, the buy now, pay later company, has won FDIC approval for deposit insurance and aims to launch its bank next summer. In Canada, Koho has named David Merriby, a veteran of American Express and Capital One, to lead its planned bank.
+MICHAEL: Fintechs becoming banks is a clear trend.
+EMMA: Then payments infrastructure. Visa says it will set up a European data centre in the Greater Paris area by summer twenty twenty-eight, to boost the resilience and security of payments across the region.
+MICHAEL: More resilience investment, and keeping European payments data in Europe.
+EMMA: And on payments M-and-A, a Delaware court says Western Union can't terminate its purchase of International Money Express, at least for now. And Mesh has bought Aurex to connect stablecoins to Brazil's Pix instant payments system.
+MICHAEL: On sanctions, the FT reports the Kremlin-backed fintech A7 laundered ten billion dollars using the Tether stablecoin, helping Russian businesses pay for imports despite western sanctions.
+EMMA: That's a big number, and it shows stablecoins being used to get around sanctions. It's a reminder to keep screening current, especially for unusual payment routes.
+MICHAEL: And cyber, again. The Reserve Bank of New Zealand has taken its website offline to fix potential vulnerabilities.
+EMMA: Even central banks are not immune. One more: Samsung Electronics has expanded its partnership with Adyen across Europe for its direct-to-consumer online stores.
+MICHAEL: And The Economist asks whether European banks, which lack continental scale, can bulk up. That's the UniCredit-Commerzbank question in a broader frame.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. I want to start with HVAC, then cover AI costs and defence M-and-A. ACHR News has a piece titled the great refrigerant transition that didn't go as planned.
+EMMA: We only have the headline.
+MICHAEL: Right, so I won't guess what went wrong. But the lesson for any manufacturer is that regulatory transitions rarely go exactly to plan. They can run late, change scope or happen unevenly across regions.
+EMMA: And for treasury and F-P-and-A, that matters because a messy transition can leave the wrong inventory on the books.
+MICHAEL: Exactly. If you build stock for one refrigerant and the timeline slips, or the rules change, you could be holding inventory you can't sell as planned. The question is whether the twenty twenty-seven working-capital plan allows for a slower or uneven transition.
+EMMA: And ACHR News also suggests HVAC contractors should think twice before buying more software. Contractor economics matter for the channel.
+MICHAEL: Second thread, AI and costs. The FT reports the AI boom is driving a record rise in computer prices, which are rising at more than twice the rate of overall inflation in the US, the euro zone, Canada and the UK.
+EMMA: That's a real cost for any company refreshing IT.
+MICHAEL: Right. And it links to Goolsbee's worry about AI-related inflation. The FT also reports borrowing against AI chips has topped two hundred billion dollars, and SoftBank, which bet heavily on AI, is on the defensive as share prices collapse and credit markets send warning signs.
+EMMA: So AI is a source of inflation and a source of credit risk.
+MICHAEL: That's the picture. On data centres, which matter for Carrier, the FT reports local lawmakers are stepping up AI regulation while the Trump administration opposes robust regulation. That could shape where and how data centres get built.
+EMMA: And the third thread, defence?
+MICHAEL: The FT reports defence deals have hit a high as the race for modern battlefield technology heats up, with arms groups and investors using cash from booming order books to step up M-and-A. Axios reports private equity buyers are targeting defence manufacturing. And Manufacturing Dive reports Raytheon is boosting radar production, while Bassett Mechanical and others have announced manufacturing expansions.
+EMMA: Defence is clearly a hot sector for industrial M-and-A.
+MICHAEL: Right. And it competes with industrials like HVAC for capital, engineering talent and factory capacity. That's analysis, but worth keeping in mind when thinking about valuations and hiring.
+EMMA: And on trade and tech, Manufacturing Dive reports the twenty twenty-seven defence authorisation act restricts exports of advanced semiconductors to China and other countries of concern, after the Nvidia scandal.
+MICHAEL: More export controls. The trade map keeps tightening.
+EMMA: One more for leaders. H-B-R asks which risks deserve your attention, warning that companies too often focus on uncertainties they can't do much about at the expense of core risk management.
+MICHAEL: That's a good frame for this week. We can't control the central banks. We can control our hedging and our funding mix.
+EMMA: Before the calendar, let's take the G-seven sweep one step further, because it changes how a global treasury should think about intercompany funding.
+MICHAEL: Go on.
+EMMA: When only the Fed was hiking, the dollar was the expensive currency and everything else looked cheap. Now the E-C-B, the Bank of England and the Bank of Japan are expected to hike too. The gaps between currencies may not change much, but the absolute level of rates rises everywhere.
+MICHAEL: So what does that mean in practice?
+EMMA: First, intercompany loans. If the in-house bank lends euros to a European subsidiary at a rate linked to the euro short-term rate, that subsidiary's interest cost goes up after Thursday. The same applies in sterling and yen. Local F-P-and-A teams need to know their interest line is changing.
+MICHAEL: And transfer pricing?
+EMMA: Right. Intercompany rates usually have to be at arm's length, so they need to move with market rates. That's worth checking with tax before year-end.
+MICHAEL: Second?
+EMMA: Second, cash pooling. In a notional or physical pool, the rates paid on credit balances and charged on debit balances are usually linked to benchmarks. As benchmarks rise, the economics of the pool shift. Subsidiaries with surplus cash earn more, and those in deficit pay more.
+MICHAEL: So it's a good time to look at which entities are persistent borrowers from the pool.
+EMMA: Exactly. If an entity borrows from the pool year-round, perhaps it needs a capital injection or a longer-term intercompany loan instead.
+MICHAEL: And third?
+EMMA: Third, external funding mix. With the dollar ten-year down thirteen basis points this week, fixing some dollar debt at the long end looks more attractive than it did last week. Whether that's the right call depends on the funding plan, but it's a window worth discussing. Let's look at the calendar. It's packed.
+MICHAEL: Nothing major today. Tomorrow, Tuesday, at seven in the morning, UK unemployment, forecast at four point six percent, unchanged. At half past one, US producer prices. Core is forecast at zero point two percent on the month, and headline at minus zero point two percent.
+EMMA: Wednesday?
+MICHAEL: At seven in the morning, UK CPI, forecast at three point seven percent year on year, up from three point six. At half past one, US retail sales. Headline is forecast flat, and core at minus zero point one percent after plus zero point six.
+EMMA: Then Thursday, the big day.
+MICHAEL: At noon Dublin time, the Bank of England. The forecast is a rise to four and a quarter percent from four percent, with the vote forecast at six for a hike, zero for a cut and three for no change. Last time it was nine-nil-nil.
+EMMA: So a split vote is expected.
+MICHAEL: Right, and the split matters for sterling. Then at quarter past one, the E-C-B. The main refinancing rate is forecast to rise to two point nine percent from two point six five. The statement comes at the same time and the press conference at quarter to two.
+EMMA: And then Japan overnight.
+MICHAEL: Friday at half past three in the morning Dublin time, the Bank of Japan, forecast to raise its policy rate to under one and a half percent, from under one and a quarter. The statement comes at the same time and the press conference at half past six.
+EMMA: And the FT's week-ahead piece asks whether markets will deliver a Santa rally. Stocks are rising in Asia as traders hold out hope.
+MICHAEL: Practically, put any euro, sterling and yen hedges in place before Thursday. Avoid big FX trades around noon and quarter past one on Thursday. And remember the Bank of Japan decision comes overnight, so the yen could move before you're at your desk on Friday.
+EMMA: And update the rate assumptions in the forecast once all three have decided. This is the week the twenty twenty-seven interest budget gets its final shape. Let's close. Here's a question to take into the office. With the US calling Mexico's manufacturing practices actionable under trade law, do we have a tariff scenario for Mexican production, and does it include what happens to the peso?
+MICHAEL: And I'd add: with the E-C-B, the Bank of England and the Bank of Japan all expected to hike this week, have we reviewed floating-rate exposure in every currency, not just dollars?
+EMMA: Two good questions for a busy week. That's the brief for Monday the fourteenth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
