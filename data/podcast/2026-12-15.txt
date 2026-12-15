@@ -1,0 +1,124 @@
+EMMA: Good morning, it's Tuesday the fifteenth of December, and this is your Daily Treasury Brief. Today: the dollar is edging higher ahead of Thursday's Bank of England and E-C-B decisions, Nvidia is giving Amazon up to a year to pay for chips, and China's economy disappointed again in November.
+MICHAEL: Morning, Emma. Two days to the big central bank double-header, and a payment-terms story that every treasurer should hear about.
+EMMA: Let's start with the watchlist. J-P Morgan first. The Washington Post, American Banker and Bloomberg report that President Trump has dropped Jamie Dimon from his debanking lawsuit against J-P Morgan, but is now accusing the bank of defamation.
+MICHAEL: So the lawsuit continues, just with a different shape.
+EMMA: Right. It's litigation and political risk around one of our relationship banks. Nothing in it touches services to corporate clients, but it's a distraction for the bank's leadership, so it's worth keeping an eye on.
+MICHAEL: Other J-P Morgan items. Finextra reports J-P Morgan Chase and Infleqtion tested logical qubits on a mortgage pooling problem, using Infleqtion's quantum computer to group simulated home loans into pools.
+EMMA: Quantum computing for banking problems. Early days, but interesting given how much quantum risk to encryption has been in the news.
+MICHAEL: And J-P Morgan's global M-and-A chief, Charlie Bouckaert, told CNBC that AI infrastructure spending will likely hit maximum velocity in twenty twenty-seven before plateauing as constraints set in. That's a view, not news about the bank. But it matters for anyone selling into data centres.
+EMMA: Including Carrier's data centre cooling business. If spending peaks in twenty twenty-seven and then plateaus, that shapes the demand outlook. Bloomberg also reports J-P Morgan is zeroing in on what it calls Europe's biggest geopolitical weakness, though we don't have the detail.
+MICHAEL: Next, Trane. ACHR News reports Trane has launched the Trane Priority Smart Thermostat, pitched as streamlining installation and boosting system performance for HVAC pros.
+EMMA: A residential controls product aimed at contractors.
+MICHAEL: Exactly. Easier installation is a selling point for contractors, who are short on time and labour. It's worth noting for competitive positioning in residential.
+EMMA: And Barclays?
+MICHAEL: Bloomberg reports Barclays has been mandated alongside Citi and Morgan Stanley on Borouge's share sale in the United Arab Emirates. And separately, The Times reports Barclays is reviewing its back-to-office policy after staff backlash. Neither has a direct treasury impact.
+EMMA: Barclays also put a rare sell call on Hermès, seeing more pain for luxury, but that's research. On peers, MarketWatch notes A-O Smith stock underperformed on Monday. Nothing on Carrier itself, Lennox, Johnson Controls, H-S-B-C, B-N-P Paribas or UniCredit.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead, Michael.
+MICHAEL: Reuters reports the dollar edged higher as traders await a spate of key central bank decisions. Euro-dollar fell zero point six one percent to one point zero seven five four. On the week, it's down one point zero two percent.
+EMMA: That's a meaningful move for the euro. It's now at its weakest level we've seen in a while.
+MICHAEL: Sterling fell too. Cable dropped zero point six five percent to one point two eight seven three, down zero point eight seven percent on the week. Euro-sterling is at zero point eight three five four, little changed.
+EMMA: So both European currencies fell together against the dollar. That's a dollar move ahead of the meetings.
+MICHAEL: The yen. Dollar-yen rose zero point four one percent to one hundred and sixty-one point eight seven, up zero point eight nine percent on the week.
+EMMA: The yen keeps weakening. With the Bank of Japan meeting on Friday, it's one to watch closely.
+MICHAEL: The renminbi. Dollar-renminbi rose zero point one seven percent to six point six nine two, up zero point three nine percent on the week. So the renminbi is drifting weaker, which fits with the weak China data we'll discuss.
+EMMA: And the peso?
+MICHAEL: Dollar-peso is at nineteen point nine three two, up zero point one one percent on the day and zero point six five percent on the week. Still weakening slowly.
+EMMA: Rates.
+MICHAEL: US yields keep easing. The two-year Treasury is at four point seven two percent, down two basis points on the day and seven on the week. The ten-year is at four point eight six percent, down two on the day and fifteen on the week.
+EMMA: So longer-term US yields have fallen fifteen basis points in a week, even after a Fed hike.
+MICHAEL: Right. And in the UK, the FT reports ten-year borrowing costs have fallen below five percent as the drop in oil fuels a gilt rally. Falling energy prices and weak economic data have led traders to cut their bets on interest rate rises.
+EMMA: That's interesting, given the Bank of England is expected to hike on Thursday.
+MICHAEL: It is. Markets think the hike will happen but that there won't be many more.
+EMMA: And money markets?
+MICHAEL: SOFR is at four point one three percent, down two basis points on the day but up twenty-two on the week, reflecting the Fed hike. Effective Fed funds is at four point one four percent. The euro short-term rate is two point four four two percent and SONIA three point nine eight five seven percent, both flat ahead of Thursday.
+EMMA: Let's move to the big stories, starting with the central banks.
+MICHAEL: The Wall Street Journal reports the E-C-B and the Bank of England are expected to match the Fed's hike, but not its guidance.
+EMMA: Explain that.
+MICHAEL: The Fed didn't just hike. It signalled more hikes to come. The Journal is saying the E-C-B and Bank of England will likely raise rates on Thursday but may not promise as many further increases.
+EMMA: And that matters for currencies.
+MICHAEL: Exactly. If the Fed is more hawkish than Europe, the dollar tends to stay firm. That's consistent with what we've seen this week, with the euro and the pound both falling.
+EMMA: So for Carrier, lock in any euro and sterling hedges before Thursday. If you need to sell euros or pounds for dollars, the rate is already worse than a week ago, but a dovish surprise on Thursday could make it worse still.
+MICHAEL: And the Bank of England vote is worth watching. The forecast is now five for a hike, zero for a cut and four for holding. That's a close split, and a close vote could move sterling either way.
+EMMA: Business Post reports European stocks closed mixed on Monday ahead of the E-C-B decision. And the E-C-B itself has adopted opinions on the appointment of its future president and two executive board members, and selected a design for new euro banknotes.
+MICHAEL: New banknotes are a long-term thing, but a reminder that the euro's look is changing alongside the digital euro work.
+EMMA: Story two is the Fed. CNBC reports St. Louis Fed President Musalem sees a few more rate hikes to control inflation. He struck a hawkish tone on Monday.
+MICHAEL: So that's another Fed voice backing more tightening.
+EMMA: Right. For the twenty twenty-seven interest budget, it adds to the case for building in further SOFR increases. With SOFR now at four point one three percent, a few more hikes could take it meaningfully higher.
+MICHAEL: Though the bond market isn't fully buying it. Long yields are falling.
+EMMA: That's the tension. Short rates are going up because the Fed says so. Long rates are going down, perhaps because markets think tighter policy will slow growth. For a treasurer, that means fixing long-term debt is cheaper now, while floating short-term debt is getting more expensive.
+MICHAEL: Which makes this a reasonable window to look at the fixed-floating mix.
+EMMA: Story three is the one I wanted to spend time on. The FT reports Nvidia has told Amazon it can delay chip payments for up to a year. Meta was also given generous payment terms, as Nvidia looks to keep its largest customers happy.
+MICHAEL: A year is extraordinary.
+EMMA: It is. Normal trade terms are thirty, sixty, perhaps ninety days. A year means Nvidia is effectively lending to Amazon. It's using its balance sheet as a sales tool.
+MICHAEL: And why does that matter for Carrier?
+EMMA: Because big customers notice. When one supplier offers very long terms, large buyers start asking others for the same. If Carrier sells to large customers, like data centre operators, big contractors or distributors, expect them to push for longer payment terms.
+MICHAEL: And longer terms mean more cash tied up in receivables.
+EMMA: Exactly. The working-capital cost is real. If a large customer moves from sixty days to one hundred and twenty days, Carrier is financing that customer for an extra two months. With SOFR above four percent, that's a measurable cost.
+MICHAEL: So what's the response?
+EMMA: Model the cost of longer terms before sales agrees to them. Consider receivables financing or supply chain finance programmes where the customer's bank pays early at a discount. And make sure longer terms come with a price, whether that's a higher selling price or volume commitments.
+MICHAEL: And credit risk. The longer you wait, the more exposed you are if the customer gets into trouble.
+EMMA: Right. Credit limits need to reflect longer terms. The FT also has a piece on Masayoshi Son's AI stress test, saying the SoftBank boss has been forced onto the defensive. That's a reminder that even huge AI-linked names can come under strain.
+MICHAEL: Story four is China. CNBC reports China's economy showed continued weakness in November, with key indicators doing worse than expected and the investment slump continuing.
+EMMA: Weak investment in China matters for industrial companies.
+MICHAEL: It does. Weaker Chinese demand could weigh on sales in Asia, and on construction-related demand in particular. And the renminbi is drifting weaker, up zero point three nine percent against it on the week.
+EMMA: For treasury, a weaker renminbi affects the value of Chinese earnings and cash in dollars. It also affects the cost of Chinese-sourced components, which get cheaper in dollar terms.
+MICHAEL: And Bloomberg reports the Hong Kong bourse will launch local dollar-yuan futures in March, which gives another hedging tool for renminbi exposure.
+EMMA: That's worth noting. More hedging venues usually means better liquidity and pricing over time. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: On trade, CFO Dive reports KPMG's trade chief, Andrew Siciliano, says tariffs aren't going away anytime soon, because so much revenue is being collected that it would have to be replaced.
+MICHAEL: That's a practical point. Tariffs are now a revenue source, not just a policy tool.
+EMMA: Right, so plan for them as a long-term cost. On cyber, Payments Dive reports Visa and Fiserv are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.
+MICHAEL: And on payments standards, the European Payments Initiative has joined the FIDO Alliance to help develop secure payment standards for agentic commerce. LMAX Group is bringing institutional FX and digital asset market data to AI agents.
+EMMA: In Ireland, Amazon and Santander's Openbank Pay have launched instalment payment options for Amazon's Irish customers. That's consumer, but local.
+MICHAEL: In fintech, Monzo has raised five hundred million dollars at a nine point four billion dollar valuation, up more than sixty percent since late twenty twenty-four.
+EMMA: And in transaction banking technology, Aurionpro has won a roughly seven million dollar order from a leading south-east Asian bank to deploy its iCashpro transaction banking platform.
+MICHAEL: In Mexico, Equifax has closed its seven hundred and fifty million dollar acquisition of Círculo de Crédito, the fastest-growing credit bureau there.
+EMMA: Better credit data in Mexico could help with customer credit assessment over time. And in cross-border payments, Intermex has won a temporary restraining order that stops Western Union from terminating their merger agreement.
+MICHAEL: On banks, Banking Dive reports Wells Fargo and Citi have flagged severance costs for the fourth quarter, with workforce reductions freeing up money for hiring bankers, marketing and technology.
+EMMA: Banks are reshaping their workforce for AI. There's also a Finextra community piece on how AI is rewriting the treasury playbook, from spreadsheets to conversations. And CFO Dive has five findings on the state of finance in twenty twenty-seven, highlighting the gap between adding new capabilities and improving how money actually moves through the business.
+MICHAEL: That's a good line for treasury teams. New tools are only useful if they improve cash flow.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: HVAC construction, commodities and capital allocation, and M-and-A. Start with HVAC. ACHR News reports a new federal law could speed up HVAC construction projects.
+EMMA: That's the permitting law we've heard about.
+MICHAEL: Right. If permitting gets faster, project starts and equipment orders could arrive sooner. That could pull demand forward. The question for F-P-and-A is whether the twenty twenty-seven demand and inventory plan is ready for an earlier pull-forward.
+EMMA: And for treasury, an earlier ramp-up means building inventory sooner, which uses cash sooner.
+MICHAEL: Exactly. ACHR News also has pieces on smart home technology creating new opportunities for HVAC contractors, and on how HVAC pros can help customers improve indoor air from allergy season to heating season.
+EMMA: Smart controls and indoor air quality, both themes for residential growth.
+MICHAEL: Second thread, commodities and capital allocation. The FT reports Rio Tinto is raising seven billion dollars to turbocharge copper investment, announcing three asset sales to boost its copper business and return cash to investors.
+EMMA: Copper investment matters for future supply.
+MICHAEL: It does. More copper supply in the long run could ease costs for metal-heavy manufacturers. And on oil, the FT reports the biggest Middle Eastern oil producers, Saudi Arabia, the UAE and Iraq, have lifted output back to pre-war levels, according to Opec, despite continued attacks on shipping.
+EMMA: Which helps explain why oil has fallen and why UK gilts have rallied.
+MICHAEL: Right. Lower energy costs are good news for manufacturers' input costs. And Supply Chain Dive reports manufacturers' fourth-quarter outlook has improved, but cost pressures remain.
+EMMA: And M-and-A?
+MICHAEL: A few deals. Nissan is investing one point four billion dollars in US-made hybrids and next-generation SUVs, localising more assembly in Mississippi and Tennessee. The FT asks whether Japan has missed a chance to create a chip champion with Mitsui Chemicals' eleven billion dollar acquisition of J-S-R. And the FT looks at how Melrose might get more out of its private equity suitors, as it expects free cash flow to quadruple to six hundred million pounds by twenty twenty-nine.
+EMMA: And in the UK?
+MICHAEL: Telefónica's boss says the UK is regulating a world which doesn't exist any more after blocking a two billion pound merger. And the FT reports Serbia's arms factory blast has intensified Europe's ammunition shortage, since the plant was one of only two major European facilities able to produce chemicals for shells, mines and drones.
+EMMA: That links to the critical chemicals theme. Single points of failure in supply chains.
+MICHAEL: Exactly. And H-B-R has a piece on how chief executives can tell they're losing the board's confidence. Boards rarely turn overnight.
+EMMA: A useful read for any leadership team. Before the calendar, I want to pull a few threads together for a Dublin-based team, because this week hits all our home currencies at once.
+MICHAEL: Go ahead.
+EMMA: Start with sterling. UK ten-year yields have dropped below five percent, oil is falling, and traders are cutting bets on more hikes. Yet the Bank of England is expected to hike on Thursday, and UK CPI tomorrow is forecast to rise to three point seven percent. That's a lot of crosscurrents for one currency.
+MICHAEL: So what would you do with sterling exposure?
+EMMA: Know the net position first. If UK entities earn sterling and remit to the parent, a weaker pound hurts. Cable is already down almost one percent on the week. I'd look at whether hedge cover for the next quarter is adequate before Thursday's vote, rather than after it.
+MICHAEL: And the euro?
+EMMA: Similar logic. The euro is down one percent on the week, at one point zero seven five four. The E-C-B is expected to hike, but the Wall Street Journal's point is that it may not match the Fed's guidance. If the press conference sounds cautious, the euro could slip further. For a team with large euro earnings, that's the bigger risk this week.
+MICHAEL: And on the cash side?
+EMMA: Euro and sterling deposits should be on short tenors so they pick up the new rates from Friday. If anyone has rolled euro cash into a three-month deposit this week, it'll miss the step up until it matures.
+MICHAEL: And then the yen, overnight into Friday.
+EMMA: Right. The yen is the wildcard. If the Bank of Japan hikes and sounds firm, the yen could jump. If it disappoints, the yen could fall past where it is now, near one hundred and sixty-two. Either way, the move happens while Dublin is asleep, so positions need to be set before the end of Thursday.
+MICHAEL: That's a clear plan for the week.
+EMMA: Let's look at the calendar.
+MICHAEL: Today at seven in the morning Dublin time, UK unemployment, forecast at four point six percent, unchanged. At half past one, US producer prices. Core is forecast at zero point two percent on the month, after zero point three, and headline at minus zero point one percent, after plus zero point three.
+EMMA: Tomorrow?
+MICHAEL: Wednesday at seven in the morning, UK CPI, forecast at three point seven percent year on year, up from three point six. At half past one, US retail sales. Headline is forecast flat, after plus zero point two, and core at minus zero point one percent, after plus zero point six.
+EMMA: Then Thursday.
+MICHAEL: At noon Dublin time, the Bank of England. The forecast is four and a quarter percent, up from four, with the vote forecast at five-nil-four. At quarter past one, the E-C-B, with the main refinancing rate forecast at two point nine percent, up from two point six five. The press conference is at quarter to two.
+EMMA: And Friday?
+MICHAEL: The Bank of Japan at half past three in the morning Dublin time, forecast to raise its policy rate to under one and a half percent from under one and a quarter. The press conference is at half past six.
+EMMA: And the FT reports US stocks sank as the Santa rally faded at the start of the last full trading week of the year.
+MICHAEL: Practically, get euro, sterling and yen hedges in place before Thursday. Watch UK CPI tomorrow morning, because a hot number could make the Bank of England vote less split.
+EMMA: And remember the Bank of Japan decision lands overnight Thursday into Friday. If you have yen exposure to manage, do it Thursday afternoon. Let's close. Here's a question to take into the office. With Nvidia giving Amazon a year to pay, what would it cost Carrier if our largest customers asked for twice our current payment terms, and do we have a financing answer ready?
+MICHAEL: And I'd add: with the euro down one percent this week before the E-C-B meets, are our euro hedges where we want them going into Thursday?
+EMMA: Two good questions. That's the brief for Tuesday the fifteenth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
