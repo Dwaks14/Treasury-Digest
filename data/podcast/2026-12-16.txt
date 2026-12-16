@@ -1,0 +1,112 @@
+EMMA: Good morning, it's Wednesday the sixteenth of December, and this is your Daily Treasury Brief. Today: US producer prices are running hot and the New York Fed is pointing to more hikes, Mexico has left the G20 without a US trade deal, and S-and-P has upgraded UniCredit, all on the eve of the Bank of England and E-C-B decisions.
+MICHAEL: Morning, Emma. One day to go before the central bank double-header, and UK inflation lands at seven this morning. Let's get into it.
+EMMA: Let's start with the watchlist, and with good news for one of our relationship banks. Bloomberg reports UniCredit has been upgraded by S-and-P, as Commerzbank moves to lower its exposure to Italy.
+MICHAEL: A rating upgrade during a takeover battle. That's a vote of confidence.
+EMMA: It is. For a corporate client, a stronger rating on a relationship bank matters in two ways. First, it supports counterparty limits. If our policy ties how much we can hold with a bank to its rating, an upgrade gives more room. Second, it supports the bank's own funding costs, which can help its pricing for us.
+MICHAEL: And the Commerzbank part?
+EMMA: Commerzbank lowering its Italy exposure is interesting given UniCredit is Italian. We don't have the detail on why, so I'll leave it there. Next, H-S-B-C.
+MICHAEL: Bloomberg reports H-S-B-C is reassigning some duties of its departing chief financial officer to other executives.
+EMMA: A leadership transition at a core relationship bank. Nothing changes for us immediately, but it's worth watching for a wider reshuffle. The South China Morning Post also reports State Street has hired H-S-B-C veteran Daisy Ho for a top Asia-Pacific role in Hong Kong.
+MICHAEL: Then a peer. PR Newswire reports Johnson Controls' thermal technology will help power one of Europe's largest aquathermal heat pump projects.
+EMMA: What do we know about the project?
+MICHAEL: Only the headline. But a flagship large-scale heat pump reference in Europe is a valuable win for a peer. It's worth noting for Carrier's commercial heat pump positioning in Europe.
+EMMA: And reference projects like that tend to shape who wins the next ones. What about J-P Morgan?
+MICHAEL: Banking Dive reports Trump's amended lawsuit against J-P Morgan drops Jamie Dimon as a defendant but keeps the bank. It cites a recent O-C-C report as corroborating evidence of debanking.
+EMMA: The litigation risk continues, with no effect on services. Anything else on J-P Morgan?
+MICHAEL: Research mostly. Bloomberg, MarketWatch and Reuters report J-P Morgan has slashed its S-and-P five hundred target for twenty twenty-seven to a Street-low of seven thousand seven hundred. Jefferies also cut its target. MarketWatch says Kevin Warsh's Fed is clouding the outlook. And Bloomberg reports J-P Morgan is focusing on what it calls Europe's biggest geopolitical weakness.
+EMMA: The target cut is a forecast, not news about the bank, but it tells you the mood. Barclays shows up in a Times column calling the bank spineless for not getting staff back to the office. Not material. Nothing on Carrier itself, Trane, Lennox or B-N-P Paribas.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead.
+MICHAEL: Reuters reports the dollar edged higher as traders await a spate of key central bank decisions. Euro-dollar fell zero point two percent to one point zero seven three three, down one point zero four percent on the week.
+EMMA: The euro keeps sliding into the E-C-B meeting.
+MICHAEL: Sterling fell further. Cable dropped zero point three seven percent to one point two eight two five, down one point two eight percent on the week. Euro-sterling rose to zero point eight three six eight, so the pound is weaker than the euro today.
+EMMA: That's a notable shift. Sterling is now the weaker of the two European currencies going into the Bank of England meeting.
+MICHAEL: Right. The yen. Dollar-yen is at one hundred and sixty-two point zero four, up zero point one one percent on the day and zero point eight six percent on the week.
+EMMA: Through one hundred and sixty-two now. The Bank of Japan decision on Friday is going to matter a lot.
+MICHAEL: The renminbi. Dollar-renminbi is at six point six nine eight six, up zero point one percent on the day and zero point three eight percent on the week. A steady drift weaker.
+EMMA: And the peso?
+MICHAEL: The peso is the exception. Dollar-peso fell zero point seven five percent to nineteen point seven eight two, so the peso strengthened, and it's now down zero point five seven percent on the week.
+EMMA: Interesting, given the Mexico trade story. The peso firmed on the day despite no deal. We don't have an explanation in the input.
+MICHAEL: Rates. US yields fell sharply on the week. The two-year Treasury is at four point six seven percent, down five basis points on the day and sixteen on the week. The ten-year is at four point eight four percent, down two on the day and seventeen on the week.
+EMMA: So both ends are falling, even after the Fed hike.
+MICHAEL: Right. SOFR is at four point one four percent, up twenty-three basis points on the week, and effective Fed funds is four point one four percent. In Europe, the euro short-term rate is two point four four three percent and SONIA three point nine eight six three percent.
+EMMA: So for the dollar: floating costs are higher because of the hike, but fixing for longer terms is cheaper than a week ago. That gap is worth discussing with the funding team.
+MICHAEL: Let's move to the big stories.
+EMMA: Story one is US inflation and the Fed. CFO Dive reports core producer prices have risen four point nine percent, spurred by tariffs and AI supply shocks.
+MICHAEL: Four point nine percent at the producer level is high.
+EMMA: It is. And producer prices are what companies pay for inputs, so they tend to feed into consumer prices later. CFO Dive quotes New York Fed President John Williams saying inflation is persistently too high and its risks are tilted to the upside.
+MICHAEL: And CNBC reports Williams points to more rate hikes and cites AI's impact. He expressed confidence that inflation will keep drifting lower, but sees the Fed needing to keep hiking.
+EMMA: So for Carrier, what's the so what?
+MICHAEL: Two things. First, input costs. If producer prices are up nearly five percent, partly because of tariffs, Carrier's own purchased components are likely feeling some of that. The twenty twenty-seven budget needs realistic input cost assumptions.
+EMMA: Second?
+MICHAEL: Rates. If the New York Fed is pointing to more hikes, SOFR has further to go. Floating-rate dollar debt and intercompany loans will cost more next year.
+EMMA: And there's a tension in the market. Williams wants more hikes, but long yields are falling. Fortune reports a top strategist warning of a twenty-five trillion dollar AI wipeout, noting that eleven of the last twelve recessions came with a business-investment spike like the current one.
+MICHAEL: And the FT argues that if the AI boom is going to unravel, now would be a good time, because an early reckoning is the lesser evil given the trillions yet to be spent.
+EMMA: So the bond market may be pricing in a slowdown even as the Fed tightens. That's analysis, but it's consistent with what we're seeing.
+MICHAEL: Story two is trade. Reuters reports Mexico has left the G20 without a US trade deal, as tariffs weigh on manufacturers.
+EMMA: That matters for Carrier's Mexico operations.
+MICHAEL: It does. No deal means uncertainty continues for manufacturers in Mexico. Tariffs are already weighing on them, according to Reuters. And CFO Dive repeats KPMG's view that tariffs aren't going away anytime soon, because too much revenue is being collected to replace.
+EMMA: The FT's newsletter also reports Trump and Xi capped the G20 with their fourth meeting of twenty twenty-six. So there's plenty of trade diplomacy going on, just not a US-Mexico deal.
+MICHAEL: So what should treasury do?
+EMMA: Keep the tariff scenarios and peso hedges current. With the peso strengthening yesterday, it may be a reasonable moment to review hedge cover on peso costs. If Carrier buys pesos to pay Mexican wages and suppliers, a stronger peso makes that more expensive, so locking in some cover when it moves could help.
+MICHAEL: And the supply chain question remains. If tariffs on Mexican production stay or rise, does the sourcing plan still work?
+EMMA: Story three is bank stocks. The FT reports the leading index of US bank stocks has slid twenty-two percent since its August peak, as high rates and cyber risks threaten what it calls the Goldilocks era. Concerns are growing that rising borrowing costs will cool the economy.
+MICHAEL: Twenty-two percent is a big fall.
+EMMA: It is. For a treasurer, bank equity weakness is an early signal worth watching in counterparty reviews. It doesn't mean a bank is in trouble, but falling share prices can come before rating pressure or wider credit spreads.
+MICHAEL: And the cyber risk part is real. Banking Dive reports Huntington is investigating a social engineering incident, which pushed its stock to its lowest value in eighteen months. And Evolve Bank will pay the New York attorney general one point one million dollars over a data breach.
+EMMA: Social engineering means attackers tricking staff rather than hacking systems. That's exactly the risk in treasury operations, where someone calls pretending to be a supplier or an executive and asks for a payment change.
+MICHAEL: So it's a good reminder to check payment change controls.
+EMMA: Exactly. Any change to supplier bank details should be verified through a known contact, not the person who asked. And Payments Dive reports Nacha is seeking to tackle first-party ACH payment fraud, which financial groups describe as a growing concern but tricky to identify.
+MICHAEL: Story four is European payments regulation. Finextra reports the European Parliament has approved updated payment services rules to increase competition and better protect consumers against fraud, hidden fees and data breaches.
+EMMA: The focus is consumers, but these rules usually affect how banks run payment services generally. Expect banks to update their fraud controls and the terms on European payment services.
+MICHAEL: And there's a related community piece on Finextra called the Sunday afternoon liquidity trap, about how UK instant cross-border rails test bank balance sheets.
+EMMA: That's a good title. When payments can move instantly at any hour, including Sunday afternoon, banks need liquidity available around the clock. For corporates, it raises the question of whether our own liquidity is positioned for weekend flows.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead. First, resilience. Finextra reports payments specialist Caxton has launched a travel resilience solution, a prepaid card that gives an independent way to pay abroad without relying on a main bank. And CFO Dive reports outages at Microsoft and Meta have underscored ongoing system problems, just weeks after a global Microsoft three-six-five outage.
+MICHAEL: Every week there's another outage.
+EMMA: Which is why backups matter. In Hong Kong, H-K-E-X and the H-K-M-A have launched a digital payment option so clearing participants can post advance margin during after-hours derivatives trading. And the Basel Committee has found Hong Kong compliant with the Basel Three credit and operational risk standards, the highest grade.
+MICHAEL: Hong Kong is building out its market infrastructure.
+EMMA: In payments, Visa Tap to Phone passed one billion transactions in twenty twenty-six. Payments Dive has a piece arguing account-to-account rails will work because merchants want flexibility. And Yonder has raised thirty-eight point six million pounds for a European push.
+MICHAEL: In Australia, the FT reports the central bank has sold almost half its gold reserves, the first sale in nearly thirty years, as a weak currency prompted a redistribution of its foreign exchange holdings. And the FT has a piece called the rise of the chip-dollar, on de-dollarisation being postponed.
+EMMA: In the UK, the FT reports the Financial Conduct Authority has ditched its nine point one billion pound car finance compensation scheme and will no longer defend legal challenges to it.
+MICHAEL: That's a relief for UK lenders.
+EMMA: And in regulation, CFO Dive reports federal agencies are applying existing laws to corporate AI risks, with SEC and Justice Department guidelines and an FTC proposal clarifying how existing rules apply to AI in financial reporting and consumer protection.
+MICHAEL: Before strategy, can we spend a minute on payment controls? Social engineering keeps coming up.
+EMMA: Yes, it's the most practical risk on today's list. Social engineering attacks on corporates usually follow a few patterns. A call or email that looks like it's from a supplier, saying their bank details have changed. A message that looks like it's from a senior executive, asking for an urgent payment. Or someone posing as the bank's own support desk, asking for login codes.
+MICHAEL: And the defences?
+EMMA: First, any change to supplier bank details gets verified by calling a number already on file, never a number in the request. Second, urgent payment requests from executives go through the normal approval chain, no exceptions. Third, the bank will never ask for one-time codes, so nobody should ever share them.
+MICHAEL: Simple rules, but easy to forget under pressure.
+EMMA: Exactly, and the pressure is highest at year-end, when people are busy and keen to close things out. With Huntington investigating exactly this kind of incident, it's worth a reminder to the team before Christmas. Now, Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: HVAC capacity, energy, and AI capex. Start with HVAC. ACHR News reports Danfoss is adding production lines for heat exchangers and economizers.
+EMMA: More capacity in HVAC components.
+MICHAEL: Right. More heat exchanger capacity in the market could shift component pricing and lead times. For procurement, that might be a chance to renegotiate supply for twenty twenty-seven. ACHR News also has a piece on air handler lifespan and what contractors need to know.
+EMMA: Product lifespan matters for replacement demand.
+MICHAEL: Exactly. Second thread, energy. The FT reports BP will shrink oil output under chief executive O'Neill's strategy overhaul, as it tries to restore investor confidence. And the FT newsletter says Europe's power solidarity is being put to the test, while Silicon Valley goes big on liquefied natural gas.
+EMMA: Energy policy in Europe matters for heat pumps. If power is tight or expensive, heat pump economics shift.
+MICHAEL: Right. Third thread, AI capex. CFO Dive reports Oracle's capital spending nearly tripled in its fiscal second quarter as it completed a gigawatt-scale AI centre in Abilene, Texas. Oracle is also leaning into usage-based pricing.
+EMMA: A gigawatt-scale data centre needs a lot of cooling.
+MICHAEL: It does, and that's exactly the market Carrier wants to serve. But we've also heard the warnings about an AI capex peak and a possible wipeout. So the strategic question is how much of Carrier's growth plan depends on data centre spending continuing at this pace.
+EMMA: And what's the downside case if it slows?
+MICHAEL: Exactly. On manufacturing, PwC finds a seventy percent gap between manufacturers' physical AI goals and their readiness, with many taking a wait-and-see approach to automation. And on chemicals, Utah is suing twenty-five chemical makers, including 3M, Qnity and DuPont, over alleged PFAS contamination. Congress has also extended chemical safety law fees through twenty twenty-eight.
+EMMA: PFAS litigation keeps growing. Worth knowing for anyone with chemicals in the supply chain.
+MICHAEL: And on M-and-A, the FT reports Telefónica's boss says the UK is regulating a world which doesn't exist any more after blocking a two billion pound merger.
+EMMA: Before the calendar, a word on this morning's UK CPI, because it sets up tomorrow.
+MICHAEL: Go on.
+EMMA: The Bank of England vote is forecast at five to four, which is very close. UK inflation is forecast to tick up to three point seven percent. If it comes in higher, the hawks on the committee have more ammunition and the vote could be less tight. If it comes in lower, the four who want to hold may gain support.
+MICHAEL: So this morning's number could decide how split the vote is.
+EMMA: It could. And sterling is already the weakest European currency this week, down one point two eight percent against the dollar. A soft CPI and a close vote could push it lower. A hot print and a firmer vote could give it some support.
+MICHAEL: What does that mean for a Dublin team with UK exposure?
+EMMA: Watch the seven o'clock number before doing any sterling conversions today. And if UK entities have sterling to send to the parent before year-end, consider doing at least part of it before Thursday noon, so the whole amount isn't exposed to the decision. Now, let's look at the calendar.
+MICHAEL: Today at seven in the morning Dublin time, UK CPI, forecast at three point seven percent year on year, up from three point six. At half past one, US retail sales. Headline is forecast flat, after plus zero point two, and core at minus zero point one percent, after plus zero point six.
+EMMA: Weak retail sales would fit the slowdown story.
+MICHAEL: Right. Then tomorrow, Thursday. At noon Dublin time, the Bank of England, forecast to raise rates to four and a quarter percent from four, with the vote forecast at five for a hike and four for holding. At quarter past one, the E-C-B, forecast to raise its main refinancing rate to two point nine percent from two point six five. The press conference is at quarter to two.
+EMMA: And Friday?
+MICHAEL: The Bank of Japan at half past three in the morning Dublin time, forecast to raise its policy rate to under one and a half percent from under one and a quarter. The press conference follows at half past six.
+EMMA: And on the market mood, CNBC reports prediction markets now see a seven-in-ten chance of the S-and-P five hundred ending the year higher, down from more than ninety percent earlier this month. The FT's column is titled we wish you a miserable Christmas.
+MICHAEL: Not the most festive end to the year.
+EMMA: Practically: watch UK CPI this morning. A hot print could firm up tomorrow's Bank of England vote and support sterling. Have euro and sterling hedges done before noon tomorrow. And set yen positions by the end of Thursday, before the Bank of Japan decides overnight.
+MICHAEL: And keep dollar cash short. SOFR is at four point one four percent and the New York Fed says more hikes are coming.
+EMMA: Let's close. Here's a question to take into the office. With producer prices up four point nine percent, partly from tariffs, how much of that is already in Carrier's purchase costs, and is it in the twenty twenty-seven budget?
+MICHAEL: And I'd add: with US bank stocks down twenty-two percent since August and social engineering attacks rising, when did we last test our supplier bank-detail change controls?
+EMMA: Two good questions. That's the brief for Wednesday the sixteenth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, on central bank day.
