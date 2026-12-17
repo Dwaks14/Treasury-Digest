@@ -1,0 +1,114 @@
+EMMA: Good morning, it's Thursday the seventeenth of December, and this is your Daily Treasury Brief. Today is central bank day: the Bank of England decides at noon and the E-C-B at quarter past one. The pound has sunk after softer UK inflation, and bank stocks have slipped into a bear market.
+MICHAEL: Morning, Emma. And the Bank of Japan follows overnight. It's a big day for every currency on our list.
+EMMA: It is. Let's start with the watchlist, and with H-S-B-C. Reuters and Bloomberg report H-S-B-C is taking an eight and a half billion dollar equity hit, from changing how it values its stake in Bank of Communications, the Chinese bank.
+MICHAEL: Eight and a half billion is a big number.
+EMMA: It is. It's an accounting change, a hit to book value and capital rather than a cash loss, as far as we can tell from the headlines. For a corporate client, it doesn't change services. But a capital hit at a core relationship bank is worth watching for any commentary on ratings or capital ratios.
+MICHAEL: And H-S-B-C has another story with a more direct treasury angle.
+EMMA: Right. The Times reports H-S-B-C is blocking customers from linking AI tools to their accounts. If our team uses any third-party or AI tools that connect to H-S-B-C channels, for cash visibility or reconciliation, it's worth checking they aren't affected.
+MICHAEL: That's a sign of how cautious banks are getting about AI access.
+EMMA: Exactly. MarketWatch also notes H-S-B-C shares slid on Wednesday, underperforming the market. And H-S-B-C research says India's private sector activity hit a seven-month high, which is a data point rather than news about the bank.
+MICHAEL: Then J-P Morgan, where the debanking story looks close to wrapping up. The Wall Street Journal reports Trump officials have signalled an end to debanking probes into J-P Morgan and other big banks. The FT says the Justice Department review alleged political bias but found no legal violations. And CNBC reports US Attorney Jeanine Pirro accused J-P Morgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs, but said no laws were broken.
+EMMA: So the legal overhang on J-P Morgan is easing, even if the political rhetoric continues.
+MICHAEL: Right. And the New York Times reports records suggest J-P Morgan closed Trump's accounts over the January the sixth riot, but didn't break the law.
+EMMA: Anything else on J-P Morgan?
+MICHAEL: Bloomberg reports J-P Morgan has widened its lead for the twenty twenty-six US high-grade bond sales crown. And it took in eighteen billion dollars from wealthy Latin Americans this year.
+EMMA: The bond league table is relevant. If Carrier taps the investment-grade bond market next year, J-P Morgan is clearly the leading underwriter. That's useful context for any mandate discussion.
+MICHAEL: Barclays shows up mostly in research: Bloomberg says Barclays stock has more implied upside than any big bank in twenty twenty-seven, Barclays analysts say Caterpillar is a buy, and a Barclays banker expects a much more diversified IPO pipeline next year.
+EMMA: Caterpillar is an industrial name, but that's an analyst call, not news. On peers, MarketWatch notes Johnson Controls stock outperformed competitors on a strong trading day. Nothing today on Carrier itself, Trane, Lennox, B-N-P Paribas or UniCredit.
+MICHAEL: Let's move to rates and FX.
+EMMA: Start with sterling, because that's the story.
+MICHAEL: The FT reports the pound sank after November inflation came in at three point six percent, casting doubt on how far the Bank of England will raise rates.
+EMMA: And the forecast was three point seven, so a slight undershoot.
+MICHAEL: Right. Cable fell zero point five one percent to one point two seven six. On the week, it's down two point two percent. That's a big weekly move for sterling.
+EMMA: It is. For any UK entity sending sterling to the parent, that's a meaningful loss in dollar terms in a single week.
+MICHAEL: Euro-sterling rose zero point two four percent to zero point eight three eight eight, so the euro gained on the pound. And Reuters reports the FTSE one hundred fell one percent ahead of the Bank of England decision.
+EMMA: The euro?
+MICHAEL: Euro-dollar fell zero point two seven percent to one point zero seven zero four, down one point six two percent on the week.
+EMMA: So the dollar has had a strong week against both European currencies, ahead of both decisions.
+MICHAEL: The yen. Dollar-yen is flat at one hundred and sixty-two point zero one, up zero point five one percent on the week. Dollar-renminbi rose zero point two percent to six point seven one one eight, up zero point five six percent on the week.
+EMMA: The renminbi is now through six point seven, which is a notable drift weaker. And the peso?
+MICHAEL: Dollar-peso rose zero point four two percent to nineteen point eight six five, up zero point three four percent on the week.
+EMMA: Now rates.
+MICHAEL: SOFR has risen to four point two percent, up six basis points on the day and twenty-nine on the week. Effective Fed funds is four point one four percent. So SOFR is now running six basis points above the policy rate, which suggests a bit of pressure in dollar repo.
+EMMA: Worth watching into year-end.
+MICHAEL: Treasury yields rose on the day. The two-year is at four point seven one percent, up four basis points, and the ten-year at four point nine percent, up six. Both are still a little lower on the week.
+EMMA: In the UK, SONIA is at three point nine eight six two percent. Today's snapshot doesn't include the euro short-term rate, so I can't quote it.
+MICHAEL: Let's move to the big stories.
+EMMA: Story one is the Bank of England, and the pound. The forecast is a hike to four and a quarter percent from four percent, with the vote forecast at five to four.
+MICHAEL: And yesterday's inflation number makes that harder.
+EMMA: It does. Three point six percent, below the forecast of three point seven, gives the four who want to hold more ammunition. The FT says the data casts doubt on how far the Bank of England will go. So even if it hikes today, the message about future hikes may be cautious.
+MICHAEL: And that's what's weighing on sterling.
+EMMA: Exactly. For Carrier, the practical step is to check sterling hedge cover before noon. Sterling has already fallen two point two percent against the dollar this week. If the vote is very split or the guidance is soft, it could fall further. If the Bank of England sounds firm, it could recover.
+MICHAEL: And for sterling cash?
+EMMA: If the Bank of England hikes, SONIA moves up, so sterling deposits on short tenors will pick up the new rate quickly. But if markets think this is the last hike, longer sterling deposits may not offer much more.
+MICHAEL: Story two is the E-C-B. Bloomberg's decision guide says the E-C-B will hike again to tame inflation from the Iran war. Reuters says the E-C-B is set to hike as investors look ahead to twenty twenty-seven. And CNBC says Europe's major central banks are poised to follow the Fed with year-end rate hikes.
+EMMA: The forecast is for the main refinancing rate to rise to two point nine percent from two point six five.
+MICHAEL: Right. And Reuters has a commentary asking whether the E-C-B would do whatever it takes to save France, and concluding maybe not.
+EMMA: That's a provocative question, and we only have the headline. But it reminds you that sovereign bond stress in Europe is a live risk, and the E-C-B may not rush to the rescue.
+MICHAEL: So what does the E-C-B hike mean for Carrier?
+EMMA: Euro funding costs go up. Any euro floating-rate debt or intercompany loan priced off euro rates will cost more. On the cash side, keep euro deposits short so they reprice. And watch the press conference at quarter to two. If the guidance sounds cautious, the euro could slip further.
+MICHAEL: And the FT reports investors are already hunting for bonds that could benefit from rate cuts in twenty twenty-seven. Australian and Norwegian bonds have rallied, as traders look for economies under strain from this year's rise in borrowing costs.
+EMMA: So the market is already thinking about the turn, even as central banks hike. That's worth keeping in mind for fixing decisions.
+MICHAEL: Story three is the banks. CNBC reports a record losing streak has pushed the bank sector into a bear market. Two bank ETFs fell for twelve straight sessions through Tuesday's close, as investors weighed a flattening Treasury yield curve and cybersecurity risks.
+EMMA: Twelve straight losing sessions. That's unusual.
+MICHAEL: It is. A flattening curve squeezes bank profits, because banks borrow short and lend long. And cyber risk has been a constant theme.
+EMMA: So what's the treasury response?
+MICHAEL: Bank equity stress is an early warning. It doesn't mean any bank is in trouble. But it's a good prompt to revisit counterparty limits, look at how deposits are spread across banks, and make sure no single bank is holding more than policy allows.
+EMMA: And to check credit default swap spreads and ratings, if the team monitors them. Equity markets often move first.
+MICHAEL: There's a counterpoint. The FT reports US and UK banks are getting a two point two trillion dollar boost from watered-down capital rules, following years of lobbying.
+EMMA: So banks have more capital flexibility, but their share prices are falling. The market is worried about earnings and risk, not capital rules.
+MICHAEL: And on cyber, Finextra reports Brits are rushing to withdraw cash, as UK prime minister Andy Burnham warns that an AI-powered cyber attack leaving people unable to withdraw money could be weeks away.
+EMMA: That's a striking warning from a prime minister. For a corporate, the lesson is about payment resilience. If a major bank went offline for days, could we still pay staff and suppliers? We should know the answer before we need it.
+MICHAEL: And CNBC reports Charles Schwab's Thinkorswim trading platform had an outage on Wednesday. Another outage.
+EMMA: Story four is prices and margins. CFO Dive reports a Duke-Fed survey finds chief financial officers expect to raise prices by four percent in twenty twenty-seven, as high fuel costs squeeze margins, while they weigh further increases against uncertain demand.
+MICHAEL: Four percent across the board.
+EMMA: For Carrier, it's a benchmark for its own pricing next year, and a warning that suppliers will be looking to raise prices too. Procurement should expect those conversations.
+MICHAEL: And a Grant Thornton survey finds chief financial officers expect AI to boost profits in twenty twenty-seven, focusing their AI spending on revenue-generating areas like customer-facing tools and data modernisation.
+EMMA: Meanwhile CFO Dive reports retail spending held steady at the start of the holiday season, though Fed Vice Chair for Supervision Michelle Bowman said lower equity prices would likely undermine the resilience in consumer spending.
+MICHAEL: Which ties to the bank and stock market weakness. If stocks keep falling, consumers may pull back.
+EMMA: Before the quick round, let's turn today into a simple playbook, because two decisions within ninety minutes is a lot to manage.
+MICHAEL: Go ahead.
+EMMA: This morning, before noon, three things. First, confirm the sterling and euro positions that need hedging before year-end and execute what you can. Second, check that euro and sterling deposits maturing this week roll into short tenors, so they pick up any new rate. Third, brief whoever is on the desk at lunchtime, so nobody executes a large trade in the middle of a decision.
+MICHAEL: And between noon and half past two?
+EMMA: Watch, don't trade, unless you have to. The Bank of England comes at noon, the E-C-B at quarter past one, and the E-C-B press conference at quarter to two. Each can move prices. If you must trade, use limit orders rather than market orders, so you don't get filled at a bad price when spreads widen.
+MICHAEL: And this afternoon?
+EMMA: Once the dust settles, review. Where did sterling and the euro end up? Did either bank surprise on the vote or the guidance? Then set yen positions before close, because the Bank of Japan decides at half past three in the morning.
+MICHAEL: And tomorrow morning?
+EMMA: Update the forecast. By then the Fed, the Bank of England, the E-C-B and the Bank of Japan will all have moved. That gives F-P-and-A the full set of rate changes for the twenty twenty-seven interest budget.
+MICHAEL: That's a clean plan. And it's worth noting all four central banks are moving in the same direction. Every major funding currency Carrier uses is getting more expensive at the same time.
+EMMA: Which makes the fixed-versus-floating question more pressing across the whole debt book, not just the dollar part. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: Treasury technology first. Brazilian investment firm XP is adopting Nasdaq Calypso to automate and scale its offshore treasury and capital markets operations. And American Express and Fiserv have expanded their partnership, launching a Clover small business credit card and greater collaboration on corporate payments.
+MICHAEL: On regulation, the FASB is starting a project on the potential accounting impact of semiannual reporting, about seven months after the SEC proposed making quarterly reporting optional.
+EMMA: That could matter for Carrier's reporting calendar in time. Fewer reporting dates would change the rhythm of the finance year.
+MICHAEL: In people moves, Citi's compliance chief, Tom Anderson, is leaving, to be succeeded in April by Jennifer Taylor. And Chime has named Intuit's Adam Meister as its next chief financial officer, as it prepares to get a US banking licence.
+EMMA: In payments, Klarna will pay sixteen million dollars to settle FTC allegations that it didn't provide promised consumer protections. Payments Dive reports shoppers across all income levels are turning to buy now, pay later for the holidays, while credit card spending stayed flat. And Coinflow has raised forty-two million dollars.
+MICHAEL: In crypto regulation, Onyze has won authorisation under the EU's MiCA rules in Spain, and Triple-A has a virtual asset licence in Dubai.
+EMMA: And the FT says Adyen is fintech's answer to the luxury dupe trend, benefiting from Stripe's plans to stay private. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: trade, energy and AI funding. Trade first. The FT reports the EU and UK are close to a steel tariffs deal, according to Brussels trade negotiator Maroš Šefčovič, though agreement is still needed on reciprocal exports.
+EMMA: Why does that matter for us?
+MICHAEL: A deal between the EU and UK would reduce friction for anyone moving steel or steel-based products between the two. For Carrier's European operations, that could simplify sourcing.
+EMMA: And energy?
+MICHAEL: The FT has a piece titled Europe's electricity problem, saying the cost of energy is hurting the region's industrial competitiveness.
+EMMA: That cuts both ways for Carrier.
+MICHAEL: Exactly. High power prices raise costs at European plants. But they also strengthen the case for efficient heating and cooling, because customers care more about running costs. The question is whether Carrier's European plan prices in both effects.
+EMMA: And the FT says BP has made itself a more attractive takeover target after its strategy reset.
+MICHAEL: Right. The third thread is AI funding, which matters for data centre demand. The FT reports an Anthropic data centre partner, TeraWulf, is paying a steep borrowing cost on a five billion dollar debt sale, with bonds carrying a ten point two five percent coupon. Anthropic will cover the higher interest through extra payments over the life of the bonds.
+EMMA: Ten and a quarter percent is expensive money.
+MICHAEL: It is. And the FT asks whether Nvidia can remain the central bank of AI, saying the capital-intensive neoclouds it backed are hitting setbacks. When data centre builders pay double-digit interest rates, some projects may not get built.
+EMMA: Which matters for Carrier's data centre cooling pipeline.
+MICHAEL: Exactly. The question for the strategy team is how much of the twenty twenty-seven data centre forecast depends on projects whose financing looks fragile.
+EMMA: And in M-and-A?
+MICHAEL: The FT reports Patrick Drahi is giving up control of Optimum, the former Altice USA, in a twenty-five billion dollar debt restructuring, as it files for bankruptcy. That's a reminder that highly leveraged companies are struggling as rates rise. And the FT looks at whether UK broadband mergers test the country's willingness to move with the times.
+EMMA: Big debt restructurings are worth noting for counterparty risk, especially for customers or suppliers with heavy leverage.
+MICHAEL: And Manufacturing Dive reports experts told a Senate subcommittee that immigrants could fill defence workforce gaps, with the defence industrial base facing four hundred thousand job openings. Labour shortages run across manufacturing.
+EMMA: Let's look at the calendar.
+MICHAEL: Today at noon Dublin time, the Bank of England: forecast four and a quarter percent from four, with the vote forecast at five to four, plus the monetary policy summary. At quarter past one, the E-C-B: forecast two point nine percent from two point six five, with the statement. At quarter to two, the E-C-B press conference.
+EMMA: And overnight?
+MICHAEL: Friday at half past three in the morning Dublin time, the Bank of Japan, forecast to raise its policy rate to under one and a half percent from under one and a quarter. The press conference follows at half past six.
+EMMA: Practically: avoid FX execution between noon and about half past two today. Spreads widen and prices jump around the decisions and the press conference. And set yen positions before the close tonight, because the Bank of Japan decides while Dublin is asleep.
+MICHAEL: And update the rate assumptions in the forecast tomorrow, once all three are done.
+EMMA: Agreed. With the Fed, the Bank of England, the E-C-B and the Bank of Japan all done by tomorrow morning, the twenty twenty-seven interest budget will have the inputs it needs. Let's close. Here's a question to take into the office. With sterling down two point two percent this week and bank stocks in a bear market, are our sterling hedges and our bank counterparty limits where we want them on a day with two rate decisions?
+MICHAEL: And I'd add: with an AI data centre partner paying ten and a quarter percent on its debt, how exposed is our data centre forecast to projects that can't get cheap funding?
+EMMA: Two good questions for a big day. That's the brief for Thursday the seventeenth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, after the Bank of Japan.
