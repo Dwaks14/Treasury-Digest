@@ -1,0 +1,118 @@
+EMMA: Good morning, it's Friday the eighteenth of December, and this is your Daily Treasury Brief. Today: the Bank of England surprised by holding rates at four percent, the E-C-B hiked for the third time this year, and J-P Morgan is targeting July for post-quantum encryption.
+MICHAEL: Morning, Emma. What a day yesterday. Two central banks, two different answers, and a lot for treasury teams to digest before the holidays.
+EMMA: Let's start with the watchlist, and with a relationship bank making a move that matters directly to us. Bloomberg reports Barclays is looking to bolster its transaction banking business in the US.
+MICHAEL: Transaction banking is exactly the part of the bank a treasury team uses.
+EMMA: Right. Cash management, payments, liquidity. If Barclays is investing in its US offering, that could mean better coverage, more product and sharper pricing for Carrier's US accounts. It's worth raising at the next relationship review: what are they building, and when?
+MICHAEL: And Barclays is also buying something in the UK.
+EMMA: Yes. Bloomberg, Reuters and The Times report Barclays is buying Investec's UK corporate broking business, bulking up its UK investment bank. That's more on the corporate finance side, so less relevant to treasury operations, but it shows Barclays is in growth mode.
+MICHAEL: Then J-P Morgan, with a story that's very relevant for treasury technology. Reuters reports, exclusively, that Jamie Dimon told bank chief executives J-P Morgan is targeting July for post-quantum encryption.
+EMMA: July of next year. That's a firm date.
+MICHAEL: It is. Post-quantum encryption means upgrading security so it can withstand future quantum computers. For a bank as big as J-P Morgan, that means changes across all its systems, including the channels corporate clients use.
+EMMA: So for us, expect J-P Morgan to ask for connectivity and certificate changes on our host-to-host links and APIs at some point in twenty twenty-seven. I'd plan the TMS work early, so it isn't a scramble.
+MICHAEL: And other J-P Morgan items?
+EMMA: Reuters reports J-P Morgan and Bank of America will help finance a twenty-one billion dollar, Japan-backed US chip project. Bloomberg reports Petroperu closed a financing deal of up to two billion dollars led by J-P Morgan and Citi. And CNBC reports J-P Morgan is giving each of its nearly eleven thousand wealth advisers more than twenty-five AI agents.
+MICHAEL: The chip financing shows big-ticket lending appetite for US industrial projects.
+EMMA: Right. And the debanking story: Banking Dive reports the Justice Department report blasted J-P Morgan and other banks, finding J-P Morgan closed accounts connected to Donald Trump the day after he left office. But the US attorney for D-C said the bank didn't break any laws. The New York Times reports similar findings.
+MICHAEL: And J-P Morgan research says banks are trading like a recession is coming. That's a view, but it fits the mood in bank stocks.
+EMMA: Then H-S-B-C. The Guardian reports H-S-B-C is preventing AI agents from accessing customer accounts. So if any AI or third-party tools the team uses connect to H-S-B-C channels, check they still work. Bloomberg also reports H-S-B-C jumped fifteen places into the top five of Hong Kong equity rankings.
+MICHAEL: On peers, MarketWatch notes Johnson Controls stock rose on Thursday but still underperformed the market. Nothing today on Carrier itself, Trane, Lennox, B-N-P Paribas or UniCredit.
+EMMA: Let's move to rates and FX, and the central banks.
+MICHAEL: The snapshot is mostly from Thursday's close. Euro-dollar is at one point zero seven one one, up zero point zero seven percent on the day, but down one point three three percent on the week. Reuters reports the euro rose after the E-C-B hike, and the Nasdaq jumped four percent as AI-linked shares rallied.
+EMMA: And sterling?
+MICHAEL: Reuters reports the dollar retreated and the pound fell after the Bank of England meeting. Cable is at one point two seven seven four, down one point eight four percent on the week. Euro-sterling is at zero point eight three eight five, up zero point five two percent on the week, so the euro has gained on the pound.
+EMMA: The yen?
+MICHAEL: Dollar-yen fell zero point five one percent to one hundred and sixty-one point one nine. That's before the Bank of Japan decision, which was due early this morning. We don't have the result in today's headlines.
+EMMA: So check the yen before trading this morning. Renminbi and peso?
+MICHAEL: Dollar-renminbi is at six point seven zero five one, down zero point one percent on the day but up zero point four nine percent on the week. Dollar-peso is at nineteen point eight five seven, roughly flat.
+EMMA: And rates?
+MICHAEL: US yields jumped on Thursday. The two-year rose ten basis points to four point eight one percent, and the ten-year rose nine basis points to four point nine nine percent.
+EMMA: That's a big one-day move.
+MICHAEL: It is. SOFR is at four point one eight percent and effective Fed funds at four point one four percent. The euro short-term rate is at two point four four three percent and SONIA at three point nine eight five two percent, but those are older prints that don't reflect yesterday's decisions.
+EMMA: And Reuters reports gold rose from a two-week low as the dollar eased, though the Fed outlook capped gains.
+MICHAEL: Let's get into the big stories.
+EMMA: Story one is the Bank of England. It held Bank Rate at four percent. CNBC calls it a surprise UK hold, and Barron's says it was a surprise break with the Fed.
+MICHAEL: So the forecast hike didn't happen.
+EMMA: Right. And the pound fell after the meeting. For Carrier, that's the immediate impact. Sterling earnings are worth fewer dollars, and the pound is down nearly two percent against the dollar this week.
+MICHAEL: And for sterling cash?
+EMMA: No hike means SONIA stays around where it is. So sterling deposits won't get the step up we were expecting. If anyone kept sterling cash very short to catch a hike, it may now make sense to look at slightly longer tenors, depending on the outlook.
+MICHAEL: And the Bank of England published the governor's broadcast interview and an exchange of letters with the Chancellor about inflation. We don't have the content.
+EMMA: The practical step is to review sterling hedges and the timing of any sterling remittances. If UK entities are sending cash to the parent before year-end, a weaker pound means fewer dollars. Is it worth hedging part of that now?
+MICHAEL: Is there a case for not rushing, given how much sterling has already fallen?
+EMMA: There is. Hedging after a big move locks in a worse rate. The usual answer is to hedge in layers: cover part of the exposure now, and add more over the coming weeks, so you're not betting everything on one day's rate. It's a judgement call, and it depends on the policy limits.
+MICHAEL: And the Bank of England's decision makes the sterling outlook less certain, not more.
+EMMA: Exactly. When the central bank surprises, markets need time to settle. Layering cover gives you that time without leaving the whole exposure open. And it's worth telling F-P-and-A that the budget rate for sterling may need revisiting if the pound stays at these levels into January.
+MICHAEL: Story two is the E-C-B. The FT reports the E-C-B raised rates by a quarter point to two point seven five percent. Bloomberg says it's the third hike this year, as the Iran war's boost to inflation lingers. And Bloomberg reports E-C-B officials are weighing further tightening on sticky inflation.
+EMMA: So the E-C-B is not done.
+MICHAEL: That's the signal. Reuters says traders are bracing for more rate hikes as the E-C-B and the Bank of England flag inflation risks.
+EMMA: For Carrier, euro funding costs are up and may rise again. Any euro floating-rate debt or intercompany loans priced off euro rates now cost more. Euro cash should stay on short tenors so it can catch any further hikes.
+MICHAEL: And there's a sovereign debt angle. Bloomberg reports Europe's debt squeeze is deepening as the E-C-B raises rates again.
+EMMA: Higher rates make government debt more expensive to service. That matters for banks holding a lot of government bonds, and for any counterparty exposure in weaker euro-zone countries.
+MICHAEL: And Denmark's central bank matched the E-C-B hike to defend the krone peg, Bloomberg reports.
+EMMA: That's a reminder that E-C-B moves ripple out to currencies pegged to the euro. Story three pulls these together.
+MICHAEL: Reuters reports the Bank of England pause and the E-C-B hike open the door to possible policy divergence from the Fed. And Axios says the US and Europe might face different interest rate paths in twenty twenty-seven.
+EMMA: Explain what divergence means for us.
+MICHAEL: When central banks move in different directions or at different speeds, the gaps between interest rates change. Those gaps drive exchange rates. They also drive the cost of hedging, because forward rates reflect interest rate differences.
+EMMA: So for Carrier, diverging rates will drive euro-dollar and cable. That affects the value of European earnings and the cost of hedging them.
+MICHAEL: Exactly. If US rates stay higher for longer while the Bank of England holds, sterling could stay under pressure. The E-C-B is hiking, which supports the euro to some extent. So the euro and the pound may not move together as much as they have.
+EMMA: And that matters for a Dublin team, because we manage both. It might be worth treating euro and sterling hedging decisions separately next year, rather than as a single European block.
+MICHAEL: That's a good point. And Chicago Fed President Goolsbee warned on CNBC that AI is posing a dangerous inflation threat, though he noted growing signs that price increases from energy and tariffs are starting to fade.
+EMMA: So the Fed is watching AI-driven inflation, while energy and tariff pressure eases. Let me stay on divergence for one more minute, because it changes the cost of hedging.
+MICHAEL: Go on.
+EMMA: When a US parent hedges future euro or sterling earnings, it usually sells those currencies forward for dollars. The forward rate depends on the interest rate gap between the two currencies. When US rates are higher than euro or sterling rates, selling those currencies forward tends to come with a pick-up rather than a cost.
+MICHAEL: So if the Bank of England holds while US rates stay high, that gap stays wide for sterling.
+EMMA: Right. Hedging sterling earnings stays relatively favourable in carry terms. With the E-C-B hiking, the euro gap narrows a little, so the pick-up on euro hedges may shrink. Those are mechanical effects, not forecasts of where the currencies will go.
+MICHAEL: And the spot rate is a separate question.
+EMMA: Exactly. The spot rate is what hurts or helps translation. The forward points are what make hedging cheaper or dearer. Both matter for next year's hedging budget. Now, story four is bank security.
+MICHAEL: Banking Dive reports the Fed's Michelle Bowman says AI-enabled attacks are top of mind for the Fed. Regulators are working with the intelligence community and sharing information with banks to strengthen their cyber resilience.
+EMMA: And on quantum?
+MICHAEL: Banking Dive reports Senator Mark Warner pressed the heads of the banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need help.
+EMMA: Together with J-P Morgan's July target, the message is clear. Bank security changes are coming, at big banks first and smaller banks later. For treasury, that means connectivity changes across the whole banking panel, probably spread over a couple of years.
+MICHAEL: So what's the practical step?
+EMMA: Ask each relationship bank for its security roadmap and timing. Build a simple calendar of who's changing what and when. And make sure IT and the TMS provider are involved early.
+MICHAEL: H-B-R also has a piece on how AI is rewriting the economics of fraud. And CNBC reports up-and-coming cybersecurity companies may have an edge against AI-driven attacks.
+EMMA: Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: FX settlement first. Woori Bank has joined CLSSettlement, bringing the total to seventy-seven settlement members.
+MICHAEL: In B2B payments, Paystand has launched an operating account powered by its own stablecoin for more than a thousand enterprise companies moving over ten billion dollars a year.
+EMMA: Stablecoins in corporate B2B payments are moving from theory to practice. Worth watching, though it's early.
+MICHAEL: Airwallex has chosen Manchester for its first UK regional hub. Ebanx has partnered with Booking-dot-com on instalment payments for Brazilian travellers. And Visa is expanding its Agentic Ready programme across central and eastern Europe, the Middle East and Africa.
+EMMA: In banking, Robinhood has filed for a national trust bank charter for crypto custody, Rabobank has signed a ten-year mortgage deal with Cognizant, and Bank of Ceylon has gone live with an open finance API gateway.
+MICHAEL: And the Fed is inviting comment on updating more than twenty fixed-dollar thresholds in its banking regulations to reflect changes in the economy.
+EMMA: On deals, CFO Dive reports PwC found AI drove thirty-five percent of megadeal volume in twenty twenty-six, even as overall deal volume stayed subdued. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: HVAC innovation, AI and markets, and capital allocation. HVAC first. ACHR News reports Terravis Energy has begun production of a no-defrost heat pump.
+EMMA: What do we know about it?
+MICHAEL: Only the headline. But it's a sign of continued innovation in heat pumps, including from smaller players. And ACHR News reports METUS and EnergyHub have launched ComfortFLEX, a utility flexibility platform.
+EMMA: Utility flexibility meaning?
+MICHAEL: Again, we only have the headline, so I won't guess the mechanics. But utility-linked HVAC programmes could create recurring revenue and change how customers pay. The question for Carrier's residential strategy is whether it's tracking utility partnership models.
+EMMA: And from a treasury view, recurring revenue tied to utilities could change cash flow timing.
+MICHAEL: Second thread, AI and markets. The FT reports the Nasdaq soared as traders pivoted back into AI stocks in a late-year rally, led by Nvidia. And the FT asks whether dead robots bounce, questioning whether it's too soon to call an end to the AI correction.
+EMMA: And retail investors are heavily exposed?
+MICHAEL: Right. The FT reports US retail investors' exposure to AI stocks has grown to more than a third of their holdings, which adds to fears that a slowdown in the sector could hit consumers and the wider economy. And J-P Morgan's Gabriela Santos told CNBC we are moving from AI infrastructure buildout to AI adoption.
+EMMA: That transition matters for Carrier's data centre business. If buildout slows and adoption takes over, cooling demand could change.
+MICHAEL: Exactly. And the FT again reports TeraWulf, an Anthropic data centre partner, is paying a ten point two five percent coupon on a five billion dollar bond. Expensive money for data centre builders.
+EMMA: And the third thread?
+MICHAEL: Capital allocation and environment. The FT reports Europe's extreme drought has exposed how reliant businesses are on waterways, after back-to-back heatwaves. That matters for manufacturing, logistics and cooling.
+EMMA: Water stress could matter for HVAC demand too, especially for systems that use water. That's analysis.
+MICHAEL: Right. And on deals, private equity investor Hg is exploring selling software businesses, including Visma and The Access Group, to return cash to backers. Chinese IPO applications fell ninety-four percent in the second half as regulators limited offerings. And Manufacturing Dive reports Atomic Industries has received a one point one three billion dollar conditional Pentagon loan.
+EMMA: And BP?
+MICHAEL: The FT interviews BP's chief executive, Meg O'Neill, who says behaviour has to change, blaming overly complex management structures and bad investments.
+EMMA: A lesson for any big company. Before the calendar, let's do a year-end treasury checklist, because this is the last Friday before the holidays.
+MICHAEL: Go ahead.
+EMMA: First, cash positioning. Holiday weeks bring thin markets and bank closures in different countries on different days. Make sure each entity has enough cash to cover payroll and supplier runs through the first week of January, so nobody needs an emergency funding transfer on a bank holiday.
+MICHAEL: Second?
+EMMA: Second, payment cut-offs. Banks publish holiday cut-off times, and they vary by currency. A euro payment sent too late on Christmas Eve might not settle until after the break. It's worth circulating a simple list of cut-offs to the team and to accounts payable.
+MICHAEL: Third?
+EMMA: Third, fraud. Year-end is when attackers try hardest, because teams are thin and people are rushing. With Bowman saying AI-enabled attacks are top of mind, it's worth a reminder to everyone: verify any change in bank details through a known contact, and never skip approvals to get something out before the break.
+MICHAEL: And fourth, hedging?
+EMMA: Fourth, hedging. If there are forwards maturing over the holiday period, confirm the settlement instructions and that the cash will be there. And with sterling down nearly two percent this week and the euro down over one percent, look at whether January exposures need cover before markets go quiet.
+MICHAEL: That's a practical list. And it ties together everything from this week: rate decisions, currency moves and security risks.
+EMMA: Exactly. Now, let's look at the calendar.
+MICHAEL: Today, the Bank of Japan's decision was due at seven minutes to three in the morning Dublin time, forecast to raise its policy rate to under one and a half percent from under one and a quarter. The press conference is at half past six this morning. We don't have the result in our headlines.
+EMMA: So the first job this morning is to check what the Bank of Japan did and how the yen reacted.
+MICHAEL: Right. Nothing else on our calendar for today. And the Bank of England has published its provisional meeting dates for twenty twenty-eight.
+EMMA: Looking ahead, it's the last full week before the holidays. Market liquidity will thin out, so any large FX or funding transactions are best done early next week, not on Christmas Eve.
+MICHAEL: Good advice. And it's a good moment to step back. This week, the E-C-B hiked, the Bank of England held, and the Bank of Japan has decided overnight. The twenty twenty-seven interest budget now has its inputs.
+EMMA: So update the rate assumptions today, while it's fresh. Let's close. Here's a question to take into the office. With the Bank of England holding and the E-C-B hiking, should we manage euro and sterling hedging separately in twenty twenty-seven rather than as one European block?
+MICHAEL: And I'd add: with J-P Morgan targeting July for post-quantum encryption, do we have the TMS and connectivity work for our banks on next year's roadmap?
+EMMA: Two good questions to end the week. That's the brief for Friday the eighteenth of December. Thanks for listening, and have a good weekend.
+MICHAEL: Have a good weekend, everyone. See you Monday.
