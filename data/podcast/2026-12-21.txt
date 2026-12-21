@@ -1,0 +1,116 @@
+EMMA: Good morning, it's Monday the twenty-first of December, and this is your Daily Treasury Brief. It's Christmas week. Today: the Bank of Japan has raised rates to a thirty-one-year high and the yen is still weak, the New York Fed says AI-driven inflation will likely need higher rates, and Citi has been caught up in a sanctions case over a borrower's hidden owner.
+MICHAEL: Morning, Emma. A quieter news day, which is fitting for the last week before the holidays. But there's plenty to think about, and a busy data day on Wednesday.
+EMMA: Let's start with the watchlist, and it's a short one. Bloomberg reports Goldman Sachs, J-P Morgan and UBS are deepening their wealth push in the United Arab Emirates, despite the war.
+MICHAEL: That's private wealth, not corporate banking.
+EMMA: Right, so it isn't material for Carrier's treasury. Nothing today on Carrier itself, Trane, Lennox, Johnson Controls, H-S-B-C, B-N-P Paribas, UniCredit or Barclays. So, nothing material on the watchlist.
+MICHAEL: Which gives us more time for rates and FX, and some bigger-picture themes.
+EMMA: Let's do it. Start with the yen, because that's where the action is.
+MICHAEL: The FT reports the Bank of Japan has raised rates amid inflation pressure and yen weakness. The policy rate is now one and a half percent, a thirty-one-year high, after Friday's move. Bloomberg's chart round-up also notes both the E-C-B and the Bank of Japan raised rates.
+EMMA: And yet the yen didn't rally.
+MICHAEL: Right. Dollar-yen is at one hundred and sixty-one point five, up zero point one nine percent on the day. So even after a hike to a thirty-one-year high, the yen is still around one hundred and sixty-one.
+EMMA: That tells you the gap between US and Japanese rates still dominates. A move to one and a half percent doesn't close much of the gap with dollar rates above four percent.
+MICHAEL: Exactly. Now the euro and sterling. Euro-dollar is at one point zero seven zero four, down zero point zero seven percent on the day and one point zero seven percent on the week. Cable is up zero point one seven percent to one point two seven nine six, but down one point two four percent on the week. Euro-sterling is at zero point eight three six five.
+EMMA: So both European currencies lost more than one percent against the dollar last week.
+MICHAEL: Right. Dollar-peso rose zero point six seven percent to nineteen point nine eight nine, close to twenty, and up zero point four percent on the week. Dollar-renminbi is steady at six point seven zero three eight, up zero point three five percent on the week.
+EMMA: The peso is getting close to twenty. That's a psychological level, and worth watching for anyone with peso costs or revenues.
+MICHAEL: Let's stay on the peso for a moment. What should a treasury team with Mexican operations be thinking about at these levels?
+EMMA: Start with the direction of the exposure. If Carrier mainly buys pesos to pay Mexican wages and suppliers, a weaker peso is actually helpful, because each dollar buys more pesos. If Carrier earns pesos from Mexican sales, a weaker peso hurts when those earnings are converted.
+MICHAEL: So it depends which side is bigger.
+EMMA: Exactly. For a manufacturer with plants in Mexico, the cost side is often larger. In that case, a peso near twenty is a reasonable moment to look at extending hedge cover on peso costs, locking in some of the benefit. But it's a judgement call, and it depends on policy limits and the outlook.
+MICHAEL: Rates. US yields were steady on Friday. The two-year is at four point eight one percent and the ten-year at four point nine eight percent, up seven and ten basis points on the week.
+EMMA: And money markets?
+MICHAEL: SOFR is at four point one seven percent and effective Fed funds at four point one four percent. The euro short-term rate is at two point four four three percent and SONIA at three point nine eight six seven percent. Those are older prints, from before the end of last week.
+EMMA: And gold?
+MICHAEL: CNBC reports gold rose on a softer dollar ahead of key US inflation data, while Reuters says gold was muted as markets await that data for clues on Fed rates.
+EMMA: Let's move to the big stories, starting with the Bank of Japan.
+MICHAEL: As we said, the Bank of Japan raised its policy rate to one and a half percent, a thirty-one-year high, citing inflation pressure and yen weakness.
+EMMA: What does it mean for Carrier?
+MICHAEL: Two things. First, yen funding. If Carrier has any yen borrowing or intercompany loans in yen, those now cost more. One and a half percent is still low compared with the dollar, but it's the highest in three decades.
+EMMA: And second?
+MICHAEL: The yen itself. The hike didn't lift the yen much. If the yen stays weak at around one hundred and sixty-one, yen-priced inputs remain cheap in dollar terms, while yen revenues are worth less. Hedges need a fresh look, especially with the Bank of Japan governor, Ueda, speaking early on Christmas Eve.
+EMMA: And there's a carry angle. With yen rates still low and dollar rates high, hedging yen receivables into dollars by selling yen forward still comes with a pick-up. That's a mechanical effect of the rate gap, not a forecast.
+MICHAEL: Right. Story two is the Fed. CNBC reports New York Fed President Williams said in a live interview that AI-driven inflation will likely require higher interest rates. He said AI is creating demand in the economy that is driving up prices.
+EMMA: That's an unusual argument. Normally people talk about AI lowering costs.
+MICHAEL: It is. His point is about demand. All the investment in AI, the data centres, the chips, the power, is pushing up prices now. That's a reason for the Fed to keep tightening.
+EMMA: So for Carrier, assume SOFR keeps rising in twenty twenty-seven, and keep dollar cash short so it reprices.
+MICHAEL: And there's a second Fed story. CNBC reports the Fed is rethinking how it signals interest rates, and asks what could replace the dot plot.
+EMMA: The dot plot being the chart where each policymaker marks where they think rates are heading.
+MICHAEL: Right. If the Fed drops or changes it, forward guidance becomes less predictable. That's an argument for keeping hedge tenors flexible rather than locking everything in on one view of the path.
+EMMA: And on the economy, CFO Dive reports consumer sentiment hit a ten-month high at the holiday shopping peak, according to the University of Michigan. The Congressional Budget Office expects robust spending and AI investment to drive two point six percent growth in GDP this year.
+MICHAEL: Strong growth, strong spending, and AI-driven demand. That's consistent with Williams wanting higher rates.
+EMMA: Story three is M-and-A in our sector. The FT reports Germany's Diehl family has entered the race for TK Elevator, seeking to diversify its business in a deal that has attracted global private equity firms.
+MICHAEL: TK Elevator is a building-technology business.
+EMMA: Right, and that's why it matters. When family industrial groups and global private equity are competing for building-technology assets, valuations stay high. That sets a backdrop for any portfolio moves Carrier might consider, whether buying or selling.
+MICHAEL: And H-B-R has a timely piece on three M-and-A earnout traps that can lead to litigation. It says legal issues usually come from the wording of the earnout clauses and the way they're structured.
+EMMA: Earnouts are where the price of a deal depends on future performance. Treasury often has to account for and fund those payments, so the structure matters to us too.
+MICHAEL: Story four is sanctions. The FT reports US authorities allege Citi was duped by staff into taking on a Czech steelmaker as a client, even though it was secretly owned by the sanctioned Russian state bank VEB. It was approved as a borrower despite compliance warnings.
+EMMA: Secretly owned is the key phrase.
+MICHAEL: Right. Hidden ownership is how sanctioned entities get around screening. If you only check the name on the account, you miss who actually owns it.
+EMMA: For Carrier, the lesson applies to customers and suppliers. Sanctions screening needs to look at beneficial owners, not just the legal entity name. And if compliance raises a warning, it shouldn't be overridden to close a deal.
+MICHAEL: How would a treasury team actually check beneficial ownership in practice?
+EMMA: Three steps. First, when onboarding a new customer or supplier, ask for the ownership structure, not just the registration documents. Second, run the owners, not only the company, through the sanctions screening tool. Third, refresh it. Ownership changes, and a company that was clean when onboarded may not be a year later.
+MICHAEL: And where does treasury come in? Isn't that procurement and credit?
+EMMA: Treasury owns the payment. If a payment goes to a sanctioned party, the bank may block it, and the company may face penalties. So treasury has a strong interest in making sure the screening upstream is solid. And it's worth checking that payment screening flags unexpected beneficiaries or new bank accounts, which is often where hidden ownership shows up.
+MICHAEL: That's a good point. The payment is the last line of defence.
+EMMA: Exactly. And as the Citi case shows, the failure often isn't the system. It's people overriding the warnings.
+MICHAEL: And there's another big compliance case. Finextra reports Block has agreed a nine hundred and sixty-four million dollar settlement with the US Justice Department over allegations that its Cash App service wilfully failed to maintain an effective anti-money laundering programme.
+EMMA: Nearly a billion dollars. That's a reminder of how expensive compliance failures get.
+MICHAEL: And the UK's Financial Conduct Authority has fined Equifax seven hundred and eighty-one thousand pounds for giving an unregulated overseas firm access to UK consumers' credit data.
+EMMA: Let's move to the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: First, the cost of AI defence. Banking Dive reports Bank of America's chief executive, Brian Moynihan, says the bank is spending about one dollar in every three defending itself against AI threats, adding that's not the greatest business model.
+MICHAEL: One in three is a huge share.
+EMMA: It is. And it explains why banks are pushing security changes onto clients. Fiserv has launched a post-quantum security practice to help banks and credit unions deal with AI and quantum-driven threats.
+MICHAEL: In payments, Amex and Fiserv are expanding ties, with new card services and deeper integration for businesses, including through Clover. And Finextra and Volante have released the sixth edition of their payments modernisation survey.
+EMMA: There's also a Finextra community piece making a sharp point: stablecoins can move in minutes, but getting the money into your bank account takes a day.
+MICHAEL: That's the gap between new rails and old ones.
+EMMA: Exactly. For treasury, speed is only as fast as the slowest link. In banking, Dutch neobank bunq has cleared its first regulatory hurdles in Canada, and Chicago's Byline Bank is set to pass ten billion dollars in assets with two deals.
+MICHAEL: And Gartner says scaling AI needs a new cost playbook. Token prices may be falling, but the cost of completing a task with AI agents can rise as workflows get more complex.
+EMMA: Worth knowing for any finance team building AI tools. In the UK, the FT says the car finance fiasco is an unwanted Christmas gift for banks. And on trade, the South China Morning Post reports China will extend anti-dumping duties on synthetic rubber from the US, the EU and Korea for five years.
+MICHAEL: Synthetic rubber is an industrial input, so that's one for procurement to note if any components rely on it.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Today I want to talk about cash as an asset class, and then manufacturing investment. The FT's chart of the week says stocks provided just a little more return than cash this year, in what it calls a volatile year with lacklustre market returns.
+EMMA: That's a striking result.
+MICHAEL: It is. With dollar short-term rates above four percent, cash is a real asset class again. For a company like Carrier, the question is whether the investment policy is capturing that yield, or whether surplus cash is sitting idle in operating accounts earning little or nothing.
+EMMA: That's a question I'd love every treasury team to ask before year-end. Idle balances in local accounts are the most common leak.
+MICHAEL: Go on.
+EMMA: In a big multinational, cash builds up in dozens of entities and local accounts. Some of it is needed for operations, but often more sits there than necessary. If that cash isn't swept into a pool or invested, it may earn far below market rates. With SOFR at four point one seven percent, the difference on a large balance is real money.
+MICHAEL: So what's the practical step?
+EMMA: Run a simple report: cash by entity and account, and what each balance earns. Then ask why the low-yielding balances aren't in the pool. Sometimes there's a good reason, like local regulations or trapped cash. Often there isn't.
+MICHAEL: And for F-P-and-A, better yield on cash shows up directly in net interest. It's one of the few treasury levers that improves earnings without any operational change.
+EMMA: And on the investment side, the policy matters as much as the sweep. With rates rising in almost every major currency, the investment policy should spell out three things clearly: which instruments are allowed, what the maximum tenor is, and the minimum credit quality of the counterparties.
+MICHAEL: Why tenor in particular?
+EMMA: Because when central banks are hiking, you want cash to roll often enough to capture the increases. Locking cash into longer deposits just before a hike means missing the step up. But if the market starts to price cuts, longer tenors start to look attractive. The policy needs to allow that flexibility.
+MICHAEL: And counterparty quality, given what's been happening with bank stocks.
+EMMA: Right. Money market funds and bank deposits each carry different risks. Spreading cash across high-quality counterparties, and reviewing the limits regularly, is part of earning the yield safely. What's the second thread?
+MICHAEL: Manufacturing investment. Manufacturing Dive reports Micron and Samsung are making multibillion-dollar US semiconductor investments, and the Senate passed the Chip EQUIP Act. US Steel will invest four hundred and seventy-five million dollars at an Indiana plant, Path Robotics plans to add seven hundred and fifty jobs, and Airbus and GE Aerospace are expanding production in North Carolina and Ohio to meet defence demand.
+EMMA: A lot of US factory investment.
+MICHAEL: Right. More factories mean more buildings that need heating, cooling and ventilation. That's analysis, but it's a supportive backdrop for commercial HVAC demand in the US. On the other hand, Manufacturing Dive reports the one point one trillion dollar defence bill, with billions for manufacturing capacity, has stalled on Capitol Hill.
+EMMA: And on HVAC distribution?
+MICHAEL: ACHR News reports a new outlet expands Winsupply's presence in the Atlanta area. Distribution expansion is a sign of confidence in local demand.
+EMMA: And Europe?
+MICHAEL: The FT's Europe newsletter says Europe's steel industry wants Brussels to show backbone, and Sweden warns Italy's stance on climate reforms may put EU budget talks at risk. And the FT reports Europe has been warned of a threat to tax revenues from the AI revolution, with experts saying governments must plan how they'd replace income from labour if more jobs are automated.
+EMMA: That's a long-term fiscal question, but higher taxes elsewhere could follow.
+MICHAEL: Right. And on Chinese competition, the FT reports homegrown Chinese luxury brands are challenging Europe's old guard with local designs and lower prices. A familiar pattern across industries.
+EMMA: Before the calendar, let's do a Christmas-week checklist, because this is the last full week before the break.
+MICHAEL: Go ahead.
+EMMA: First, liquidity. Make sure every entity has enough cash to cover payroll and supplier runs into early January. Bank holidays fall on different days in different countries, so a transfer that works in Ireland on one day may not land somewhere else until after the break.
+MICHAEL: Second?
+EMMA: Second, payment cut-offs. Circulate the holiday cut-off times for each currency to accounts payable and the regional teams. A payment that misses the last window could be delayed by several days.
+MICHAEL: Third?
+EMMA: Third, FX and hedging. Liquidity thins out in holiday weeks, so spreads widen. If there are large conversions or hedges to do, do them early this week. And check settlement instructions for any forwards maturing over the break.
+MICHAEL: And fourth?
+EMMA: Fourth, fraud. Holiday weeks are when teams are thin and people are rushing. Given the Citi case, the Block settlement and the cost banks are spending on AI defence, a short reminder to the team is worth it: verify any change in bank details through a known contact, and never skip approvals to get a payment out before the break.
+MICHAEL: That's a solid list. And Bloomberg reports bond traders are already looking beyond the holidays and expect a testing January.
+EMMA: So it's worth having the funding plan for January ready before the break, not after. Let's look at the calendar.
+MICHAEL: Today, China's loan prime rates were due at one in the morning Dublin time, forecast unchanged at three percent for the one-year and three and a half percent for the five-year.
+EMMA: And Wednesday?
+MICHAEL: Wednesday at half past one Dublin time, two US releases. The core PCE price index, the Fed's preferred inflation measure, is forecast at zero point two percent on the month, after zero point three. And final GDP for the quarter is forecast at four point three percent, unchanged.
+EMMA: With Williams talking about higher rates, a hot PCE number would add to that case.
+MICHAEL: Right. Then Thursday at five past one in the morning Dublin time, Bank of Japan Governor Ueda speaks. After a hike to one and a half percent that didn't lift the yen, any hint about further moves could matter.
+EMMA: And the FT's week-ahead asks whether the tech sell-off is over.
+MICHAEL: Practically, do any big FX or funding trades on Monday or Tuesday. Avoid half past one on Wednesday for dollar trades. And remember Ueda speaks overnight going into Christmas Eve.
+EMMA: Let's close. Here's a question to take into the office. With cash earning above four percent in dollars, how much of Carrier's cash is sitting idle in local accounts, and what is it costing us?
+MICHAEL: And I'd add: after the Citi case, does our sanctions screening look at who really owns our customers and suppliers?
+EMMA: Two good questions for Christmas week. That's the brief for Monday the twenty-first of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
