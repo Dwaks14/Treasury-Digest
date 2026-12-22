@@ -1,0 +1,122 @@
+EMMA: Good morning, it's Tuesday the twenty-second of December, and this is your Daily Treasury Brief. Today: Trane is buying Baltimore Aircoil for six point seven five billion dollars to push into data centre cooling, the euro is heading for its biggest yearly drop in more than a decade, and cyber attacks on UK finance hit a record in November.
+MICHAEL: Morning, Emma. Two days before Christmas, and a peer has just made one of the biggest moves in our industry this year. Let's get straight into it.
+EMMA: The watchlist, and Trane. The Wall Street Journal, Reuters and ACHR News report Trane Technologies will buy Baltimore Aircoil for six point seven five billion dollars. Bloomberg and Business Wire describe it as a data centre cooling move.
+MICHAEL: That's a direct competitor writing a very large cheque to get stronger in exactly the market Carrier is targeting.
+EMMA: Let's unpack it. Michael, what's the strategic read?
+MICHAEL: Three things. First, competition. Trane is buying capability and scale in data centre cooling. That raises the bar for Carrier in a segment where everyone sees growth. Customers building data centres now have a bigger, more complete offer from Trane.
+EMMA: Second?
+MICHAEL: Valuation. Six point seven five billion dollars sets a marker for what data centre cooling businesses are worth. That matters for any M-and-A Carrier might be weighing, whether as a buyer or in how investors value Carrier's own data centre business.
+EMMA: And third?
+MICHAEL: Capital allocation. When a peer makes a move this size, boards and investors ask the obvious question: what's our answer? That could put pressure on Carrier's own M-and-A plans and on how it balances buybacks, investment and acquisitions.
+EMMA: From a treasury point of view, a deal like this is funded somehow, whether through cash, debt or a mix. We don't know Trane's funding plan from the input. But if Carrier ever needed to respond with a deal of its own, the questions would be the same: how much committed financing do we have, how quickly can we access it, and what does it do to the credit rating?
+MICHAEL: And with US yields where they are, borrowing for a big deal costs more than it did a year ago.
+EMMA: Right. The ten-year Treasury yield is above five percent today. That makes deal financing more expensive for everyone, including Trane.
+MICHAEL: Let's stay on deal readiness for a moment, because it's very much a treasury question.
+EMMA: It is. If a board decides it wants to respond to a competitor's move, treasury needs to be ready before the decision, not after. I'd think about four things.
+MICHAEL: Go on.
+EMMA: First, committed financing. How much undrawn revolving credit is available, and what are the conditions for drawing it? A big acquisition usually needs bridge financing, which banks provide on the strength of existing relationships. Second, the rating. How much additional debt could the company take on before its credit rating comes under pressure? That sets the realistic size of any debt-funded deal.
+MICHAEL: And third?
+EMMA: Third, cash location. Cash sitting in foreign subsidiaries may not be immediately available at the parent without cost or delay. Knowing where the cash is, and how quickly it can move, is part of being ready. Fourth, market access. With the ten-year above five percent and bank stocks under pressure, the cost and availability of funding can change quickly. Having a view on the bond market window matters.
+MICHAEL: So the work is mostly done in advance.
+EMMA: Exactly. None of this means Carrier will do a deal. But a peer's six point seven five billion dollar move is a good prompt to make sure the groundwork is current.
+MICHAEL: There's one more Trane item. CFO Dive carries a piece by Trane's chief financial officer, Chris Kuehn, on using AI for real returns. He writes, quote, the goal is not to deploy AI everywhere, it is to focus it where it can create the most value.
+EMMA: A sensible line for any finance team. Next, B-N-P Paribas.
+MICHAEL: Reuters and Bloomberg report B-N-P Paribas is selling its personal finance business in Portugal to CaixaBank for six hundred and twenty million euros.
+EMMA: That's B-N-P exiting non-core consumer lending, which frees up capital. It doesn't affect corporate services. Then J-P Morgan.
+MICHAEL: Nikkei Asia reports J-P Morgan will open its blockchain payment platform to Japanese banks.
+EMMA: That's interesting for us. J-P Morgan's tokenised payment network keeps expanding. If Carrier has entities in Japan, it's worth asking the coverage team whether that network could support intra-group yen flows, perhaps faster or outside normal hours.
+MICHAEL: And on capital, Bloomberg and the Wall Street Journal report the Fed will cap next year's capital surcharges for J-P Morgan and Bank of America at twenty twenty-six levels. The Fed says the additional capital requirement for the largest banks will stay at twenty twenty-six levels through the end of twenty twenty-seven, until its final rule revising it takes effect.
+EMMA: So J-P Morgan's balance-sheet capacity stays stable. Good for a core relationship bank. Anything else?
+MICHAEL: Bloomberg reports J-P Morgan says AI chip financing is the key credit challenge of twenty twenty-seven. That's a view, but relevant to data centre demand. And J-P Morgan lent five hundred and fifty-nine million dollars for a Brooklyn waterfront project. Barclays shows up in The Times opening two more branches to offset high street decline. Nothing today on Carrier itself, Lennox, Johnson Controls, H-S-B-C or UniCredit.
+EMMA: Let's move to rates and FX.
+MICHAEL: US yields keep climbing. The two-year is at four point eight six percent, up five basis points on the day and fourteen on the week. The ten-year is at five point zero two percent, up four on the day and sixteen on the week.
+EMMA: The ten-year is back above five percent.
+MICHAEL: Right. Reuters reports gold slipped to near a three-week low as rate-hike bets lifted yields. And the Fed's rate-projection chart, the dot plot, faces an uncertain future as Warsh retools the Fed's public communications, according to Reuters.
+EMMA: Money markets?
+MICHAEL: SOFR is at four point one eight percent and effective Fed funds at four point one four percent. The euro short-term rate is two point four four seven percent and SONIA three point nine eight seven five percent.
+EMMA: Currencies?
+MICHAEL: Quiet on the day. Euro-dollar is at one point zero seven zero seven, up zero point zero three percent, and down zero point four four percent on the week. Cable is at one point two seven eight six, down zero point zero eight percent. Euro-sterling is at zero point eight three seven four.
+EMMA: And the rest?
+MICHAEL: Dollar-yen is at one hundred and sixty-one point six two. Dollar-renminbi at six point seven zero four two. And dollar-peso at nineteen point nine seven eight, just under twenty.
+EMMA: Let's go to the big stories.
+MICHAEL: Story one is the euro. The FT reports the euro is set for its biggest yearly drop in more than a decade. France's bond market sell-off and high energy prices have helped reverse most of last year's gains for the single currency.
+EMMA: That's a big statement for a Dublin-based treasury team.
+MICHAEL: It is. What's the practical impact for Carrier?
+EMMA: Translation, first and foremost. Euro earnings convert into fewer dollars. If the twenty twenty-six budget assumed a stronger euro, results will come in lower in dollar terms. And if the twenty twenty-seven budget uses a rate that's too optimistic, it'll be wrong from day one.
+MICHAEL: So the budget rate matters.
+EMMA: Very much. I'd confirm the twenty twenty-seven budget rate for the euro and the hedge ratios that go with it before the year closes. If the business is budgeting at a rate the market isn't offering, that gap needs to be visible.
+MICHAEL: And the FT has a related piece, titled dealing with the stronger dollar. The subtitle is: you can't beat it, so you'd better hedge it.
+EMMA: That's essentially my point. For a US parent with large euro earnings, a structured hedging programme takes the guesswork out. You won't catch the best rate, but you avoid the worst surprises.
+MICHAEL: And the French angle?
+EMMA: The FT mentions France's bond market sell-off. That matters for European bank exposure. Banks holding a lot of French government bonds could feel strain. Worth keeping in mind for counterparty reviews in the euro area.
+MICHAEL: Can you separate translation from transaction exposure for a moment? People often mix them up.
+EMMA: Good idea. Translation exposure is about reporting. When a euro subsidiary's profits are converted into dollars for the group accounts, a weaker euro means smaller reported dollar profits. No cash changes hands, but the numbers look worse.
+MICHAEL: And transaction exposure?
+EMMA: That's about real cash flows. If a European plant buys components priced in dollars, a weaker euro makes those components more expensive in euros. If a European entity sends euro dividends to the US parent, a weaker euro means fewer dollars arrive. Those are real cash effects.
+MICHAEL: And they need different responses.
+EMMA: Right. Transaction exposures are usually hedged with forwards matched to the expected cash flows. Translation exposure is a policy choice. Some companies hedge it, many don't, because it doesn't affect cash. With the euro heading for its worst year in more than a decade, it's worth revisiting which approach Carrier takes and making sure the board understands it.
+MICHAEL: Story two is the E-C-B. The FT says the E-C-B is likely to raise rates again at the start of the de Cos era. The E-C-B has also published Philip Lane's explanation of the December decision.
+EMMA: So euro funding costs look set to keep rising into next year.
+MICHAEL: Right, even as the euro weakens. That's an unusual combination. Rising rates usually support a currency, but the euro is falling anyway.
+EMMA: For Carrier, keep euro cash on short tenors to capture the next hike, and review floating-rate euro debt and intercompany loans. Both will cost more.
+MICHAEL: And the E-C-B has updated its macroprudential strategy, focusing on building up releasable capital buffers in banks. And a Eurosystem position paper lays out proposals for reform of the EU's prudential framework.
+EMMA: Releasable buffers are capital banks build in good times and can use in bad times. More buffers make banks safer, which is good for counterparty risk, though it can affect how much they lend.
+MICHAEL: Story three is trade. Bloomberg, the FT and The Guardian report the EU and UK have agreed to delay tariffs on electric vehicles moving between their markets. They used loopholes in the post-Brexit trade deal to avoid ten percent levies.
+EMMA: Cars aren't our business, but the principle matters.
+MICHAEL: Right. It shows both sides are willing to use flexibility in the trade deal to avoid tariffs. For any UK-EU component flows, that's a useful sign.
+EMMA: Though not everything is going smoothly in Europe.
+MICHAEL: No. The FT reports EU talks on Made in Europe rules and car emissions have collapsed, with member states unable to agree on local content and emissions rules.
+EMMA: Local content rules could matter for manufacturers selling into public projects in Europe. Worth watching when talks resume.
+MICHAEL: Story four is cyber. The FT reports cyber attacks in UK finance hit a record in November, with material incidents at more than five times the monthly average, as AI fuels what it calls relentless hacks.
+EMMA: Five times the average is a huge spike.
+MICHAEL: It is. What's the treasury response?
+EMMA: Expect UK banks to tighten security again, which can mean new authentication steps or connectivity changes. And with the holidays coming, check that backup payment routes work, because an outage or attack during a thinly staffed week would be especially disruptive.
+MICHAEL: And the Bank of England has published minutes from its Money Markets Committee, the forum where market participants and authorities discuss UK funding, repo and securities lending markets.
+EMMA: Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: Stablecoins first. Raiffeisen Bank International has completed live cross-border stablecoin payments from Austria to Canada and Poland. That's a major European bank running real transactions, not just a pilot on paper.
+MICHAEL: And Finextra has a piece asking who will lead cross-border payments by twenty thirty, and who risks falling behind.
+EMMA: In people moves, FIS has hired Corpay's chief financial officer, Peter Walker, as its new finance chief. PayPal has also made top-level hires. And Truist's head of HR is leaving.
+MICHAEL: In US regulation, the Senate has confirmed Brian Johnson as the next director of the Consumer Financial Protection Bureau. He'll decide on staffing and may finalise an open banking rule.
+EMMA: In M-and-A, Capital One will buy Cars-dot-com for about nine hundred and ninety-three million dollars. And DuPont is buying Nelipak for one point six three billion dollars in cash to grow its healthcare packaging business.
+MICHAEL: In emerging markets, the FT reports Argentina has tapped a China facility to ease concerns about debt repayments, with the economy minister saying seventeen billion dollars of bond repayments are covered.
+EMMA: And the South China Morning Post asks whether Malaysia's two thousand four hundred dollar cap on bank transfers is a fraud deterrent or an economic problem.
+MICHAEL: Payment caps like that can matter for corporate flows if they apply to businesses. Worth checking if Carrier makes payments in Malaysia.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. We've covered Trane's big move, so I want to look at three other threads: energy and commodities, AI capital allocation, and China's currency plumbing. Start with energy. The FT reports European gas prices have fallen by a third since late October, as mild weather eases fears of a supply crunch.
+EMMA: That's good news for European energy costs.
+MICHAEL: It is. Lower gas prices ease the cost pressure on European plants. They also change the economics of heating. When gas is cheap, the running-cost case for switching from gas boilers to electric heat pumps is weaker. That's analysis, but it's worth watching for European heat pump demand.
+EMMA: A real trade-off. And commodities?
+MICHAEL: The FT reports Anglo American has shut its Los Bronces copper mine in Chile for ten days as a pollution crisis deepens. A short shutdown, but copper supply disruptions can move prices.
+EMMA: And AI capital allocation?
+MICHAEL: H-B-R asks what all the investment pouring into AI means for everyone else, and how leaders should navigate major shifts in capital allocation. And the FT reports Indian stocks have reversed all of this year's losses on what it calls the anti-AI trade, as investors flee the global tech rout.
+EMMA: So money is rotating between AI and non-AI assets.
+MICHAEL: Right. And that matters for data centre demand, which links back to Trane's deal. Trane is betting heavily on data centres just as some investors are rotating away from AI. J-P Morgan's view that AI chip financing will be the key credit challenge of twenty twenty-seven adds to the uncertainty.
+EMMA: So the question for Carrier is how robust its data centre plan is if AI investment slows.
+MICHAEL: Exactly. Third thread, China. The FT says China is strengthening the plumbing for global use of the renminbi, with London playing a key role in developing offshore hubs for the currency.
+EMMA: That one's very relevant for treasury.
+MICHAEL: Go on.
+EMMA: As renminbi infrastructure deepens, settling more China trade in renminbi could become cheaper and easier. For a multinational with Chinese suppliers and customers, the question is whether to review the invoicing currency for China flows. Invoicing in renminbi may help with some suppliers, and it moves the currency risk to us, where we can hedge it centrally.
+MICHAEL: And with London as an offshore hub, a Dublin team is well placed to access it.
+EMMA: Right. It's a strategic question for next year, not an urgent one. But worth putting on the list.
+MICHAEL: What would a review of invoicing currency actually involve?
+EMMA: Start with the data: which Chinese suppliers and customers, what volumes, and in which currency each is invoiced today. Then talk to procurement about whether any suppliers would offer better terms for renminbi invoicing. Then check the banking side: can our banks settle renminbi efficiently, and what does hedging cost through the offshore market?
+MICHAEL: And the risks?
+EMMA: Renminbi invoicing moves the currency risk from the supplier to us. That's fine if we can hedge it centrally at a reasonable cost, but it needs to be a deliberate choice, not an accident. And the renminbi has been drifting weaker this month, which would help a buyer paying in renminbi, but that can reverse.
+MICHAEL: And on manufacturing, Forbes has six manufacturing predictions for twenty twenty-seven. H-B-R argues that low-emission approaches can be cheaper, faster and better, giving companies real competitive advantages.
+EMMA: That's a good argument for efficient HVAC, too. Before the calendar, let's do a quick pre-Christmas treasury check.
+MICHAEL: Go ahead.
+EMMA: First, finish any large FX trades today. Holiday liquidity is thin, spreads widen, and tomorrow has US data at half past one.
+MICHAEL: Second?
+EMMA: Second, liquidity. Make sure each entity has enough cash to cover payroll and supplier payments into early January, given different bank holidays in different countries.
+MICHAEL: Third?
+EMMA: Third, security. With UK finance cyber attacks at a record, remind the team about payment verification and approvals before the break. Thin teams are a target.
+MICHAEL: And fourth?
+EMMA: Fourth, the euro. Before the year closes, confirm the twenty twenty-seven budget rate and hedge ratios, so the new year starts with a clear plan.
+MICHAEL: Good list. Let's look at the calendar. Nothing major today. Tomorrow, Wednesday, at half past one Dublin time, US core PCE, forecast at zero point two percent on the month, after zero point three. And final GDP for the quarter, forecast at four point three percent, unchanged.
+EMMA: That matters for the rate outlook.
+MICHAEL: Right. Then Thursday at five past one in the morning Dublin time, Bank of Japan Governor Ueda speaks. Any hint about further hikes could move the yen, which is still above one hundred and sixty-one.
+EMMA: Practically, finish large FX trades today, and avoid dollar trades around half past one tomorrow. Let's close. Here's a question to take into the office. With Trane paying six point seven five billion dollars for a data centre cooling business, what is Carrier's answer, and is the funding capacity there if the answer involves a deal?
+MICHAEL: And I'd add: with the euro heading for its worst year in more than a decade, is our twenty twenty-seven budget rate for the euro realistic?
+EMMA: Two good questions. That's the brief for Tuesday the twenty-second of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
