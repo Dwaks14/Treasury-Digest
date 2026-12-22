@@ -102,7 +102,7 @@ EMMA: Right. It's a strategic question for next year, not an urgent one. But wor
 MICHAEL: What would a review of invoicing currency actually involve?
 EMMA: Start with the data: which Chinese suppliers and customers, what volumes, and in which currency each is invoiced today. Then talk to procurement about whether any suppliers would offer better terms for renminbi invoicing. Then check the banking side: can our banks settle renminbi efficiently, and what does hedging cost through the offshore market?
 MICHAEL: And the risks?
-EMMA: Renminbi invoicing moves the currency risk from the supplier to us. That's fine if we can hedge it centrally at a reasonable cost, but it needs to be a deliberate choice, not an accident. And the renminbi has been drifting weaker this month, which would help a buyer paying in renminbi, but that can reverse.
+EMMA: Renminbi invoicing moves the currency risk from the supplier to us. That's fine if we can hedge it centrally at a reasonable cost, but it needs to be a deliberate choice, not an accident. And the renminbi drifted slightly weaker this week, which would help a buyer paying in renminbi, but that can reverse.
 MICHAEL: And on manufacturing, Forbes has six manufacturing predictions for twenty twenty-seven. H-B-R argues that low-emission approaches can be cheaper, faster and better, giving companies real competitive advantages.
 EMMA: That's a good argument for efficient HVAC, too. Before the calendar, let's do a quick pre-Christmas treasury check.
 MICHAEL: Go ahead.
