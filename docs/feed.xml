@@ -11,6 +11,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>Morning Brief, Wed 23 Dec 2026</title>
+    <description>Your two-host treasury and markets briefing for 2026-12-23.</description>
+    <link>https://dwaks14.github.io/Treasury-Digest/2026-12-23/index.html</link>
+    <guid isPermaLink="false">treasury-brief-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 06:19:24 +0000</pubDate>
+    <enclosure url="https://github.com/Dwaks14/Treasury-Digest/releases/download/ep-2026-12-23/2026-12-23.mp3" length="9402358" type="audio/mpeg"/>
+    <itunes:duration>00:19:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Morning Brief, Tue 22 Dec 2026</title>
     <description>Your two-host treasury and markets briefing for 2026-12-22.</description>
     <link>https://dwaks14.github.io/Treasury-Digest/2026-12-22/index.html</link>
