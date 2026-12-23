@@ -1,0 +1,114 @@
+EMMA: Good morning, it's Wednesday the twenty-third of December, and this is your Daily Treasury Brief. Today: UniCredit has taken control of Commerzbank and its chief executive is stepping down, European bank stocks are heading for their worst year since twenty twenty-two, and the euro is on course for its biggest yearly drop in more than a decade.
+MICHAEL: Morning, Emma. The last working days before Christmas, but there's still a lot to digest, and US inflation data lands at half past one this afternoon.
+EMMA: Let's start with the watchlist, and with UniCredit. Bloomberg reports Commerzbank's chief executive has offered to step down as UniCredit takes control. Another Bloomberg story says Commerzbank chief executive Orlopp will quit after losing to UniCredit's Orcel.
+MICHAEL: So the long takeover battle is effectively over.
+EMMA: It looks that way. For corporate clients, this is the moment the consolidation becomes real. Two banks that sit separately on many German banking panels are becoming one group.
+MICHAEL: What should a treasury team do about it?
+EMMA: Three things. First, counterparty limits. If Carrier holds deposits or has credit lines with both UniCredit and Commerzbank, the combined exposure to one group may now exceed what the policy allows. That needs checking. Second, relationship coverage. With a new owner and a departing chief executive, expect changes to relationship teams at Commerzbank. It's worth a call to understand who will cover us and whether anything changes in service.
+MICHAEL: And third?
+EMMA: Third, panel diversity. If two of our banks become one, the panel effectively shrinks. That can matter for competitive pricing on facilities and for redundancy in payments. It might be worth thinking about whether another bank is needed in Germany.
+MICHAEL: And there's a footnote on UniCredit's chief executive. The FT reports a Spanish court has upheld Andrea Orcel's payout claim against Santander, ordering the bank to pay him forty-one million euros after a seven-year legal battle.
+EMMA: A good week for Mr Orcel. Next, Trane.
+MICHAEL: The Wall Street Journal and Data Center Dynamics continue to cover Trane Technologies' six point seven five billion dollar purchase of cooling vendor Baltimore Aircoil, which Data Center Dynamics calls B-A-C.
+EMMA: The continued coverage tells you how significant the deal is in the data centre world. For Carrier, a peer has bought scale in exactly the segment it's targeting. That raises the competitive bar and sets a valuation marker for data centre cooling assets.
+MICHAEL: And CFO Dive's quote of the week comes from Trane's chief financial officer, Chris Kuehn, who it describes as finance chief of the Ireland-based manufacturer. He believes companies should deploy AI strategically rather than broadly, out of fear of falling behind.
+EMMA: Sensible advice. Barclays appears in a survey: Bloomberg reports investors see AI capital spending peaking by twenty twenty-eight, according to a Barclays survey. We'll come back to that. And a J-P Morgan strategist told CNBC he expects the Fed to be one and done after January, but that's a forecast, not news about the bank. Nothing today on Carrier itself, Lennox, Johnson Controls, H-S-B-C or B-N-P Paribas.
+MICHAEL: Let's move to rates and FX.
+EMMA: A note first. Today's snapshot is thin. We have euro-dollar and euro-sterling, but no cable, yen, renminbi or peso rates. So I'll stick to what we have.
+MICHAEL: Fair. US yields first. The two-year Treasury is at four point eight five percent, down one basis point on the day but up eighteen on the week. The ten-year is at five point zero two percent, flat on the day and up eighteen on the week.
+EMMA: Eighteen basis points in a week at both ends is a big move.
+MICHAEL: It is. It means fixing dollar debt is noticeably more expensive than a week ago. Money markets are steadier. SOFR is at four point one seven percent and effective Fed funds at four point one four percent.
+EMMA: And Europe?
+MICHAEL: The euro short-term rate is at two point four four five percent and SONIA at three point nine eight six three percent. Euro-dollar is at one point zero six nine, down zero point one six percent on the day and zero point four percent on the week. Euro-sterling is at zero point eight three six one.
+EMMA: The euro is now below one point zero seven. That ties into our first big story.
+MICHAEL: Let's do the big stories. Story one is the European banks.
+EMMA: The FT reports European bank stocks are set for their worst year since twenty twenty-two. Concerns over rising public debt and AI cyber risk are weighing on the sector. Another FT piece also looks at the sell-off in bank stocks.
+MICHAEL: Rising public debt and cyber risk. Those are two very different worries.
+EMMA: They are. Rising public debt matters because banks hold a lot of government bonds. If governments look riskier, those holdings lose value and funding costs rise. And cyber risk matters because banks are now spending heavily on defence and have had a string of outages and attacks.
+MICHAEL: So what does that mean for Carrier?
+EMMA: Bank equity weakness is an early warning sign. It doesn't mean any bank is in trouble. But it's a good prompt to review counterparty limits and how deposits are spread across European banks before year-end. Combine that with the UniCredit-Commerzbank consolidation, and the European banking panel deserves a fresh look in January.
+MICHAEL: And for credit facilities?
+EMMA: If banks are under pressure, they can become more selective about lending. If Carrier has facilities coming up for renewal next year, starting those conversations early makes sense.
+MICHAEL: Can we make the counterparty review practical? What would you actually look at in January?
+EMMA: I'd start with a simple table. Every bank, how much cash we hold there, what credit lines they provide, and their current rating. Then add a column for what's changed this year: share price moves, rating changes, mergers. UniCredit and Commerzbank would obviously be flagged.
+MICHAEL: And then?
+EMMA: Then compare each bank's exposure against the policy limit. If any bank is over, or close, decide whether to move cash or adjust the limit. And look at concentration by country too. If most of our euro cash sits with two or three banks in one country, that's a risk worth spreading.
+MICHAEL: What about money market funds as an alternative?
+EMMA: They're one option, because they spread risk across many issuers. But they come with their own considerations, like liquidity terms and what they invest in. The point isn't to avoid banks. It's to make sure no single bank or country problem could hurt us badly.
+MICHAEL: And credit lines are a two-way street. If we want banks to support us with facilities, they usually want some ancillary business in return.
+EMMA: Exactly. Cash management, FX and payments are often how we reward banks that lend to us. So any change to deposit spreads has to keep the relationship economics in mind. It's a balancing act, not a mechanical exercise.
+MICHAEL: Story two is the euro. The FT reports the euro is set for its biggest yearly drop in more than a decade. France's bond market sell-off and high energy prices have helped reverse most of last year's gains.
+EMMA: That's a translation hit for every US company with big euro earnings, Carrier included.
+MICHAEL: Explain the budget angle.
+EMMA: Every budget assumes an exchange rate. If the twenty twenty-seven budget assumes a euro rate higher than the market offers today, reported dollar earnings will come in below plan, even if the European business does exactly what it promised in euros. So confirm the euro budget rate and hedge ratios before the year closes.
+MICHAEL: And the France angle again.
+EMMA: Right. A bond sell-off in France ties back to the bank story. European banks holding French government bonds feel that strain. It's all connected: public debt, bank stocks and the euro.
+MICHAEL: How do you actually set a budget rate when the currency is moving this much?
+EMMA: There are a few common approaches. Some companies use the spot rate on a fixed date. Some use the forward rate for the budget year, which builds in the interest rate difference. Others use a blend of the hedged rate for the portion already covered and the forward rate for the rest.
+MICHAEL: Which do you prefer?
+EMMA: For a company with an active hedging programme, the blended approach is usually most honest. It reflects what the company has actually locked in, plus what the market says about the rest. The worst approach is using an old rate because it makes the numbers look better.
+MICHAEL: That happens more than people admit.
+EMMA: It does. And with the euro heading for its biggest yearly fall in more than a decade, an out-of-date budget rate could create a noticeable gap between the plan and reality. Better to face it in December than explain it in April.
+MICHAEL: Story three is capital spending. The FT says capex is set to slow, and that's a potential warning sign for earnings. It says the coming slowdown is at odds with more bullish profit estimates, particularly in the US.
+EMMA: And the Barclays survey fits with that.
+MICHAEL: Right. Bloomberg reports investors see AI capex peaking by twenty twenty-eight, according to Barclays. So the AI investment boom may have a couple more years, then flatten.
+EMMA: Why does that matter for Carrier?
+MICHAEL: Because a lot of HVAC growth, especially in data centre cooling and commercial projects, depends on companies building things. If capital spending slows, demand for new HVAC equipment in those segments could slow too. That's analysis, but it follows directly.
+EMMA: And it puts Trane's deal in an interesting light.
+MICHAEL: It does. Trane is buying data centre cooling scale now. If AI capex peaks by twenty twenty-eight, the payoff window may be shorter than some expect. Or Trane may be betting that cooling demand lasts longer than the spending peak, because installed data centres still need cooling and service.
+EMMA: Service and replacement revenue would be steadier than new-build revenue.
+MICHAEL: Exactly. For Carrier, the strategic question is how much of its twenty twenty-seven order outlook depends on new capital projects, and how resilient the plan is if that spending slows.
+EMMA: Story four is the US consumer. CFO Dive reports consumer confidence has slumped amid the stock market setback, according to the Conference Board. The fall was led by weaker views of current and future labour market conditions, and softer views of business conditions.
+MICHAEL: And CNBC's Christmas tree indicator points to cautious consumer spending. A late burst of tree-buying helped rescue a slow start, but there are signs of a cautious shopper as the year ends.
+EMMA: For Carrier, softer consumers could weigh on residential HVAC demand next year. When households feel less secure about jobs, they tend to delay big purchases, and an HVAC replacement is a big purchase unless the old system breaks.
+MICHAEL: Which is a good point. Emergency replacements happen regardless. Planned upgrades are the ones that get postponed.
+EMMA: Right. And that matters for the product mix and for working capital. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Before the quick round, what does a cautious consumer mean for working capital?
+EMMA: Mostly inventory. If planned residential upgrades slow, distributors and contractors may hold off on ordering. That can leave more finished goods on manufacturers' shelves, which ties up cash. Receivables can stretch too, if smaller contractors feel the squeeze and pay more slowly.
+MICHAEL: So the early warning signs would be orders and payment behaviour.
+EMMA: Right. Watching days sales outstanding by customer segment, especially smaller contractors, is a useful indicator. If payment times start to lengthen, that's often the first sign of stress in the channel, well before it shows up in sales numbers.
+MICHAEL: Good. Let's do the quick round, then.
+EMMA: Stablecoins first. Payments Dive and Banking Dive report Stripe's stablecoin infrastructure firm, Bridge, has received final approval for a national trust charter from the O-C-C. And MoonPay has launched MoonPay Cards, adding card programmes to its stablecoin products for businesses.
+MICHAEL: Stablecoin firms are steadily becoming regulated financial institutions.
+EMMA: That's the trend. In payments M-and-A, Payments Dive reports Corpay dropped its higher solo bid for Bill and later joined forces with investment firm TPG.
+MICHAEL: On scams, Payments Dive and Banking Dive report Bank of America is sharpening its scam-fighting strategy. Its head of consumer client protection said they have to keep reminding clients to use the tools available as scam tactics get more sophisticated.
+EMMA: That applies to corporates too. Banks offer tools like payee verification and payment alerts. They only help if the team uses them.
+MICHAEL: In agentic commerce, Checkout-dot-com is powering payments for Twin, a European personal AI assistant. Amazon has partnered with Instinct to bring shopping assistance from Alexa over iMessage and RCS. And CFO Dive asks: when AI agents go rogue, who pays the price? West Monroe executives say the lines blur between the AI model, the vendor and the user.
+EMMA: That's exactly the question treasury will face if AI agents ever initiate payments. Who's liable when something goes wrong? And the FT reports a study warning that Anthropic's AI agent guardrails are insufficient.
+MICHAEL: On regulation, CFO Dive lists five state AI laws to watch in twenty twenty-seven, noting legislatures passed two hundred and fifty-five AI-related measures across forty-one states this year.
+EMMA: A patchwork of state rules is something compliance teams will need to track. And the Bank of England has issued a statement on Persia International Bank. We don't have the detail. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: tariffs, chips and China, and capital flows. Start with tariffs. Manufacturing Dive reports experts are debating the impact of tariffs on US manufacturing in twenty twenty-six. Trade protections have boosted some sectors but hurt others, and other factors have also contributed to the domestic manufacturing resurgence.
+EMMA: So tariffs produced winners and losers.
+MICHAEL: Right. As twenty twenty-seven plans are finalised, it's worth knowing which side of that ledger Carrier's product lines sit on. Some lines may benefit from protection against imports. Others may suffer from higher input costs. The question is whether the plan separates the two clearly.
+EMMA: And for treasury, tariffs show up in working capital, because companies often pull forward inventory to beat tariff changes.
+MICHAEL: Exactly. Second thread, chips and China. Manufacturing Dive reports Congress has passed a bill tightening chip export controls. The House approved the Export Controls Modernization Act by three hundred and thirty-one votes to zero, sending it to President Trump's desk. The FT reports chip stocks fell on the curbs, which threaten to reignite trade tensions between Washington and Beijing.
+EMMA: Three hundred and thirty-one to zero. That's unanimous.
+MICHAEL: It is. And it matters beyond chips. Renewed trade tensions between the US and China can spill into other sectors, including industrial goods. For a manufacturer with Chinese supply chains, it's a reminder to keep China scenarios current.
+EMMA: And the capital flows thread?
+MICHAEL: The FT reports Chinese investors are piling back into US stocks, even as China's holdings of US Treasuries fall to their lowest level since twenty oh eight. And the FT says China is strengthening the plumbing for global use of the renminbi, with London playing a key role in offshore hubs.
+EMMA: So China is shifting away from Treasuries while building out renminbi infrastructure.
+MICHAEL: Right. Over time, that could make renminbi settlement easier for companies trading with China. And the FT reports Indian stocks have reversed all of this year's losses on what it calls the anti-AI trade, as investors flee the global tech rout.
+EMMA: Money is rotating around the world. And on HVAC?
+MICHAEL: ACHR News reports METUS and EnergyHub are teaming up to expand grid flexibility. We only have the headline, so I won't guess at the mechanics. But grid flexibility is a theme to watch for the residential market.
+EMMA: And on governance?
+MICHAEL: The FT argues shareholders have a chance to prevent the next Nvidia-style scandal, calling for real investor oversight rather than stern words. And H-B-R looks at how a family business, the Egyptian rugmaker Oriental Weavers, passed the torch to its first non-family chief executive.
+EMMA: Before the calendar, let's do a final pre-Christmas checklist, because the holidays are almost here.
+MICHAEL: Go ahead.
+EMMA: First, payments. Check the holiday cut-off times for each currency, and make sure accounts payable knows them. A payment released too late today may not settle until next week.
+MICHAEL: Second?
+EMMA: Second, liquidity. Make sure every entity has enough cash to cover payroll and supplier runs through the first week of January. Bank holidays fall on different days in different countries, so build in a buffer.
+MICHAEL: Third?
+EMMA: Third, counterparty. Given the European bank sell-off and the UniCredit-Commerzbank combination, check where cash is sitting over the holidays. Year-end is a good moment to make sure it's spread sensibly.
+MICHAEL: And fourth?
+EMMA: Fourth, fraud. Thin holiday teams are exactly what scammers look for. Bank of America's point applies: remind everyone to use the tools, verify any change in bank details through a known contact, and never skip approvals to get a payment out before the break.
+MICHAEL: That's a good list.
+EMMA: Let's look at the calendar.
+MICHAEL: Today at half past one Dublin time, two US releases. Core PCE, forecast at zero point two percent on the month, after zero point three. And final GDP for the quarter, forecast at four point three percent, unchanged.
+EMMA: With yields up eighteen basis points this week, a hot inflation number could push them higher still.
+MICHAEL: Right. Then tomorrow, Christmas Eve, at five past one in the morning Dublin time, Bank of Japan Governor Ueda speaks.
+EMMA: And then markets go quiet for Christmas.
+MICHAEL: Practically, avoid FX trades around half past one today. With holiday liquidity thin, spreads can be wide, so finish any trades this morning.
+EMMA: Let's close. Here's a question to take into the office before the break. With UniCredit now controlling Commerzbank and European bank stocks having their worst year since twenty twenty-two, is our cash spread sensibly across banks over the holidays?
+MICHAEL: And I'd add: if capex slows and AI spending peaks by twenty twenty-eight, how much of our twenty twenty-seven plan depends on new projects rather than service and replacement?
+EMMA: Two good questions to take into the new year. That's the brief for Wednesday the twenty-third of December. Thanks for listening, and have a very happy Christmas.
+MICHAEL: Happy Christmas, everyone.
