@@ -86,7 +86,7 @@ EMMA: Exactly. If treasury ever holds stablecoins, the question isn't just yield
 MICHAEL: If a treasury team were asked to consider stablecoins next year, what would you want to know first?
 EMMA: Three things. Who issues it and how it's regulated. What backs it, and how often that's verified. And what happens to holders if the issuer fails, which is exactly the gap the Brookings panel highlighted. Until there's a clear answer to the last one, I'd treat any stablecoin balance as a credit exposure to the issuer, with limits to match.
 MICHAEL: So the same discipline as a bank deposit.
-EMMA: At least the same, and arguably more, because there's no deposit insurance.
+EMMA: At least the same, and arguably more, because the failure process is still unclear.
 MICHAEL: In audit, CFO Dive reports Ernst and Young is stepping down as auditor of Hub Group, after matters related to the logistics firm's investigation into accounting missteps.
 EMMA: And on the finance function, two surveys about twenty twenty-seven. EY says chief financial officers will take ownership of value and strategy, and that creating clarity for uncertain investments will be key. And OneStream's chief executive says finance teams need to look beyond AI efficiency gains, noting only six percent of finance organisations are forward finance leaders, while fifty-two percent are followers.
 MICHAEL: Fifty-two percent followers. That's a sobering number.
