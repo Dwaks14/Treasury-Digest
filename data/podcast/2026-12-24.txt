@@ -1,0 +1,122 @@
+EMMA: Good morning, it's Thursday the twenty-fourth of December, Christmas Eve, and this is your Daily Treasury Brief. Today: the Fed's inflation gauge has hit a three-year high and the odds of a rate hike are growing, the E-C-B looks set to raise rates further, and the Mexican peso has broken through twenty to the dollar.
+MICHAEL: Morning, Emma, and happy Christmas Eve. Markets are winding down, but the inflation story isn't taking a holiday.
+EMMA: Let's start with the watchlist, and it's short. Bloomberg reports B-N-P Paribas is said to be targeting a return of more than fifteen percent in its next strategic plan.
+MICHAEL: Fifteen percent is an ambitious target for a European bank.
+EMMA: It is. For a corporate client, a profitability-focused plan matters because it shapes how the bank allocates its balance sheet. Banks chasing higher returns tend to be more disciplined on pricing and more selective about which client relationships get the most capital.
+MICHAEL: So what should Carrier do?
+EMMA: Understand where Carrier sits in B-N-P's client segmentation. If we're a core relationship, a sharper strategy could mean better focus and service. If we're seen as low-return, pricing on credit lines could tighten. It's worth a conversation with the relationship team early in the new year, before the plan is finalised.
+MICHAEL: And the rest of the watchlist?
+EMMA: Mostly market noise. MarketWatch notes Trane stock underperformed competitors on Wednesday despite daily gains, while Johnson Controls outperformed on a strong trading day. J-P Morgan voices appear in research: one strategist says the AI investment cycle has longevity, another expects the Fed to hike in January and maybe March. Those are views, not news about the bank. Nothing on Carrier itself, Lennox, H-S-B-C, UniCredit or Barclays.
+MICHAEL: How would you prepare for that conversation with B-N-P?
+EMMA: Bring the numbers. How much business does Carrier give the bank across cash management, FX, payments and credit? Banks measure relationship profitability, so it helps to know what they see. If Carrier uses B-N-P's credit lines but gives little ancillary business, that's a weak position. If the bank earns well across products, that's a strong one.
+MICHAEL: And what would you ask for?
+EMMA: Clarity. Where does B-N-P want to grow, what does its new plan mean for corporate clients like us, and will pricing on our facilities change? It's better to hear that early than at the renewal.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead, Michael.
+MICHAEL: US yields stayed near their highs. The two-year Treasury is at four point eight six percent, up one basis point on the day and fifteen on the week. The ten-year is at five point zero three percent, up one on the day and thirteen on the week.
+EMMA: So both are firmly higher than a week ago.
+MICHAEL: Right. Bloomberg reported Treasuries were steady as traders waited for the PCE inflation data, and we'll get to that number in a moment. Money markets: SOFR is at four point one seven percent and effective Fed funds at four point one four percent.
+EMMA: And Europe?
+MICHAEL: The euro short-term rate is at two point four four six percent and SONIA at three point nine eight four two percent. Euro-dollar is at one point zero six seven eight, down zero point one one percent on the day and zero point two four percent on the week. Euro-sterling is at zero point eight three six seven. We don't have cable in today's snapshot.
+EMMA: And the big currency move?
+MICHAEL: The peso. Dollar-peso has broken through twenty, at twenty point zero four five, up zero point zero seven percent on the day and zero point nine one percent on the week.
+EMMA: That's a psychological level. We'll come back to it.
+MICHAEL: The yen. Dollar-yen is at one hundred and sixty-one point seven six. And dollar-renminbi is at six point seven zero three, slightly firmer for the renminbi on the week.
+EMMA: Bank of Japan Governor Ueda was due to speak at sixteen minutes to four this morning, Dublin time. We don't have what he said in today's headlines, so check the yen before doing anything.
+MICHAEL: And Bloomberg reports gold held a three-day drop, as higher oil fanned inflation risks.
+EMMA: Let's go to the big stories, starting with US inflation.
+MICHAEL: CFO Dive reports the Fed's inflation gauge has risen to a three-year high, and the odds of a rate hike are growing. Raphael Bostic, former president of the Atlanta Fed, is quoted saying, quote, the Fed does have work to do.
+EMMA: And the growth side?
+MICHAEL: American Banker reports high inflation and strong GDP reports bolster the Fed outlook. So the economy is growing strongly, and inflation is rising. That's the classic setup for more tightening.
+EMMA: So what does it mean for Carrier?
+MICHAEL: Expect SOFR to keep rising into early twenty twenty-seven. That means floating-rate dollar debt and intercompany loans priced off SOFR get more expensive. And for the cash side, keep dollar deposits and money market investments short so they reprice with each hike.
+EMMA: And the fixed-floating question?
+MICHAEL: With the ten-year at five point zero three percent, fixing isn't cheap. But if the Fed keeps hiking, short rates could rise further. It's a classic dilemma. Many treasury teams split the difference, hedging part of the floating exposure and leaving the rest floating.
+EMMA: That's a sensible approach when the outlook is genuinely uncertain. And it's worth noting that Barron's lists the one-month SOFR futures contract for September twenty twenty-seven, which is where markets trade expectations of where SOFR will be.
+MICHAEL: Right. For anyone hedging, those futures are one way to see what the market expects.
+EMMA: Story two is the E-C-B. Bloomberg reports Simkus says the E-C-B will probably have to raise rates further. And another Bloomberg story says the rising cost of E-C-B cash signals a return to pre-Covid normality.
+MICHAEL: Explain the cost of E-C-B cash.
+EMMA: We only have the headline, but as I read it, it's about how expensive it is for banks to get money from the central bank. When that cost rises, it filters through to everything priced off euro rates, including corporate loans and deposits. Bloomberg's framing is that this is a return to normal after years of very cheap money.
+MICHAEL: So what does that mean for Carrier?
+EMMA: Euro funding costs look set to climb further. Any euro floating-rate debt or intercompany loans priced off euro rates will cost more. For euro cash, keep deposits on short tenors so they reprice as rates rise. And with the euro at one point zero six seven eight, the currency is weak even as rates rise.
+MICHAEL: That's the unusual part. Normally higher rates support a currency.
+EMMA: Right. The euro has other problems weighing on it. For a US parent, that means euro earnings translate into fewer dollars, even while euro borrowing costs go up. It's a double squeeze on European entities that borrow in euros and remit to the US.
+MICHAEL: What can a European entity actually do about that double squeeze?
+EMMA: A few things. First, look at how it's funded. If a European subsidiary borrows in euros from the in-house bank at a floating rate, its interest cost will rise with each E-C-B hike. If it has surplus cash at certain times of year, using that to pay down intercompany debt reduces the cost.
+MICHAEL: And second?
+EMMA: Second, dividend timing. If the subsidiary plans to send euros to the US parent, a weaker euro means fewer dollars. Hedging the planned dividend in advance locks in the dollar amount. Leaving it unhedged is a bet on the euro recovering.
+MICHAEL: And third?
+EMMA: Third, local pricing. If the European business buys dollar-priced components, a weaker euro raises its costs. The commercial team may need to factor that into prices, and procurement could look at sourcing more in euros where it makes sense.
+MICHAEL: So it's a mix of treasury, commercial and procurement levers.
+EMMA: Exactly. Treasury can't fix a weak currency, but it can make sure the business isn't surprised by it.
+MICHAEL: Story three is oil. The FT reports Wall Street banks forecast oil prices will fall in twenty twenty-seven as Middle East exports return, though analysts expect a continuing shortage of refining capacity.
+EMMA: So crude could get cheaper, but refined products might not.
+MICHAEL: Exactly. Lower crude would help with energy and freight costs. But if refining capacity stays short, diesel and other fuels might stay expensive. For a manufacturer with a big logistics operation, it's the fuel price that matters most.
+EMMA: So keep fuel assumptions cautious in the twenty twenty-seven budget.
+MICHAEL: Right. And there's a tension with today's other news. Gold held its drop because higher oil fanned inflation risks. So oil is up in the short term, while banks forecast it falling next year.
+EMMA: The short term and the forecast pointing in different directions. Story four is carbon and steel.
+MICHAEL: The FT looks at what linking UK and EU carbon markets will mean for British industry, from steel coil to welded pipes. It notes UK import tariffs on steel will be lower than the EU's country-specific charges.
+EMMA: And there's a related story about Chinese steel.
+MICHAEL: Right. The FT reports UK imports of prefabricated Chinese steel more than doubled in twenty twenty-six. It says the influx of cheap products poses an existential threat to domestic industry, despite trade defences.
+EMMA: So what does that mean for Carrier?
+MICHAEL: Watch steel input costs for UK and EU plants. As carbon markets link and tariff rules converge, costs could shift in either direction. Cheap Chinese imports could keep some prices low, while carbon pricing could push others up.
+EMMA: And for procurement, that's a moving target.
+MICHAEL: It is. And in the US, Manufacturing Dive reports the steelworkers' union and Cleveland-Cliffs have ratified a contract with plans for four billion dollars of facility investment, guaranteed wage increases and pension improvements through August twenty thirty.
+EMMA: Before the quick round, let's spend a minute on the peso, because crossing twenty matters for anyone with Mexican operations.
+MICHAEL: Go ahead.
+EMMA: First, know the direction of the exposure. If Carrier mainly buys pesos to pay wages and suppliers in Mexico, a weaker peso helps, because each dollar buys more pesos. If Carrier earns pesos from sales in Mexico, a weaker peso hurts when those earnings are converted.
+MICHAEL: So the net position matters.
+EMMA: Right. Second, think about hedge layering. Crossing a round number can trigger more movement, in either direction. If the cost side is larger, locking in some cover at these levels could protect part of the benefit. But it shouldn't be done all at once. Layering over a few weeks reduces the risk of hedging at the wrong moment.
+MICHAEL: And third?
+EMMA: Third, update the budget rate. If the twenty twenty-seven budget assumed a stronger peso, the cost base in dollars will look different. That's worth flagging to F-P-and-A before the new year.
+MICHAEL: Before the quick round, can we pull the rate picture together for twenty twenty-seven planning?
+EMMA: Yes, because this is the week many budgets get locked. For the dollar, today's news points to further Fed hikes, with SOFR currently at four point one seven percent. For the euro, Simkus says the E-C-B will probably raise rates further, from a euro short-term rate of two point four four six percent. For sterling, SONIA is at three point nine eight four two percent.
+MICHAEL: So every major currency is pointing to higher or steady rates, not lower.
+EMMA: Right. The budget should reflect that. Using today's rates as a flat assumption probably understates interest costs on floating debt. A more realistic approach is to build in a path, perhaps using futures or forward rates where available, and to run a scenario with rates higher still.
+MICHAEL: And on the income side?
+EMMA: Higher rates mean better returns on cash. A company with a lot of short-term investments benefits. The net effect depends on whether you're a net borrower or a net investor at floating rates. That's the number F-P-and-A needs to see.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead.
+MICHAEL: Cyber first. Payments Dive reports MoneyGram will pay a five million dollar penalty to New York authorities over a cyberattack that exposed nonpublic information.
+EMMA: Another reminder that cyber incidents now come with regulatory fines, not just operational costs.
+MICHAEL: In payments, Stripe has become the first global e-money institution to join Swish, Sweden's payment system. And South Korea's Kakao Pay is exploring a won-backed stablecoin with Coinbase, according to Reuters.
+EMMA: And a cautionary note on stablecoins. Banking Dive reports panelists at Brookings warned the process for handling a failed stablecoin issuer lacks key details. A Bank Policy Institute executive said, quote, it's going to be a mess, and that it won't look anything like stablecoin holders instantly getting their money back.
+MICHAEL: That's an important point for any corporate thinking about holding stablecoins.
+EMMA: Exactly. If treasury ever holds stablecoins, the question isn't just yield or speed. It's what happens if the issuer fails. Until that's clear, the risk is hard to price.
+MICHAEL: If a treasury team were asked to consider stablecoins next year, what would you want to know first?
+EMMA: Three things. Who issues it and how it's regulated. What backs it, and how often that's verified. And what happens to holders if the issuer fails, which is exactly the gap the Brookings panel highlighted. Until there's a clear answer to the last one, I'd treat any stablecoin balance as a credit exposure to the issuer, with limits to match.
+MICHAEL: So the same discipline as a bank deposit.
+EMMA: At least the same, and arguably more, because there's no deposit insurance.
+MICHAEL: In audit, CFO Dive reports Ernst and Young is stepping down as auditor of Hub Group, after matters related to the logistics firm's investigation into accounting missteps.
+EMMA: And on the finance function, two surveys about twenty twenty-seven. EY says chief financial officers will take ownership of value and strategy, and that creating clarity for uncertain investments will be key. And OneStream's chief executive says finance teams need to look beyond AI efficiency gains, noting only six percent of finance organisations are forward finance leaders, while fifty-two percent are followers.
+MICHAEL: Fifty-two percent followers. That's a sobering number.
+EMMA: It is. It suggests most finance teams are still using AI mostly for efficiency, not for better decisions. For treasury, the obvious opportunities are cash forecasting and exposure analysis.
+MICHAEL: And in banking, Banking Dive reports Minnesota's TruStone credit union is buying First Federal Bank of Wisconsin, the seventh proposed purchase of a bank by a credit union in thirty-eight days, bringing the year's total to fifteen.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: capital allocation, capex, and manufacturing in twenty twenty-seven. Start with capital allocation. The FT reports Wall Street buybacks hit a record one point two trillion dollars, despite the AI spending boom. Chipmakers and hardware companies have replaced a decline in buybacks from the big tech hyperscalers.
+EMMA: So companies are returning record amounts of cash to shareholders.
+MICHAEL: Right. And with rates rising, the cost of funding buybacks with debt goes up. For Carrier, the question is how its twenty twenty-seven capital allocation balances buybacks, firepower for acquisitions, and higher funding costs. Investors will compare payout policies closely.
+EMMA: And from treasury's side, buybacks funded by cash reduce liquidity buffers. Buybacks funded by debt increase leverage. Either way, it affects ratings and flexibility.
+MICHAEL: Exactly. Second thread, capex. The FT says capex is set to slow, which is a potential warning sign for earnings, at odds with bullish profit estimates, especially in the US.
+EMMA: That matters for HVAC demand.
+MICHAEL: It does. Slower capital spending could mean fewer new commercial projects. And J-P Morgan's Clee says the AI investment cycle has longevity, which is a counterpoint. So views differ on whether AI spending holds up.
+EMMA: And the third thread?
+MICHAEL: Manufacturing outlook. IndustryWeek poses eight questions for manufacturing in twenty twenty-seven, covering tariffs, AI and humanoid robots. And Manufacturing Dive has a by-the-numbers look back at twenty twenty-six manufacturing trends, covering domestic investment, the workforce, AI, defence, semiconductors and steel.
+EMMA: And in autos?
+MICHAEL: The FT reports Nissan is turning to rivals Toyota and Honda in a fight for survival, exploring a technology alliance with Toyota while reviving merger talks with Honda as large debt repayments loom.
+EMMA: Large debt repayments looming is a reminder that refinancing risk is real when rates are high.
+MICHAEL: Exactly. And H-B-R warns that B2B acquisition tactics are fraying customer trust, arguing companies should stop sending sales pitches to existing customers and help them solve post-purchase problems instead.
+EMMA: That's relevant for service and aftermarket strategy in HVAC. Before the calendar, a final year-end checklist, since today is Christmas Eve.
+MICHAEL: Go ahead.
+EMMA: First, liquidity. Every entity should have enough cash to cover payroll and supplier payments into early January, given the different bank holidays across countries. Second, payments. Anything that must go out before the break should already be released, and anyone on call should know the cut-off times.
+MICHAEL: Third?
+EMMA: Third, security. Thin holiday staffing is when scammers strike. Any request to change bank details or make an urgent payment should be verified through a known contact, with no shortcuts on approvals.
+MICHAEL: And fourth?
+EMMA: Fourth, FX. Liquidity is very thin today. Unless something is urgent, defer FX execution until markets reopen properly. Spreads will be wide.
+MICHAEL: Good list. Let's look at the calendar. Today, Bank of Japan Governor Ueda was due to speak at sixteen minutes to four this morning Dublin time. Nothing else on our calendar. Markets will be quiet over Christmas.
+EMMA: And the Bank of England has published minutes from its Court of Directors meeting in October, covering strategy, budget and resourcing.
+MICHAEL: Practically, defer non-urgent FX until after Christmas, and check the yen this morning in case Ueda moved it.
+EMMA: Let's close. Here's a question to take into the new year. With the Fed's inflation gauge at a three-year high and the E-C-B likely to hike further, is our fixed-floating mix right for a world where rates keep rising?
+MICHAEL: And I'd add: with the peso through twenty, do we know whether that helps or hurts us on a net basis, and is our hedging set up for it?
+EMMA: Two good questions for the new year. That's the brief for Christmas Eve. Thanks for listening, and have a very happy Christmas.
+MICHAEL: Happy Christmas, everyone. See you after the break.
