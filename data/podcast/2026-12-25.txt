@@ -1,0 +1,132 @@
+EMMA: Good morning, it's Friday the twenty-fifth of December, Christmas Day, and this is your Daily Treasury Brief. A short-news day, but three things worth your attention: the dollar is heading for its best year since twenty twenty-two, the euro short-term rate has jumped a quarter of a point, and banks are facing what the FT calls an onslaught of AI-assisted cyber attacks.
+MICHAEL: Morning, Emma, and happy Christmas. If you're listening on Christmas morning, thank you, and we'll try to make it worth your while.
+EMMA: Let's start with the watchlist. It's short. Il Sole twenty-four Ore reports UniCredit's new board of directors will strike a balance between returning members and new appointments.
+MICHAEL: A board reset at one of the relationship banks.
+EMMA: Right. Board changes can signal shifts in strategy and risk appetite over time. Nothing changes for corporate services right away, but it's worth watching what the new board prioritises next year.
+MICHAEL: And H-S-B-C?
+EMMA: The South China Morning Post lists its most-read business stories of twenty twenty-six, from Evergrande's downfall to H-S-B-C's expansion. That's a look back, not news. Nothing today on Carrier, Trane, Lennox, Johnson Controls, B-N-P Paribas, J-P Morgan or Barclays.
+MICHAEL: Then let's go to rates and FX, where there's more going on.
+EMMA: Start with the euro rate, because that's the biggest move.
+MICHAEL: The euro short-term rate jumped twenty-five basis points in a day, to two point six nine seven percent.
+EMMA: A quarter-point jump in an overnight rate is a big move.
+MICHAEL: It is. For Carrier, it has two sides. Euro cash on short tenors now earns about a quarter of a point more. And euro floating-rate debt and intercompany loans priced off that rate now cost about a quarter of a point more.
+EMMA: So the in-house bank's euro pricing needs to reflect it.
+MICHAEL: Right. Dollar rates: SOFR is at four point one nine percent, up two basis points on the day, and effective Fed funds is at four point one four percent. SONIA is at three point nine eight four eight percent.
+EMMA: And Treasury yields?
+MICHAEL: Steady near their highs. The two-year is at four point eight five percent and the ten-year at five point zero four percent.
+EMMA: Currencies?
+MICHAEL: Euro-dollar is at one point zero six nine five, up zero point one six percent on the day. Cable is at one point two seven seven five. Euro-sterling is at zero point eight three seven two. Dollar-yen is at one hundred and sixty-one point nine five.
+EMMA: And the two bigger movers?
+MICHAEL: The renminbi firmed. Dollar-renminbi fell zero point three six percent to six point six seven nine one. And the peso strengthened back below twenty. Dollar-peso fell zero point five four percent to nineteen point nine three six.
+EMMA: Good news for anyone who was worried about the peso breaking twenty. And today's calendar isn't available, but it's Christmas, and liquidity will be very thin. Any non-urgent FX can wait.
+MICHAEL: Before the stories, can we stay on that euro rate jump? What does it mean for a cash pool?
+EMMA: In a euro cash pool, the rates paid on surplus balances and charged on deficit balances are usually linked to a benchmark like the euro short-term rate. When that benchmark jumps a quarter of a point, the economics shift overnight. Entities with surplus cash earn more, and entities that borrow from the pool pay more.
+MICHAEL: So the local finance teams will see it in their interest lines.
+EMMA: Right, and they should know why. It's worth a short note in January explaining that intercompany rates have moved with the market. It avoids surprises when local results come in.
+MICHAEL: And for transfer pricing?
+EMMA: Intercompany rates generally need to reflect market conditions, so a move like this should flow through. That's one to confirm with the tax team, because getting it wrong can create issues later.
+MICHAEL: And what about persistent borrowers in the pool?
+EMMA: Good question. If an entity borrows from the pool all year, every rise makes that more expensive. It may be worth looking at whether a longer-term intercompany loan, or even a capital injection, would be cheaper and cleaner than relying on overnight pool funding.
+MICHAEL: Let's get into the big stories.
+EMMA: Story one is the dollar. Reuters reports the dollar is heading for its best year since twenty twenty-two on the Fed rate outlook, while the yuan gains.
+MICHAEL: That's a big year for the greenback.
+EMMA: It is. For a US company with lots of non-US earnings, a strong dollar is a headwind for reported results. Euro, sterling and peso earnings all translate into fewer dollars.
+MICHAEL: So what should Carrier do?
+EMMA: In the first week back, lock in twenty twenty-seven budget rates and hedge ratios for the euro, sterling and the peso. If the budget assumes rates the market isn't offering, the gap will show up in results.
+MICHAEL: And the yuan gaining is interesting. It's moving the other way.
+EMMA: Right. A firmer yuan makes Chinese-sourced components slightly more expensive in dollars. It's a small move so far, but if it continues, procurement costs from China could edge up.
+MICHAEL: And the peso moving back below twenty, what does that tell us?
+EMMA: Mostly that round numbers don't always hold. The peso crossed twenty and then came back within a day. For anyone who rushed to hedge at the weakest level, that's a reminder of why layering helps. For anyone with peso costs, a slightly stronger peso makes those costs a bit dearer in dollars.
+MICHAEL: So no big conclusions from a single day.
+EMMA: Right. The useful habit is to look at the week and the month, not the day. On the week, the peso is still a little weaker against the dollar. The direction matters more than the noise.
+MICHAEL: And the yuan?
+EMMA: Same idea. A zero point three six percent move in a day is notable for a currency that usually moves slowly. If it keeps firming into January, it's worth checking how much of Carrier's Chinese sourcing is priced in yuan versus dollars, because that determines who bears the move.
+MICHAEL: Let's go deeper on hedging, because a strong dollar year raises the question of how a hedging programme should work.
+EMMA: The core idea is to hedge forecast exposures in layers over time. For example, a company might hedge a high share of the next quarter's expected euro earnings, a lower share of the quarter after, and less again further out. As each quarter gets closer and forecasts firm up, more is added.
+MICHAEL: Why layers rather than hedging everything at once?
+EMMA: Because it averages the rate over time. You never get the best rate, but you avoid locking everything in at the worst moment. It also reduces the risk of over-hedging if forecasts turn out to be too high.
+MICHAEL: And what does a strong dollar year do to that?
+EMMA: It shows the value of having the programme in place. Companies that hedged ahead of the dollar's rise are converting euro earnings at better rates than spot. Companies that didn't are taking the full hit. The lesson isn't to predict the dollar, it's to have a consistent policy and stick to it.
+MICHAEL: And the board?
+EMMA: The board should understand what the policy is meant to achieve: smoother results, not profit from currency bets. When everyone agrees on that, it's much easier to explain the outcome in a year like this.
+MICHAEL: Story two is cyber. The FT reports banks face an onslaught of AI-assisted attacks. It says hacking has been democratised, and financial institutions are under particularly intense fire because of the money they hold, amid soaring corporate cyber breaches.
+EMMA: Hacking has been democratised. That's a striking phrase.
+MICHAEL: It means AI tools let less skilled attackers do what used to need experts. So the volume of attacks goes up.
+EMMA: For treasury, two things. First, expect more security changes on bank channels next year: new authentication, new certificates, perhaps new rules for connecting systems. Second, keep payment-verification controls tight, especially now, when holiday teams are thin.
+MICHAEL: And CNBC reports early Airbnb investor Rick Heitzmann says weaponised AI makes cybersecurity his top investment play for twenty twenty-seven, because of the meteoric rise in AI-driven attacks.
+EMMA: When venture investors pile into a sector, it's because they see the threat growing. And on the defence side, Finextra reports the majority of Cloudflare's connections are now post-quantum encrypted, rising from roughly fifty percent to seventy-three percent since the first half of twenty twenty-six.
+MICHAEL: That's encouraging. The upgrade to post-quantum encryption is happening at scale.
+EMMA: Right. For treasury, it means the connections we use for banking will increasingly be upgraded, and our systems need to keep up.
+MICHAEL: What does a treasury team's own cyber playbook look like?
+EMMA: I'd think about three layers: prevention, detection and response. Prevention is the controls: dual approval on payments, verification of any bank detail change through a known contact, and strict limits on who can release payments.
+MICHAEL: Detection?
+EMMA: Detection is spotting something odd quickly. Payment alerts from banks, daily reconciliation of what went out against what was approved, and flags for payments to new beneficiaries or unusual countries.
+MICHAEL: And response?
+EMMA: Response is knowing exactly who to call if something goes wrong. Speed matters when you're trying to recall a payment, so treasury should have each bank's fraud contact ready, along with a clear internal escalation process. And if a bank's systems go down, a tested backup way to make urgent payments.
+MICHAEL: And with hacking democratised, the volume of attempts will only grow.
+EMMA: Exactly. Which is why the controls have to be routine, not heroic. If they depend on someone spotting a scam on a busy day, they'll eventually fail.
+MICHAEL: Story three is energy. The FT reports energy-importing countries paid an extra six hundred and eighty billion dollars for fuel in twenty twenty-six. The Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs.
+EMMA: Six hundred and eighty billion is a staggering number.
+MICHAEL: It is. It shows how much energy costs have weighed on importing economies, including much of Europe. For Carrier, energy costs hit plant margins and freight. The twenty twenty-seven budget should carry cautious fuel assumptions.
+EMMA: And there's an HVAC angle. High energy costs make efficient heating and cooling more attractive to customers. That's analysis, but it's the other side of the energy coin.
+MICHAEL: Can treasury do anything about energy costs, or is that purely operations?
+EMMA: Treasury can help. Some companies hedge part of their energy or fuel costs with financial contracts, which locks in a price for a portion of usage. Others negotiate fixed-price supply contracts. Either way, the goal is to make costs more predictable for the budget.
+MICHAEL: And the budgeting side?
+EMMA: The FT's six hundred and eighty billion dollar figure shows how big the swings can be. For the twenty twenty-seven budget, I'd use a cautious assumption and run a scenario with energy higher still. If costs come in lower, that's a pleasant surprise. If higher, at least the plan anticipated it.
+MICHAEL: And customers?
+EMMA: High energy costs change customer behaviour too. When running costs are high, efficient equipment is easier to sell. So energy prices affect both Carrier's costs and its demand, and F-P-and-A should look at both sides together.
+MICHAEL: Exactly. Story four is tariffs. The FT reports Victorinox, the Swiss Army knife maker, is regearing for mushrooms and 3D printing after being hit by US import tariffs of almost thirty percent on its Swiss-made knives.
+EMMA: That's quite a pivot.
+MICHAEL: It shows how tariffs force exporters to rethink their products and markets. For Carrier, the relevant question is about flows into the US from non-US plants. If tariffs on those flows rise, sourcing and pricing decisions follow.
+EMMA: And the FT also reports UK imports of prefabricated Chinese steel more than doubled in twenty twenty-six, posing what it calls an existential threat to domestic industry, despite trade defences.
+MICHAEL: Steel is a big input. Cheap Chinese supply could keep some costs down, but it puts pressure on local producers, and trade defences could change quickly. What does a tariff scenario look like from a treasury point of view?
+EMMA: Mostly cash flow and working capital. If tariffs rise on goods moving into the US, those goods cost more, which ties up more cash in inventory. Companies often pull shipments forward ahead of tariff changes, which builds inventory and uses cash earlier than planned.
+MICHAEL: And currency?
+EMMA: Tariffs can move currencies too. If tariffs hit a country's exports, its currency may weaken, which partly offsets the cost for importers. But that's not something to rely on. It's better to model tariffs and currency separately, then see how they interact.
+MICHAEL: And sourcing?
+EMMA: The Victorinox story shows the extreme response: changing products altogether. For a manufacturer, the more common response is shifting where things are made or sourced. Those decisions take time and capital, so treasury should be involved early on funding and currency.
+MICHAEL: Makes sense.
+EMMA: Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: The E-C-B was in the news. Reuters published highlights of an interview with E-C-B policymaker Stournaras, and the E-C-B published Isabel Schnabel's interview with the Frankfurter Allgemeine Zeitung. Bloomberg reports Schnabel said it's disgraceful that the E-C-B has only one female rate setter.
+MICHAEL: We don't have the rate details from those interviews, so we'll leave the policy view there.
+EMMA: In payments, Santander's Getnet now offers Tap to Pay on iPhone in Spain. And Paysera has launched Visa Plus, letting its cardholders receive money by mobile number.
+MICHAEL: Small steps towards simpler payments for businesses and consumers.
+EMMA: In finance, the FT reports asset managers have notched up a record dealmaking streak, with industry consolidation at an all-time high as groups seek to diversify under pressure on profits.
+MICHAEL: That matters if Carrier uses money market funds. Consolidation can change fund lineups and providers.
+EMMA: Good point. And the FT reports former BP chief executive Murray Auchincloss has been lined up as chair of the trading house Mercuria.
+MICHAEL: And Wall Street buybacks hit a record one point two trillion dollars despite the AI spending boom, with chipmakers and hardware companies replacing a decline in buybacks from the big tech hyperscalers.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. On Christmas Day, I want to look ahead to twenty twenty-seven. ACHR News has published its HVAC industry outlook for twenty twenty-seven. We only have the headline, so I won't guess at its forecasts.
+EMMA: But it's a good prompt.
+MICHAEL: It is. As budgets close, it's a useful moment to check Carrier's volume and pricing assumptions against what the trade press and contractors expect. If Carrier's plan is much more optimistic than what the channel sees, that's worth understanding before the year starts.
+EMMA: And distribution?
+MICHAEL: ACHR News reports Airo Mechanical has expanded its Florida operations through an acquisition. Contractor consolidation continues, and bigger contractors tend to negotiate harder on price and terms.
+EMMA: Which matters for working capital.
+MICHAEL: Exactly. Then there's capital allocation. The buyback record we mentioned is a reminder that investors expect cash returns. For Carrier, the twenty twenty-seven question is how to balance buybacks, investment and M-and-A firepower, with funding costs higher across dollars and euros.
+EMMA: And growth markets?
+MICHAEL: The FT reports Carlsberg and Pernod are chasing growth in India with stock market listings, with shares in Carlsberg's local unit soaring on their Mumbai debut after a near four hundred million dollar IPO. Multinationals are listing local units to fund growth in fast-growing markets.
+EMMA: That's an interesting model. A local listing can provide local-currency funding and a natural hedge.
+MICHAEL: Right, though it comes with governance and disclosure costs. And H-B-R has a light read for the holidays: its ten most popular articles of twenty twenty-six. Before we wrap, let's look ahead. If you were setting treasury priorities for twenty twenty-seven, what would be on the list?
+EMMA: Four things. First, funding costs. Rates are higher across dollars and euros, so the fixed-floating mix needs a fresh look, and the interest budget should assume rates stay high. Second, currency. After a year when the dollar was this strong, the hedging policy and budget rates deserve a review.
+MICHAEL: Third?
+EMMA: Third, banks. Between board changes, cyber risk and shifting strategies, the banking panel needs attention: counterparty limits, service quality and security changes.
+MICHAEL: And fourth?
+EMMA: Fourth, technology. Post-quantum encryption, bank security upgrades and AI tools for forecasting are all coming. Treasury needs a roadmap so these changes are planned rather than forced on us.
+MICHAEL: That's a full year. It's manageable if it starts with a plan in January.
+EMMA: Before the calendar, let me pull a few threads together for anyone checking in over Christmas.
+MICHAEL: Go ahead.
+EMMA: First, the euro rate jump. If you manage euro cash, check that deposits rolling over the holidays pick up the higher rate. If you manage the in-house bank, check that intercompany euro pricing reflects the new level.
+MICHAEL: Second?
+EMMA: Second, the dollar. It's had its best year since twenty twenty-two. The first job in January is to confirm the budget rates for the euro, sterling and the peso, and to make sure hedge ratios match the plan.
+MICHAEL: Third?
+EMMA: Third, cyber. With banks under an onslaught of AI-assisted attacks, holiday weeks are a risk. Verify any request to change bank details through a known contact, and don't skip approvals.
+MICHAEL: And fourth?
+EMMA: Fourth, energy and tariffs. Both pushed costs up in twenty twenty-six. As budgets close, make sure fuel and tariff assumptions are cautious rather than hopeful.
+MICHAEL: Good. Let's look at the calendar.
+EMMA: Our calendar is unavailable today, and with Christmas, markets will be very quiet. The practical advice is simple: defer any non-urgent FX or funding until trading normalises.
+MICHAEL: And enjoy the day.
+EMMA: Let's close with a question to take into the new year. With the dollar heading for its best year since twenty twenty-two and the euro short-term rate up a quarter of a point, are our twenty twenty-seven budget rates and intercompany pricing up to date?
+MICHAEL: And I'd add: with banks facing an onslaught of AI-assisted attacks, are our payment controls strong enough for a year when hacking has been democratised?
+EMMA: Two good questions. That's the brief for Christmas Day. Thanks for listening, and have a very happy Christmas.
+MICHAEL: Happy Christmas, everyone.
