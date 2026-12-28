@@ -1,0 +1,118 @@
+EMMA: Good morning, it's Monday the twenty-eighth of December, and this is your Daily Treasury Brief. It's the quiet week between Christmas and New Year, but there's still plenty to think about. Today: the new E-C-B president faces what the FT calls a baptism of fire, President Trump has called the Fed America's most dangerous enemy, and the cost of insuring AI-related debt has hit a record.
+MICHAEL: Morning, Emma. I hope everyone had a good Christmas. Markets are thin this week, but the themes for twenty twenty-seven are already taking shape.
+EMMA: Let's start with the watchlist. The FT reports H-S-B-C is cracking down on property loans in Hong Kong. The bank is pursuing winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals.
+MICHAEL: That's a clear tightening of its risk stance in Asia.
+EMMA: It is. For Carrier, the direct impact is limited. Cash management and payments with H-S-B-C shouldn't change. But it signals that a core relationship bank is being more conservative on credit in the region. If Carrier needed new credit lines in Asia next year, H-S-B-C's appetite may be more cautious than before.
+MICHAEL: And it tells you something about the Hong Kong property market.
+EMMA: Right. Winding-up petitions against developers and mortgage litigation suggest real stress. That fits with an FT story we'll come to on global house prices.
+MICHAEL: Anything else on the watchlist?
+EMMA: Barclays appears in a law firm press release inviting investors who suffered losses to get in touch. We don't have details, so I wouldn't read anything into it. And Fortune profiles the founder of The Infatuation, who's working to make AI agents safe for Chase, which is J-P Morgan's consumer bank. Nothing on Carrier, Trane, Lennox, Johnson Controls, B-N-P Paribas or UniCredit.
+MICHAEL: If H-S-B-C is more cautious on credit in Asia, what should Carrier do about it?
+EMMA: First, know what we rely on. Which Asian entities use H-S-B-C credit lines, and how much headroom is there? If a facility is due for renewal in twenty twenty-seven, start the conversation early, because a more cautious bank may want more information or tighter terms.
+MICHAEL: And alternatives?
+EMMA: It's worth knowing which other relationship banks have appetite in Asia, so the company isn't dependent on one lender in the region. That doesn't mean moving business away from H-S-B-C. It means having options if its appetite shifts.
+MICHAEL: And on the cash side?
+EMMA: The FT story is about property loans and mortgages, not deposits. There's nothing in it to suggest any change to cash management. But it's a reminder that banks' risk appetite can move quickly, and treasury should keep an eye on it.
+MICHAEL: Let's go to rates and FX.
+EMMA: A note first. Most of today's snapshot is from before Christmas, because markets were closed. So these are the levels we left on, not fresh moves.
+MICHAEL: Understood. The euro short-term rate is at two point six nine seven percent, up twenty-five basis points on the week. SOFR is at four point one nine percent and effective Fed funds at four point one four percent. SONIA is at three point nine eight four eight percent.
+EMMA: That euro rate is the big change of the past week. Euro cash on short tenors now earns about a quarter of a point more, and euro floating debt costs about a quarter of a point more.
+MICHAEL: Treasury yields: the two-year at four point eight five percent and the ten-year at five point zero four percent. Euro-dollar is at one point zero six nine five, cable at one point two seven seven five, euro-sterling at zero point eight three seven two, and dollar-yen at one hundred and sixty-one point nine five.
+EMMA: And the renminbi and peso aren't in today's snapshot.
+MICHAEL: Right. And on the calendar, the Fed's meeting minutes come out on Wednesday at seven in the evening Dublin time.
+EMMA: Let's go to the big stories.
+MICHAEL: Story one is the E-C-B. The FT reports the new E-C-B president faces a baptism of fire over public debt and inflation.
+EMMA: Public debt and inflation at the same time is a hard combination for a central bank.
+MICHAEL: It is. If inflation is high, the central bank wants to raise rates. But if governments have a lot of debt, higher rates make that debt harder to service, which can stress bond markets. Balancing the two is the challenge.
+EMMA: So what does it mean for Carrier?
+MICHAEL: More potential volatility in euro rates in early twenty twenty-seven. The euro short-term rate has just jumped a quarter of a point. If the new president has to manage bond market stress, the path from here could be bumpy.
+EMMA: For treasury, that argues for keeping euro cash on short tenors, so it can respond to rate changes, and for hedging any planned euro funding rather than leaving it open.
+MICHAEL: And there's a related story. The FT reports Italy's banking plan backfired. The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy. One headline quote: Rome did not want this.
+EMMA: European banking consolidation, then. Worth watching for anyone with Italian banking relationships, because a dealmaking frenzy can change who your banks are.
+MICHAEL: Can we stay on the E-C-B for a moment? What does bumpy actually look like for a euro treasury?
+EMMA: It could mean the E-C-B raising rates faster than expected to fight inflation, or pausing if bond markets come under stress. Either way, euro rates could swing more than usual. For cash, short tenors give flexibility. For debt, the question is how much euro floating-rate borrowing the group has and whether some of it should be fixed.
+MICHAEL: And the in-house bank?
+EMMA: If the in-house bank lends euros to subsidiaries at floating rates, every move in the euro short-term rate flows straight into their interest costs. With a quarter-point jump already this week, local finance teams should expect higher intercompany interest in January. It's worth telling them now rather than letting it surprise them.
+MICHAEL: And the euro itself?
+EMMA: Higher rates normally support a currency. But if the market worries about public debt, the euro can weaken even as rates rise. That's why hedging euro earnings into dollars still matters, regardless of where the E-C-B goes.
+MICHAEL: Story two is the Fed. CNBC reports President Trump has called the Federal Reserve the country's biggest and most dangerous enemy, more so than China or Russia, and is calling for lower rates.
+EMMA: That's extraordinary language about a central bank.
+MICHAEL: It is. And it adds uncertainty. Markets have to weigh what the Fed thinks is right against political pressure from the White House.
+EMMA: So what's the treasury response?
+MICHAEL: Stay hedged rather than betting on a policy turn. If someone assumes political pressure will force rate cuts and leaves floating debt unhedged, they could be wrong. Equally, a sudden policy shift could move the dollar sharply. The safest approach is a consistent hedging policy that doesn't depend on predicting the outcome.
+EMMA: And the FOMC minutes on Wednesday will be read closely for any sign of how the Fed is thinking.
+MICHAEL: Right. And they come out after the European close, so the market will react overnight. Let me add one practical point on the Fed. When politics and policy collide, what should a treasury team actually watch?
+EMMA: Three things. First, the yield curve. If markets start to believe political pressure will push the Fed to cut, short-term yields usually fall first. Second, the dollar. Doubts about Fed independence can weaken the dollar even if rates don't move. Third, inflation expectations, because if markets think the Fed will be forced to tolerate higher inflation, longer-term yields can rise.
+MICHAEL: So a mix of signals, not one number.
+EMMA: Right. And none of them is a reason to abandon a hedging policy. They're reasons to make sure the policy is clear and followed, so the company isn't caught making emotional decisions in a volatile market. Story three is AI credit. The FT reports the cost of insuring AI-related debt through credit default swaps has surged to a record. It's been rising all year and reached new highs in recent weeks.
+MICHAEL: Credit default swaps are a form of insurance against a borrower defaulting. When the cost rises, the market sees more risk.
+EMMA: So the market is getting more worried about AI borrowers.
+MICHAEL: Exactly. For Carrier, that matters because a lot of data centre building is funded with debt. If AI borrowers find credit more expensive, some projects could be delayed or cancelled. That could slow demand for data centre cooling.
+EMMA: So watch customer credit and the order pipeline.
+MICHAEL: Right. And there's a broader market signal. The FT reports Wall Street's value stocks have beaten growth stocks by the widest margin in decades, as the AI rally has unwound. Stocks seen as protection against downturns have soared.
+EMMA: So investors are rotating away from AI and towards defensive companies.
+MICHAEL: That's the picture. For an industrial company like Carrier, that could be supportive for its share price, but it also says the AI boom may be cooling. How would you check customer credit risk in practice, if AI borrowers are under strain?
+EMMA: Start with the receivables ledger. Which customers are linked to data centre development, and how much do they owe? Then look at payment behaviour. Are any paying later than usual? That's often the first warning sign.
+MICHAEL: And beyond the ledger?
+EMMA: Market signals help too. If a customer has traded debt or credit default swaps, rising spreads are a red flag. For private companies, it's harder, but news of delayed projects or refinancing can tell you a lot. Credit limits and payment terms should reflect what you find. And for large projects, security like letters of credit or milestone payments can reduce the risk.
+MICHAEL: So it's about not letting optimism about the AI boom override normal credit discipline.
+EMMA: Exactly. The bigger the boom, the more important the discipline. Story four is China. Nikkei Asia reports China's industrial profit growth slowed to a three-month low in November.
+MICHAEL: That fits a pattern of weaker Chinese industry.
+EMMA: For Carrier, weaker Chinese industry could soften demand in Asia. On the other hand, it may keep supplier prices competitive for anything Carrier sources from China, because Chinese manufacturers will be keen for orders.
+MICHAEL: So it cuts both ways.
+EMMA: And on the AI credit point, let's think about the demand side for a moment.
+MICHAEL: Go on.
+EMMA: If AI borrowers face higher credit costs, the projects most at risk are the ones that depend most on borrowed money. Large, well-funded technology companies can keep building from their own cash. Smaller developers that rely on debt may have to slow down or cancel.
+MICHAEL: So the customer mix matters.
+EMMA: Exactly. For Carrier's data centre business, a pipeline weighted towards large, cash-rich customers is more resilient than one weighted towards highly leveraged developers. That's a question for the commercial team: who's in the pipeline, and how are they funded?
+MICHAEL: And value stocks beating growth suggests investors are already pricing in more caution.
+EMMA: Right. The market is telling us the AI boom has entered a more selective phase. Planning should reflect that. Right. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: Fraud first. The FT reports Revolut and Monzo account for a quarter of UK bank fraud complaints, as the fintechs battle financial crime after winning millions of customers.
+MICHAEL: That's a big share for two banks.
+EMMA: It is. It's a reminder that fast-growing digital banks can struggle with fraud controls. For any corporate using fintech payment providers, it's worth checking how they handle fraud and disputes.
+MICHAEL: What due diligence would you do on a fintech payment provider, given those fraud numbers?
+EMMA: Four questions. How do they screen for fraud before a payment goes out? What happens to a disputed or fraudulent payment, and how quickly? Who regulates them, and what protections apply to client funds? And how do they connect to our systems, and how is that connection secured?
+MICHAEL: And if the answers aren't clear?
+EMMA: Then use them only for low-risk, low-value flows until they are. The convenience of a fintech isn't worth a gap in controls.
+MICHAEL: On markets, the FT reports Wall Street banks expect gold to recover in twenty twenty-seven after a savage year-end sell-off, citing easing US monetary policy and continued demand from central banks and ETFs.
+EMMA: Easing US policy is the banks' forecast, not what the Fed has said. And in India, the FT reports gold's volatile year has caused havoc in the country's hundred billion dollar bullion loan market, with plummeting prices forcing margin calls on millions of borrowers.
+MICHAEL: Is there a lesson from the India bullion loan story for corporates?
+EMMA: The general lesson is about collateral. When borrowing is secured on an asset whose price can swing sharply, a big move triggers margin calls at the worst moment. Any company that posts collateral, for example on derivatives, should know how much cash it might need if prices move against it.
+MICHAEL: So liquidity planning for margin calls.
+EMMA: Right. It's often overlooked until it's needed. A simple stress test of collateral calls under a big market move is a sensible addition to the liquidity plan.
+MICHAEL: On housing, the FT reports global real house prices have suffered their longest losing streak since twenty oh eight, as higher interest rates and strained household budgets weigh on property markets.
+EMMA: That matters for HVAC. Residential demand is tied to housing activity, both new building and home improvement. If house prices are falling in many economies, homeowners may delay big upgrades.
+MICHAEL: In corporate finance, Sky News reports the buyer of Argos has lined up a five hundred million pound borrowing war chest. And the FT reports Permira's deal with the climate data group CDP has caused investor disquiet.
+EMMA: And in Gaza, the FT reports Palestinian banks are deducting loan payments for homes that often no longer exist. A sobering story. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: trade blocs, automation, and Europe's industrial ambitions. Start with trade. The FT reports a top trader, the boss of Olam Agri, has raised the alarm about the Balkanisation of food supply, with new American and Chinese trading blocs reshaping the global food market.
+EMMA: Balkanisation means splitting into separate, often rival, blocs.
+MICHAEL: Right. And while that story is about food, the same pattern applies to industrial goods. If trade splits into American and Chinese blocs, sourcing and selling across them gets costlier and riskier. And the South China Morning Post carries an opinion piece calling the US ban on Chinese cars protectionism disguised as national security.
+EMMA: So for Carrier, the question is which products and suppliers sit in which bloc.
+MICHAEL: Exactly. A supply chain map that shows which components come from where, and which markets they serve, would help the company see its exposure if the blocs harden.
+EMMA: What would that supply chain map actually look like?
+MICHAEL: Start simple. For each major product line, list the key components, where they're made, and which markets the finished product is sold in. Then tag each by trade bloc. If a product made with Chinese components is sold in the US, that's a cross-bloc flow, and it's exposed to tariffs and export controls.
+EMMA: And then?
+MICHAEL: Then prioritise. Not every cross-bloc flow is a problem. The ones that matter are high-value, hard to substitute, or exposed to new rules. Those are where alternative sourcing or local production might be worth the cost.
+EMMA: And for treasury, cross-bloc flows usually mean currency exposure too.
+MICHAEL: Exactly. A component bought in renminbi and sold in dollars carries both trade risk and currency risk. Mapping them together gives a much clearer picture of where the real exposures are.
+EMMA: And automation?
+MICHAEL: The FT interviews the chief of Kawasaki Heavy Industries, who says to forget humanoid robots for routine factory work. He says robots' ability to shake up manufacturing is far from certain.
+EMMA: That's a useful reality check, given all the hype.
+MICHAEL: Right. For Carrier's own factories, it suggests that targeted automation is more realistic than humanoid robots. And Fortune reports on the long race to build the holy grail of batteries, with QuantumScape betting on itself.
+EMMA: And Europe?
+MICHAEL: The FT reports the EU refuses to surrender the frontier AI race to the US and China, though some warn that by focusing on applications, Europe risks repeating its experience with cloud computing. And the FT profiles Saab, the Swedish defence champion riding Europe's rearmament wave.
+EMMA: Defence spending in Europe is clearly a growth area for industry.
+MICHAEL: And Il Sole twenty-four Ore looks at three risks facing stock and bond markets as the Christmas rally sets its sights on twenty twenty-seven. Before the calendar, let's turn the house price story into something practical for Carrier.
+EMMA: Go ahead.
+MICHAEL: If house prices are falling in many economies, three things tend to happen in residential HVAC. Planned upgrades get delayed, because homeowners feel less wealthy. Emergency replacements carry on, because a broken system still needs fixing. And customers trade down to cheaper products.
+EMMA: So the product mix shifts.
+MICHAEL: Right. That affects margins and inventory. If the plan assumes strong demand for premium upgrades and the market shifts to emergency replacements, inventory could end up in the wrong products.
+EMMA: And for treasury, that's cash tied up in slow-moving stock.
+MICHAEL: Exactly. It's worth F-P-and-A looking at the residential plan through that lens, especially in markets where house prices are falling. Before we go to the calendar, Emma, any year-end reminders?
+EMMA: Two. First, check cash positions across entities ahead of the New Year bank holidays, so nobody runs short in the first days of January. Second, with fraud complaints high at some digital banks and AI-assisted attacks rising, keep payment approvals tight while teams are thin. Now, the calendar.
+MICHAEL: Nothing today. Wednesday at seven in the evening Dublin time, the FOMC meeting minutes. With political pressure on the Fed rising, the tone of the minutes matters.
+EMMA: Practically, holiday liquidity is still thin. Any USD hedges needed for early January are best agreed before Wednesday evening. Let's close. Here's a question to take into the new year. With AI credit insurance at a record and value stocks beating growth, how much of our data centre outlook depends on borrowers who may struggle to fund new projects?
+MICHAEL: And I'd add: with the new E-C-B president facing public debt and inflation at once, is our euro funding hedged for a bumpy start to twenty twenty-seven?
+EMMA: Two good questions. That's the brief for Monday the twenty-eighth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
