@@ -1,0 +1,124 @@
+EMMA: Good morning, it's Tuesday the twenty-ninth of December, and this is your Daily Treasury Brief. In the quiet days before New Year: President Trump has escalated his attack on the Fed, shipping freight rates have hit records, and the UK's financial watchdog has told consumers not to share bank details with AI agents.
+MICHAEL: Morning, Emma. Thin markets, but some important signals for twenty twenty-seven. Let's get into it.
+EMMA: The watchlist first, and UniCredit. Reuters reports Commerzbank has raised concerns about UniCredit's proposal for a new supervisory board.
+MICHAEL: So the friction between the two banks continues.
+EMMA: It does. For Carrier, if we bank with both, the practical point is uncertainty about Commerzbank's direction and relationship teams in early twenty twenty-seven. Governance disputes can slow decisions inside a bank, including on credit and new products.
+MICHAEL: What would you do about it?
+EMMA: Keep a close eye on combined exposure to the two banks, and check in with the relationship managers early in January. Ask directly whether anything is changing in coverage or appetite. It's better to hear it early than discover it at a facility renewal.
+MICHAEL: And H-S-B-C?
+EMMA: The FT reports H-S-B-C is cracking down on property loans in Hong Kong. That's a core relationship bank tightening its credit stance in Asia. Cash management shouldn't be affected, but if Carrier has Asian facilities up for renewal in twenty twenty-seven, it's worth starting those conversations early.
+MICHAEL: And the rest of the watchlist?
+EMMA: B-N-P Paribas appears only in an ETF listing, which isn't news. Nothing today on Carrier itself, Trane, Lennox, Johnson Controls, J-P Morgan or Barclays.
+MICHAEL: Let's move to rates and FX.
+EMMA: Go ahead.
+MICHAEL: SOFR has risen to four point two two percent, up three basis points on the day and five on the week. Effective Fed funds is four point one four percent. So SOFR is now running eight basis points above Fed funds.
+EMMA: Some upward pressure in dollar funding over the holidays.
+MICHAEL: Right. In Europe, the euro short-term rate is at two point seven zero seven percent, up twenty-six basis points on the week. SONIA is at three point nine eight four eight percent.
+EMMA: That euro move is now well established. Euro cash on short tenors is earning noticeably more than a week ago.
+MICHAEL: Treasury yields are steady. The two-year is at four point eight five percent and the ten-year at five point zero four percent.
+EMMA: Currencies?
+MICHAEL: The yen weakened further. Dollar-yen rose zero point three eight percent to one hundred and sixty-two point five seven, up zero point five nine percent on the week. Euro-dollar is at one point zero six seven seven, down zero point one seven percent. Cable is at one point two seven eight one. Euro-sterling is at zero point eight three five four.
+EMMA: And the renminbi and peso?
+MICHAEL: Dollar-renminbi is at six point six eight three one, and dollar-peso at nineteen point nine five eight. Both fairly steady. And CNBC reports gold ticked up as the dollar rally paused, while Reuters says gold rose on bargain-hunting with the Fed minutes in focus.
+EMMA: Let's look at that yen move for a moment, because it's now above one hundred and sixty-two.
+MICHAEL: Go ahead.
+EMMA: A weaker yen helps anyone buying yen-priced goods with dollars, and hurts anyone converting yen revenue into dollars. For Carrier, the first question is the net position in Japan. The second is whether hedges are in place for the first quarter. With holiday liquidity thin, I wouldn't execute anything large this week unless it's urgent, but it's worth having the plan ready for the first trading days of January.
+MICHAEL: Good. Let's go to the big stories.
+EMMA: Story one is the Fed. CNBC reports President Trump has called the Federal Reserve the country's biggest and most dangerous enemy, more than China or Russia, and is calling for lower rates.
+MICHAEL: That's very strong language.
+EMMA: It is. And it comes the day before the Fed's meeting minutes are published, on Wednesday at seven in the evening Dublin time. So the minutes will be read very closely for any sign of how the Fed is responding to political pressure.
+MICHAEL: What should a treasury team do with this?
+EMMA: Stick to a consistent hedging policy rather than betting on a policy turn. Political pressure could push rates lower, or the Fed could hold firm to defend its independence. Nobody knows which. A hedging policy that doesn't depend on guessing the outcome is the safest approach.
+MICHAEL: And for floating-rate debt?
+EMMA: SOFR is at four point two two percent and drifting up. If the company has a lot of floating-rate dollar debt, a mix of fixed and floating protects against both outcomes. Some companies use a target range, like fifty to seventy percent fixed, and rebalance as conditions change.
+MICHAEL: And the FT has a related piece, its year in a word, which is the house. It says Scott Bessent is daring you to bet against him.
+EMMA: Which tells you how much the administration is trying to shape markets. Another reason not to make big directional bets.
+MICHAEL: Can we go deeper on that fixed-floating target range? How does it work in practice?
+EMMA: The company sets a policy, say between fifty and seventy percent of debt at fixed rates. When fixed debt drops below the range, perhaps because a bond matures, treasury adds fixed exposure, either by issuing fixed-rate debt or entering an interest rate swap. When it rises above the range, it can swap some back to floating.
+MICHAEL: Why a range rather than a single number?
+EMMA: Because it gives flexibility. Treasury can lean towards the top of the range when rates look likely to rise, and towards the bottom when they look likely to fall, without making a big bet either way. It also avoids constant small trades.
+MICHAEL: And in today's environment?
+EMMA: With SOFR rising and the ten-year above five percent, both sides are expensive. Many companies in that position stay in the middle of their range and wait for more clarity. The Fed minutes on Wednesday may help, but with political pressure building, clarity may be in short supply.
+MICHAEL: Story two is shipping. The FT reports tanker profits are soaring as freight rates hit records, amid conflicts and droughts that have hit key shipping routes. Industry players are seeing historic levels of wealth generation.
+EMMA: Records in freight rates are bad news for anyone shipping goods.
+MICHAEL: Right. For Carrier, higher shipping costs feed into the cost of inbound components and finished goods. And disruptions on key routes can lengthen lead times.
+EMMA: So what's the treasury angle?
+MICHAEL: Two things. First, the budget. Freight assumptions for twenty twenty-seven should reflect higher costs and more volatility. Second, inventory. Longer and less reliable lead times push companies to hold more safety stock, which ties up cash. Treasury needs to plan for that working capital.
+EMMA: And the currency side?
+MICHAEL: Freight is often priced in dollars. If so, for non-US entities paying for shipping, a strong dollar makes it even more expensive in local currency. That's worth factoring into European and Asian cost budgets.
+EMMA: Good point. Story three is AI and payments. Reuters reports the UK watchdog has told consumers not to share bank details with AI agents.
+MICHAEL: That's an early regulatory line on AI and payments.
+EMMA: It is. It's aimed at consumers, but the principle applies to companies too. AI tools are increasingly used in finance, for forecasting, reconciliation and even drafting payment files. The question is whether any of them hold bank credentials or have access to payment systems.
+MICHAEL: So what controls would you want?
+EMMA: Three. First, no AI tool should hold bank login credentials or authentication codes. Second, any AI involvement in payments should stop at preparation, with a human approving and releasing. Third, there should be a clear inventory of which AI tools touch financial data, and who's responsible for each.
+MICHAEL: That's sensible. And it ties into fraud, because if an AI tool is compromised, it could be a route in.
+EMMA: Exactly. Treat AI tools like any other system with access to financial data: least access, clear ownership and regular review.
+MICHAEL: Let's put some numbers around safety stock, because that's where freight disruption really bites for treasury.
+EMMA: Go on.
+MICHAEL: Suppose a company holds four weeks of safety stock for a component and decides to move to six weeks because lead times are less reliable. That's fifty percent more stock for that component. Multiply that across many components and regions, and it can add up to a meaningful amount of cash.
+EMMA: And that cash has a cost, especially with rates where they are.
+MICHAEL: Right. At a SOFR above four percent, holding extra inventory carries a real financing cost. So the decision should weigh the cost of stock against the cost of running out, such as lost sales or production delays.
+EMMA: And treasury's role?
+MICHAEL: Making sure the working capital plan reflects those decisions, and that funding is available if inventory builds faster than expected. It's also worth looking at supply chain finance, where suppliers can be paid early by a bank at a discount, which can offset some of the cash pressure. Story four is a look ahead. The FT lists ten grey swans for markets in twenty twenty-seven, scenarios that might be underpriced by investors.
+EMMA: Grey swans meaning risks that are known but considered unlikely.
+MICHAEL: Right. We don't have the list in our input, only the headline. But it's a useful prompt.
+EMMA: For treasury, it's a good moment to stress-test the twenty twenty-seven plan. What happens to funding, FX and liquidity if something unexpected happens? A sudden currency move, a bank failure, a cyber attack that takes down a payment system, or a spike in rates.
+MICHAEL: How would you run that?
+EMMA: Pick three or four scenarios. For each, estimate the impact on cash, on debt costs and on currency exposures. Then check whether the company has enough liquidity and flexibility to get through it. It doesn't need to be complicated. The point is to find the weak spots before they matter.
+MICHAEL: And CNBC has a look back at a turbulent twenty twenty-six in six charts, covering a record-breaking stock rally, a tumultuous AI trade, oil disruptions and a reversal in monetary policy. Can you give an example of one of those stress tests?
+EMMA: Take a cyber attack that knocks out a major bank's payment system for three days. Questions to ask: which entities depend solely on that bank for payroll or supplier payments? Do they have a backup bank account set up and tested? Is there enough cash in the backup account to cover three days of payments? And who has authority to switch payments over?
+MICHAEL: And another?
+EMMA: A sharp move in a key currency, say the euro falling another five percent. What happens to translated earnings, to hedging positions and to any collateral requirements on derivatives? Is the company prepared for margin calls if it has them?
+MICHAEL: Those are practical exercises.
+EMMA: They are. And they're much easier to run in a quiet week like this than in the middle of a crisis. A reminder of how much can change in a year. Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: Bank regulation first. The FT reports UK banks are fighting rules that they say deter mergers. The rules are designed to keep lenders safe, but banks argue they're blocking deals that could help boost business.
+MICHAEL: So capital rules versus consolidation.
+EMMA: Right. If UK banking consolidation picks up, corporate banking panels could change. Worth watching. And the FT says botched mis-selling redress is harming the UK's reputation, arguing the regulator must hold those responsible for the car finance compensation fiasco to account.
+MICHAEL: If UK bank consolidation does pick up, what would it mean for a corporate banking panel?
+EMMA: Fewer banks, potentially, and bigger ones. That can be good for capacity, because larger banks can lend more. But it can also reduce competition on pricing and leave fewer options for redundancy in payments.
+MICHAEL: So it cuts both ways.
+EMMA: Right. Between UniCredit and Commerzbank in Germany and possible consolidation in the UK, twenty twenty-seven could see real changes in European banking panels. Treasury should map which banks provide what today, so it's ready to adjust if two of them merge.
+MICHAEL: And the key things to map?
+EMMA: Credit lines, cash management, FX trading and payment channels for each bank, by country. If two banks that both provide payroll services in one country merge, that's a resilience question as much as a pricing one.
+MICHAEL: In capital markets, the FT reports European IPOs bucked the global trend to shrink in twenty twenty-six, even as many candidates shifted plans because of volatile geopolitics and turmoil in software and defence. And Reuters reports US equity funds recorded their largest weekly inflow in five weeks.
+EMMA: And in China?
+MICHAEL: The FT reports Chinese stock markets suffered an absolutely brutal tech sell-off in twenty twenty-six, with the CSI three hundred index on track for its biggest annual slide since the pandemic.
+EMMA: On private markets, the FT says private equity is coming for your pension pot, as the idea of moving more UK defined contribution savings into private assets gains support. And it looks at OpenAI's rocky road to an IPO, saying the company must increase revenue substantially to justify a valuation that could top a trillion dollars.
+MICHAEL: And the FT has a thought-provoking piece asking whether liquidity is everything in markets, and whether the ease of reshuffling assets between investors is really that vital economically.
+EMMA: For treasury, liquidity is very much vital. But it's an interesting debate. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Three threads: industrial demand, tariffs, and critical materials. Start with demand. Il Sole twenty-four Ore reports Prysmian has made a new acquisition in the cables sector, citing extraordinary global demand.
+EMMA: What does that tell us?
+MICHAEL: When an industrial supplier talks about extraordinary global demand, it's a signal that some infrastructure spending remains strong. That's analysis, but it's a useful counterweight to the gloomier capex headlines.
+EMMA: And the HVAC industry itself?
+MICHAEL: ACHR News has its twenty twenty-six wrapped, eight stories that shaped the HVAC industry, and a piece on engineering HVAC systems for today's real-world challenges. We only have the headlines, so I won't guess at the content.
+EMMA: But it's a good prompt for the plan.
+MICHAEL: Exactly. Which industry trends are built into Carrier's twenty twenty-seven plan, and which are still treated as one-offs? That's a question worth asking as the year closes.
+EMMA: And tariffs?
+MICHAEL: A Washington Post opinion piece argues Trump's tariffs report card is even worse than you think. That's opinion, not fact. But it reflects an ongoing debate about whether tariffs have helped or hurt US industry.
+EMMA: Before we leave demand, how would you read the mix of signals this week, strong demand from a cable maker against gloomier views elsewhere?
+MICHAEL: That different parts of industry are in different places. Infrastructure and electrification may stay strong while other capital spending slows. For Carrier, the question is which segments it sells into and how each is exposed.
+EMMA: And for treasury?
+MICHAEL: It's a reason to forecast by segment rather than as one number. Cash flows from strong segments can fund weaker ones, but only if the forecast shows where each stands.
+EMMA: And critical materials?
+MICHAEL: The FT reports a geopolitical wrangle over an Australian rare earths miner might be heading for a precedent-setting resolution. Critical materials like rare earths are an input across many industries.
+EMMA: That's a supply chain risk worth watching.
+MICHAEL: And on legal risk, the FT reports Shell has become the central character in a series of climate legal test cases. Climate litigation is growing, and it's worth knowing where the legal trends are heading for any industrial company. And on critical materials, what's the practical check for a manufacturer?
+EMMA: Know where the critical inputs come from and how concentrated the supply is. If a key material comes mostly from one country or one supplier, that's a risk. The response might be dual sourcing, holding more inventory of that material, or building contractual protections with suppliers.
+MICHAEL: And treasury's role?
+EMMA: Mainly funding and currency. If the company decides to hold more of a critical material, treasury funds it. If it switches suppliers to a different country, the currency exposure changes. So treasury should be part of those conversations from the start, not told afterwards. Before the calendar, let's do a year-end checklist, because this is the last full week of twenty twenty-six.
+MICHAEL: Go ahead.
+EMMA: First, cash positions. Make sure every entity has enough to cover payroll and supplier runs through the New Year bank holidays. Holiday dates differ across countries, so build in a buffer.
+MICHAEL: Second?
+EMMA: Second, year-end reporting. Many companies report cash and debt positions as of December the thirty-first. Make sure intercompany balances are reconciled and any year-end sweeps are scheduled.
+MICHAEL: Third?
+EMMA: Third, fraud. With the UK watchdog warning about AI agents and banks under attack, keep approvals tight while teams are thin. Verify any change in bank details through a known contact.
+MICHAEL: And fourth?
+EMMA: Fourth, January plan. Have the first-week FX and funding actions agreed now, so they can be executed as soon as markets return to normal liquidity. That includes any yen hedges, given the move above one hundred and sixty-two.
+MICHAEL: Good list. Let's look at the calendar. Nothing today. Wednesday at seven in the evening Dublin time, the FOMC meeting minutes. With President Trump's comments, they'll be scrutinised for any sign of division or a shift in tone.
+EMMA: And they come out after the European close, so any reaction will happen overnight.
+MICHAEL: Right. Practically, agree any year-end FX early, because holiday liquidity is thin and spreads can be wide.
+EMMA: Let's close. Here's a question to take into the new year. With freight rates at records and lead times at risk, how much extra working capital would Carrier need if we held more safety stock in twenty twenty-seven?
+MICHAEL: And I'd add: do we know every AI tool in finance that touches bank data, and who controls it?
+EMMA: Two good questions for the new year. That's the brief for Tuesday the twenty-ninth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow.
