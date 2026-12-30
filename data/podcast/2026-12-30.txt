@@ -1,0 +1,126 @@
+EMMA: Good morning, it's Wednesday the thirtieth of December, and this is your Daily Treasury Brief. On the penultimate day of the year: tariff fears drove record traffic through a key US port, five tech giants are on track to outspend the rest of the S-and-P five hundred combined, and metals markets have been what one trader calls insanely volatile. The Fed's minutes come out this evening.
+MICHAEL: Morning, Emma. A quiet week, but these stories set up some big questions for twenty twenty-seven.
+EMMA: The watchlist first. Bloomberg reports J-P Morgan is said to have facilitated a milestone payment to Syria from Zain.
+MICHAEL: A payment to Syria is about as sensitive as cross-border banking gets.
+EMMA: It is. It shows J-P Morgan's capability and its compliance appetite for complex jurisdictions. For Carrier, it's useful context. If we ever need to make payments in hard-to-reach markets, it helps to know which banks can and will handle them.
+MICHAEL: How would a treasury team think about payments in difficult markets?
+EMMA: Three questions. First, is it legally permitted, given sanctions and licences? Second, which bank has the capability and willingness to process it? Third, what documentation does the bank need? For sensitive markets, banks often ask for detailed information about the purpose of the payment and the parties involved. Having that ready speeds things up.
+MICHAEL: And the risk of getting it wrong is high.
+EMMA: Very. Sanctions breaches carry big penalties. So any payment into a sensitive jurisdiction should go through compliance first, and treasury should rely on banks that have clear processes for it. Nothing else on the watchlist today: no news on Carrier, Trane, Lennox, Johnson Controls, H-S-B-C, B-N-P Paribas, UniCredit or Barclays.
+MICHAEL: Let's go to rates and FX.
+EMMA: Go ahead.
+MICHAEL: The US ten-year yield rose three basis points to five point zero seven percent, up five on the week. The two-year is at four point eight five percent, flat. SOFR is at four point two two percent and effective Fed funds at four point one four percent.
+EMMA: So longer yields are edging up into the year end.
+MICHAEL: Right. In Europe, the euro short-term rate is at two point seven zero five percent, up twenty-six basis points on the week, and SONIA at three point nine eight five five percent.
+EMMA: And currencies?
+MICHAEL: The renminbi and peso firmed on the week. Dollar-renminbi is at six point six seven two six, down zero point five one percent on the week. Dollar-peso is at nineteen point eight nine seven, down zero point six seven percent. The yen kept weakening, with dollar-yen at one hundred and sixty-two point seven nine, up zero point six nine percent on the week.
+EMMA: The euro?
+MICHAEL: Euro-dollar is at one point zero six six two, down zero point one four percent on the day. Cable is at one point two seven eight two. Euro-sterling is at zero point eight three four one.
+EMMA: Let's spend a moment on the renminbi and the peso, both firmer this week.
+MICHAEL: Go ahead.
+EMMA: A firmer renminbi makes Chinese-sourced components slightly dearer in dollars, if they're priced in renminbi. A firmer peso makes Mexican operating costs slightly higher in dollar terms. Neither move is big yet. But if both continue into January, the cost base for Asian and Mexican supply chains edges up. It's worth watching, not acting on yet.
+MICHAEL: And the yen?
+EMMA: The yen is going the other way, past one hundred and sixty-two. Yen-priced purchases are cheaper, yen revenue is worth less. With thin holiday liquidity, I wouldn't trade it this week, but the January plan should include a view on yen hedge cover.
+MICHAEL: Before the stories, what about dollar rates heading into the Fed minutes? The ten-year is creeping up.
+EMMA: It is, now at five point zero seven percent. For a company thinking about issuing fixed-rate debt or swapping floating to fixed early next year, that's the level that matters. Every few basis points on a large bond adds up over its life.
+MICHAEL: So should a treasury team wait for the minutes before deciding anything?
+EMMA: For big funding decisions, there's no need to rush in a holiday week. Liquidity is thin, and the minutes could move rates either way. It's better to have the analysis ready and decide in January, when markets are fully open.
+MICHAEL: And for cash?
+EMMA: Dollar cash on short tenors is earning around SOFR, at four point two two percent. That's a strong return for very low risk. Keeping surplus dollar cash short means it can reprice quickly if the minutes point to more hikes.
+MICHAEL: Let's get into the big stories.
+EMMA: Story one is tariffs and inventory. The FT reports tariff fears drove record traffic at the Port of Long Beach, a critical US port for Asian imports. It's on track for its busiest year ever, as Christmas goods were shipped earlier to avoid duty.
+MICHAEL: So companies pulled shipments forward to beat tariffs.
+EMMA: Exactly. And that has a direct treasury consequence. Pulling shipments forward means paying for goods earlier and holding them longer. That ties up cash in inventory.
+MICHAEL: How big can that effect be?
+EMMA: It depends on how far forward and how much. If a company brings forward a quarter's worth of imports by two or three months, that's a meaningful amount of extra working capital tied up. And with SOFR above four percent, financing that inventory isn't cheap.
+MICHAEL: So what should Carrier do?
+EMMA: Check whether twenty twenty-seven tariff planning will cause a similar build in Carrier's inventory. If procurement is planning to pull purchases forward ahead of tariff changes, treasury needs to know the timing and size, so funding is in place. And F-P-and-A should see the cost of carrying that stock, so the decision weighs the tariff saving against the financing cost.
+MICHAEL: That's a useful trade-off. The tariff saving has to be bigger than the carrying cost.
+EMMA: Right. And there's a risk the tariffs don't happen as expected, leaving excess stock. So it's a judgement, not an automatic move.
+MICHAEL: Can we put a simple framework around the pull-forward decision?
+EMMA: Sure. Three numbers. First, the tariff saving per unit if you buy before the change. Second, the carrying cost: financing, storage and the risk of obsolescence, for however long the stock sits. Third, the probability the tariff actually takes effect as planned.
+MICHAEL: So the expected saving has to beat the carrying cost.
+EMMA: Right. If a tariff is certain and large, pulling forward usually makes sense. If it's uncertain or small, the carrying cost can wipe out the benefit. And the more expensive money gets, the higher the bar.
+MICHAEL: And who owns that decision?
+EMMA: Procurement and supply chain usually drive it, but treasury and F-P-and-A should be in the room. Treasury funds the inventory, and F-P-and-A sees the margin effect. Making the decision without them is how companies end up with expensive surprises.
+MICHAEL: Story two is AI capex. The FT reports five tech giants, Amazon, Alphabet, Meta, Microsoft and Oracle, are on track to outspend the rest of the S-and-P five hundred combined. Their collective capital expenditure is expected to be one point two trillion dollars in twenty twenty-seven.
+EMMA: One point two trillion from five companies. That's extraordinary.
+MICHAEL: It is. For Carrier, hyperscaler spending remains the main driver of data centre demand, and data centres need a lot of cooling.
+EMMA: But there's a concentration risk.
+MICHAEL: Exactly. If so much of the demand comes from five buyers, the data centre cooling business depends heavily on their plans. If one or two of them slow spending, the impact could be large. So watch customer concentration in the cooling pipeline.
+EMMA: And from a credit point of view?
+MICHAEL: These five are among the strongest companies in the world, so credit risk on them directly is low. But a lot of data centres are built by developers and contractors, not the tech giants themselves. Those intermediaries may be more leveraged. So the credit question is about who Carrier actually contracts with, not just who the end user is.
+EMMA: That's an important distinction. The end customer might be a hyperscaler, but the counterparty on the invoice could be a smaller builder.
+MICHAEL: Right. And payment terms and credit limits should reflect the actual counterparty.
+EMMA: How would you manage customer concentration risk in practice?
+MICHAEL: Start by measuring it. What share of data centre revenue and backlog comes from the top five end customers, and through which contractors? Then set thresholds. If any single customer or contractor exceeds a certain share, that triggers a review of credit limits and payment terms.
+EMMA: And mitigation?
+MICHAEL: Several options. Milestone payments on large projects reduce the amount at risk at any time. Credit insurance can cover some receivables. Letters of credit or parent guarantees can back up smaller builders. And diversifying the customer base over time, so the business isn't dependent on a handful of buyers.
+EMMA: And for treasury specifically?
+MICHAEL: Monitoring receivables by customer group, and making sure a slowdown at one large buyer wouldn't create a liquidity squeeze. If one point two trillion dollars of capex suddenly slowed, the impact would show up first in the order book and then in cash collections.
+EMMA: Story three is metals. The FT reports wild swings in metals markets have left traders bracing for more turbulence ahead. It describes insanely volatile trading, triggered by geopolitics, speculators and a global race for resources.
+MICHAEL: That matters for any manufacturer.
+EMMA: It does. For any manufacturer that buys metal, input costs could swing sharply in twenty twenty-seven. Two practical steps. First, review any metals hedging programme. Second, look at the price-adjustment clauses in supplier contracts before annual negotiations.
+MICHAEL: Explain price-adjustment clauses.
+EMMA: Many supply contracts include a mechanism that adjusts the price if the underlying metal price moves beyond a certain range. That shares the risk between buyer and supplier. In a volatile market, how those clauses are written matters a lot. A clause that only moves one way, or with a long lag, can leave the buyer exposed.
+MICHAEL: And on the selling side?
+EMMA: Carrier may have similar clauses with its own customers, or price increase mechanisms. If metal costs jump and selling prices can't follow quickly, margins get squeezed. So the hedging policy, supplier contracts and customer pricing should be looked at together.
+MICHAEL: Story four is FX hedging costs. Reuters reports India's high FX hedging costs are weighing on overseas borrowing and foreign inflows.
+EMMA: That's a useful lesson for emerging markets in general.
+MICHAEL: Go on.
+EMMA: When a company borrows in dollars to fund an operation in a country like India, it usually hedges the currency risk. But if hedging is expensive, the total cost of the dollar loan plus the hedge can be higher than borrowing locally in rupees. In that case, local-currency funding is cheaper.
+MICHAEL: So it's worth checking for Carrier's Indian and other emerging-market entities.
+EMMA: Right. Compare the all-in cost of hard-currency funding with hedging against local-currency borrowing. Local funding also creates a natural hedge, because the subsidiary's debt and revenue are in the same currency.
+MICHAEL: And the downside of local funding?
+EMMA: Local markets can be less deep, and local rates can be higher. It's a cost comparison, not a rule. But when hedging costs rise, the balance often tips towards local funding.
+MICHAEL: Is there a simple way to compare those funding costs?
+EMMA: Yes. Take the local borrowing rate. Then take the dollar borrowing rate and add the annual cost of hedging the currency through forwards. Whichever is lower is the cheaper option, before considering things like market depth, tax and regulation.
+MICHAEL: And it changes over time.
+EMMA: It does, so it's worth reviewing at least once a year, and whenever hedging costs move sharply, as Reuters says they have in India.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead.
+MICHAEL: Sanctions first. The FT looks at A7's route to becoming the Kremlin's favourite money launderer. It says the payments group plays a crucial part in funding Russia's war in Ukraine and evading western sanctions.
+EMMA: A reminder that sanctions screening has to cover payment intermediaries, not just the named customer. If a customer pays through an unusual route, that should be flagged.
+MICHAEL: How would a treasury team spot an unusual payment route like A7?
+EMMA: A few red flags. A payment from a third party you don't recognise, rather than the customer itself. A payment routed through an unexpected country or payment provider. Or a sudden change in how a long-standing customer pays. Any of those should trigger a check before the cash is applied.
+MICHAEL: And who checks?
+EMMA: Usually the cash application team flags it, and compliance reviews it. Treasury's role is making sure those flags exist in the process and that people know what to do when one fires.
+MICHAEL: On AI and payments, Reuters reports the UK watchdog has told consumers not to share bank details with AI agents. And Imperial College London research finds a third of UK financial services professionals fear their skills are falling short amid tech innovation.
+EMMA: Both relevant to treasury. AI tools shouldn't hold bank credentials, and teams need training to use new tools safely.
+MICHAEL: On crypto, the FT reports Bitcoin is heading for its worst year since the FTX collapse, on fears that advances in AI and quantum computing could leave wallets open to attack.
+EMMA: Encryption worries again. The same concerns are driving banks' post-quantum security work.
+MICHAEL: On capital markets, the FT reports Wall Street banks shrugged off weak IPO trading with a fee bonanza, as revenues from listings soared fifty-five percent to three point seven billion dollars. European IPOs bucked the global trend to shrink. But Japan's stock market had its worst year for listings in more than a decade, with no companies listing on the Tokyo exchange's top tier.
+EMMA: And in the Gulf?
+MICHAEL: The FT reports the Iran war has dragged Gulf dealmaking to an eight-year low, though bankers in the UAE are optimistic about IPOs and M-and-A next year. And the FT's year in a word is chokepoint, referring to a narrow Gulf waterway that proved to be a source of leverage.
+EMMA: Which ties back to shipping costs and supply chain risk.
+MICHAEL: Right. And the FT reports the biggest hedge funds had a banner fundraising year, helped by investor fatigue with private equity after years of low distributions.
+EMMA: Michael, the strategy corner.
+MICHAEL: Thanks, Emma. Today I want to focus on one question from ACHR News: is the HVAC gold rush over? ACHR News also has its twenty twenty-six wrapped, eight stories that shaped the industry.
+EMMA: We only have the headlines.
+MICHAEL: Right, so I won't guess at the arguments. But the question itself is worth taking seriously. If the post-boom phase is starting, pricing power and volumes could both soften in twenty twenty-seven.
+EMMA: What would that look like for Carrier?
+MICHAEL: A few things. Price increases become harder to push through. Customers delay discretionary upgrades. Competitors cut prices to protect volume. And inventory that was built for strong demand becomes slower to move.
+EMMA: And the treasury impact?
+MICHAEL: Weaker cash flow, potentially, and more cash tied up in stock. So the plan should include a downside case where industry demand flattens. What happens to cash flow, to debt capacity, to the ability to fund buybacks or acquisitions?
+EMMA: And how does that square with one point two trillion of tech capex?
+MICHAEL: Good question. It suggests a split market. Data centre cooling could stay strong because of hyperscaler spending, while residential and some commercial segments soften. That's why segment-level planning matters. One headline number can hide very different trends underneath.
+EMMA: And the metals volatility makes the downside case harder, because costs could rise just as demand softens.
+MICHAEL: Exactly. That's the scenario to stress-test: weaker demand plus higher input costs. It's not the most likely case, but it's the one that would hurt most.
+EMMA: Before the checklist, let's set out treasury priorities for twenty twenty-seven, based on this week's themes.
+MICHAEL: Go ahead.
+EMMA: First, working capital. Tariffs, freight and metals volatility could all push inventory up. Treasury needs a funding plan that can absorb that. Second, rates. With SOFR above four percent and the ten-year above five, the fixed-floating mix and the cost of carry deserve fresh attention.
+MICHAEL: Third?
+EMMA: Third, counterparties. Customer concentration in data centres, bank changes in Europe and cyber risk all point to tighter monitoring. And fourth, emerging-market funding. Where hedging is expensive, as in India, local-currency funding may be cheaper and create a natural hedge.
+MICHAEL: That's a clear agenda for January.
+EMMA: Before the calendar, a year-end checklist, since tomorrow is the last day of twenty twenty-six.
+MICHAEL: Go ahead.
+EMMA: First, year-end cash positions. Many companies report cash and debt as of December the thirty-first, so make sure balances are where they should be and intercompany positions are reconciled. Second, FX. Settle year-end trades before this evening's Fed minutes, and confirm that January's opening hedges are queued.
+MICHAEL: Third?
+EMMA: Third, payments over New Year. Different countries have different bank holidays, so make sure payroll and supplier runs for the first week of January are covered. Fourth, controls. Thin teams over the holiday are a target, so keep approvals tight and verify any change in bank details.
+MICHAEL: Good list. Let's look at the calendar. Today at seven in the evening Dublin time, the FOMC meeting minutes. They'll be read for any signal on further hikes. With the ten-year at five point zero seven percent and SOFR at four point two two percent, any hawkish read could push the dollar and yields higher overnight.
+EMMA: And they come after the European close, so the reaction lands while Dublin is offline.
+MICHAEL: Right. And with New Year's Day coming, liquidity stays thin. Any trades that matter should be done today.
+EMMA: Let's close. Here's a question to take into the new year. If twenty twenty-seven tariff planning makes us pull shipments forward like the record traffic at Long Beach, how much extra cash will it tie up, and is the tariff saving worth the carrying cost?
+MICHAEL: And I'd add: if the HVAC gold rush is over, does our plan have a downside case with weaker demand and volatile metal costs at the same time?
+EMMA: Two good questions for the new year. That's the brief for Wednesday the thirtieth of December. Thanks for listening, and have a good day.
+MICHAEL: See you tomorrow, for the last brief of the year.
