@@ -1,0 +1,126 @@
+EMMA: Good morning, it's Thursday the thirty-first of December, New Year's Eve, and this is the last Daily Treasury Brief of twenty twenty-six. Today: the Fed's minutes show officials leaning towards more rate hikes, some of them bigger, the US has put a fifteen percent tariff on refined copper from January, and Washington state has set a precedent on replacing air conditioners with heat pumps.
+MICHAEL: Morning, Emma. A fitting end to the year, with rates, tariffs and HVAC policy all in one episode.
+EMMA: Let's start with the watchlist. Nothing material today. MarketWatch notes Carrier's own stock underperformed competitors on Wednesday, and A-O Smith outperformed despite losses. Those are single-day market moves, not news.
+MICHAEL: And H-S-B-C?
+EMMA: Reuters reports an H-S-B-C survey shows emerging market investor mood at a two-year low as Fed and AI fears mount. That's H-S-B-C research rather than news about the bank, but it's a useful signal. If investors are cautious on emerging markets, emerging-market currencies and funding conditions could be under pressure in early twenty twenty-seven.
+MICHAEL: Relevant for the peso and the renminbi.
+EMMA: Right. Nothing else on the watchlist: no news on Trane, Lennox, Johnson Controls, B-N-P Paribas, UniCredit, J-P Morgan or Barclays.
+MICHAEL: If emerging market sentiment is at a two-year low, what should a treasury team with Mexican and Chinese operations do?
+EMMA: Check the hedge cover going into January. When investors are cautious on emerging markets, currencies can move quickly, often weaker against the dollar. Having a portion of the next quarter's peso and renminbi exposures hedged reduces the risk of a sudden hit.
+MICHAEL: And funding?
+EMMA: If local funding markets tighten, subsidiaries that rely on local bank lines may find them more expensive or harder to roll. It's worth checking which emerging-market entities have facilities maturing in the first half of twenty twenty-seven, and starting those renewals early.
+MICHAEL: And cash in those countries?
+EMMA: Keeping cash with strong banks and moving surplus to the centre where possible reduces exposure if conditions deteriorate. Trapped cash is always a risk in emerging markets, and a cautious mood can make it worse.
+MICHAEL: Let's go to rates and FX.
+EMMA: Go ahead.
+MICHAEL: The dollar firmed on the last full trading day before New Year. Euro-dollar fell zero point six one percent to one point zero five nine seven, now below one point zero six. Cable fell zero point six five percent to one point two six nine nine. Euro-sterling is at zero point eight three four five.
+EMMA: That's a weak finish for the euro and the pound.
+MICHAEL: It is. The yen is at one hundred and sixty-two point five three, dollar-renminbi at six point six six two one, and dollar-peso at nineteen point nine two nine.
+EMMA: And rates?
+MICHAEL: US yields eased slightly. The two-year is at four point eight three percent and the ten-year at five point zero six percent. SOFR is at four point two one percent and effective Fed funds at four point one four percent. The euro short-term rate is at two point six nine eight percent and SONIA at three point nine eight four four percent.
+EMMA: Let's pause on the year-end currency move, because it matters for reporting.
+MICHAEL: Go ahead.
+EMMA: Many companies translate their non-US balance sheets and earnings at year-end rates. A euro below one point zero six and a pound below one point two seven on the last full trading day mean European assets and earnings will be translated into fewer dollars. That's not a cash loss, but it shows up in reported numbers and in equity through currency translation.
+MICHAEL: So the finance team should expect that in the year-end close.
+EMMA: Right. And it's a useful prompt for the twenty twenty-seven budget rates. If the budget was set when the euro was higher, it may need to be revisited in January.
+MICHAEL: Let's go to the big stories.
+EMMA: Story one is the Fed minutes, out last night.
+MICHAEL: CNBC reports Fed officials see more rate hikes ahead, with some open to bigger moves, according to the minutes from the December eighth and ninth meeting. Reuters says the minutes show a strong lean towards more hikes and heightened concern about inflation.
+EMMA: Some open to bigger moves. That's notable.
+MICHAEL: It is. It suggests some officials are willing to raise rates by more than a quarter point at a time if inflation doesn't cool. And the FT reports US stocks slipped after the minutes hinted at further rate rises, with tech shares under pressure in thin year-end trading.
+EMMA: And the prediction markets?
+MICHAEL: CNBC reports prediction market traders are split on the twenty twenty-seven outlook. They see similar odds that the Fed raises rates by exactly twenty-five, fifty or seventy-five basis points next year.
+EMMA: So the direction is up, but the size is uncertain.
+MICHAEL: Exactly. And former Dallas Fed President Richard Fisher gave his outlook for twenty twenty-seven on CNBC. We don't have the detail.
+EMMA: So what does this mean for Carrier?
+MICHAEL: SOFR-linked costs are likely to keep rising into twenty twenty-seven. Floating-rate dollar debt and intercompany loans priced off SOFR will get more expensive. The fixed-floating mix deserves a fresh look in January. And dollar cash should stay short, so it reprices with each hike.
+EMMA: Let me add a practical way to think about it. If the Fed hikes by a total of fifty basis points next year, a company with a billion dollars of floating debt pays about five million dollars more a year in interest. At seventy-five basis points, it's seven and a half million. Those are illustrative numbers, but they show why the size of the moves matters.
+MICHAEL: And on the cash side, the same arithmetic works in reverse for companies holding a lot of dollar cash.
+EMMA: Right. So the real question is the net floating position: floating debt minus floating cash. That's the number that tells you whether higher rates hurt or help.
+MICHAEL: And Reuters reports gold is heading for its worst year since twenty thirteen as rate hikes dim its shine, and is wallowing at a five-week low on the Fed's hawkish tilt and dollar strength.
+EMMA: And what about the fixed side? Is now a good time to fix?
+MICHAEL: The ten-year is around five percent, which isn't cheap. But if the Fed moves in bigger steps, short rates could rise faster than long rates. In that case, fixing part of the debt now could look sensible later. It's a judgement call, and most companies spread decisions like that over time rather than doing it all at once.
+EMMA: So layering, as with currency hedging.
+MICHAEL: Exactly. Layering reduces the risk of picking the worst moment.
+EMMA: Story two is copper, and this one is very relevant for manufacturers. The FT reports copper jumped after President Trump imposed a new tariff, a fifteen percent levy on refined copper that takes effect in January.
+MICHAEL: That's a direct hit to input costs for any US manufacturer that buys refined copper.
+EMMA: Right. We don't know from the input exactly how much copper Carrier's US plants buy. But if they buy refined copper, costs rise from January.
+MICHAEL: So what should treasury and procurement do?
+EMMA: Three things. First, check supplier contracts. Do they include clauses that pass through tariff costs or metal price changes, and how quickly? Second, look at any copper hedges. A tariff isn't the same as a price move in the global market, so a hedge on global copper prices may not cover a US-specific tariff. Third, pricing. If costs rise, can US selling prices follow, and how quickly?
+MICHAEL: And the timing question. Should companies buy ahead of the January date?
+EMMA: That's the classic pull-forward decision. Buying before the tariff takes effect saves the levy, but ties up cash in inventory. With SOFR above four percent, that carrying cost is real. And with only a day to go, any pre-buying would have to be already in progress.
+MICHAEL: And there are other metals stories. The FT reports Indonesia, the top nickel producer, faces a difficult choice over output curbs. Quota cuts could shore up prices but hit investors that have spent billions on processing facilities.
+EMMA: So metals costs could be volatile on several fronts in twenty twenty-seven.
+MICHAEL: Can you say more about why a copper hedge might not cover the tariff?
+EMMA: A typical copper hedge locks in the price of copper on a global exchange. But a US tariff adds a cost on top of that price, specifically for refined copper coming into the US. So even if the global price is hedged, the tariff is an extra cost the hedge doesn't touch.
+MICHAEL: So the hedge and the tariff are separate risks.
+EMMA: Exactly. That's sometimes called basis risk: the difference between what you've hedged and what you actually pay. The tariff widens that gap. The main protections are supplier contract terms, pricing to customers, and, over time, sourcing decisions.
+MICHAEL: And for the budget?
+EMMA: F-P-and-A should build the tariff into US copper cost assumptions from January, and treasury should check whether any hedge accounting or hedge effectiveness is affected. It's a technical point, but it can matter at quarter-end.
+MICHAEL: Story three is HVAC policy. ACHR News reports Washington state has set a precedent for rules on replacing air conditioners with heat pumps.
+EMMA: We only have the headline, so I won't guess the details of the rule.
+MICHAEL: Right. But the direction is clear. A state is setting rules that favour heat pumps when air conditioners are replaced. If other states follow, it could shift US residential demand towards heat pumps.
+EMMA: And what does that mean for Carrier?
+MICHAEL: Product mix, first. If heat pump demand rises in some states, inventory needs to follow. Then working capital: holding the right products in the right places matters. And pricing: heat pumps and air conditioners may carry different margins.
+EMMA: And the New York Times reports plug-in heat pumps that hang in a window have hit the market.
+MICHAEL: That's an interesting product development. Simpler, cheaper heat pumps could widen the market, especially for apartments and rentals. That's analysis, but it's a trend to watch.
+EMMA: So the heat pump market is evolving on both the regulatory and product sides.
+MICHAEL: Exactly. And for treasury, regulatory shifts like this can change inventory needs quickly. The more states follow Washington, the more important it is to plan stock by region.
+EMMA: How would you plan inventory by region if heat pump rules spread?
+MICHAEL: Start with the states that have adopted or are considering such rules. Then look at Carrier's sales mix in those states, between air conditioners and heat pumps. If the rules push replacements towards heat pumps, the stock in those regions needs to shift.
+EMMA: And the risk?
+MICHAEL: Holding too many air conditioners in a state where demand is moving to heat pumps, and too few heat pumps. That ties up cash in the wrong products and loses sales. Regional demand planning and flexible distribution help reduce that risk.
+EMMA: And for treasury?
+MICHAEL: Treasury funds the inventory. If a shift requires building heat pump stock ahead of demand, that's working capital that needs planning. And if older stock becomes harder to sell, there's a risk of write-downs, which F-P-and-A should watch.
+EMMA: Story four is oil. The FT reports oil rose on fears of a fresh Iran attack, with President Trump reported to be seriously weighing a return to major military strikes.
+MICHAEL: Renewed Gulf risk.
+EMMA: Right. If tensions escalate, energy and freight costs could rise again. For the twenty twenty-seven budget, fuel and shipping assumptions should stay cautious. And it's worth confirming freight contracts for the first quarter.
+MICHAEL: And Gulf dealmaking?
+EMMA: The FT reports the Iran war has dragged Gulf dealmaking to an eight-year low, though bankers in the UAE are optimistic about IPOs and M-and-A next year.
+MICHAEL: Let's do the quick round on treasury, payments and banking.
+EMMA: Go ahead.
+MICHAEL: Finextra looks back at the biggest fintech trends of twenty twenty-six. It highlights the push towards payments sovereignty, the advance of agentic AI, and rising support for tokenised deposits and stablecoins.
+EMMA: All three matter for treasury. Payments sovereignty means regions building their own payment systems, which could change how cross-border payments work. Agentic AI raises control questions. And tokenised deposits could change how quickly cash moves between entities.
+MICHAEL: What does payments sovereignty actually mean for a treasury team?
+EMMA: It means regions building their own payment systems to reduce reliance on foreign networks. In practice, it could mean more domestic instant payment schemes, regional card networks and different standards in different places. For a multinational, that can add complexity, because each region may have its own rails and rules.
+MICHAEL: And tokenised deposits?
+EMMA: Tokenised deposits are bank deposits represented digitally on a ledger, which can move around the clock. For treasury, the promise is faster intra-group transfers and less trapped liquidity over weekends and holidays. The question for twenty twenty-seven is which of our banks will offer them, and on what terms.
+MICHAEL: And agentic AI?
+EMMA: AI agents that can take actions, potentially including payments. The control question is crucial: what can the agent do on its own, and what needs human approval? For treasury, payments should stay under human approval for now, with AI used for preparation and analysis.
+MICHAEL: In banking M-and-A, the FT reports Japan's S-M-F-G will take control of India's Yes Bank in a five point seven billion dollar deal, the largest foreign takeover of an Indian lender in history, raising its stake to sixty-two percent.
+EMMA: Foreign banks expanding in India could change the banking landscape there. Worth noting for any company with Indian operations.
+MICHAEL: In regulation, the FT reports fines from the UK financial watchdog have fallen to their lowest since twenty oh seven, despite its commitment to deter fraud and misconduct.
+EMMA: And on AI in finance, the FT argues humans are still needed as AI credit analysis accelerates. Even the best tool can't replace a reader's own understanding of local documents.
+MICHAEL: That's a good principle for treasury too. AI can speed up analysis, but someone still needs to understand what's in the documents.
+EMMA: In markets, the FT reports Wall Street's elite investment banks left rivals in the dust, with Goldman Sachs capturing a record share of the M-and-A market in a bumper year for dealmaking. Hedge funds, by contrast, are on track for their worst year since twenty twenty-two in the AI rout. And activist short sellers have enjoyed a revival as the AI trade unravels.
+MICHAEL: And the FT reports tech investors powered a record year for sports team takeovers, with sixty-two billion dollars of deals led by the Lakers and Seahawks, as the super-rich seek assets immune to AI disruption.
+EMMA: An interesting definition of AI-proof assets. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. To close the year, I want to focus on tariffs and relocation. The South China Morning Post reports Chinese exporters face a choice, relocate or lose out, as India puts tariffs on phone cases.
+EMMA: A small product, but a big lesson.
+MICHAEL: Exactly. Tariffs are forcing manufacturers to rethink where they produce. And today's copper tariff is a similar test for anyone whose supply chains run through tariffed materials. Fortune also reports Chinese electric vehicles could give Americans cheaper cars, and Detroit an extinction-level event.
+EMMA: Strong words.
+MICHAEL: They are, and it's an opinion about autos. But the theme is clear: low-cost Chinese manufacturing puts pressure on established manufacturers, and tariffs are the main defence. That defence also raises costs for buyers of tariffed inputs.
+EMMA: So what's the question for Carrier?
+MICHAEL: Does the twenty twenty-seven plan model where Carrier would shift production if tariffs widen further? For example, if copper tariffs rise, or new tariffs hit components from particular countries, what's the response? Relocating production takes years and capital, so the thinking needs to start early.
+EMMA: And treasury's role?
+MICHAEL: Funding any relocation, managing the currency exposures in new locations, and making sure the cash flows during a transition are covered. When production moves, there's often a period of double running, with old and new sites both operating, which ties up cash.
+EMMA: That's an important point. The transition costs are often underestimated.
+MICHAEL: Right. And the FT has its predictions for the world in twenty twenty-seven, from a possible Trump impeachment to whether Manchester City will be relegated. And it looks at the UK stock market's biggest winners and losers of twenty twenty-six, where picks-and-shovels suppliers to AI companies shone, along with oil and gas champions. Before the checklist, Emma, what are your treasury resolutions for twenty twenty-seven?
+EMMA: Four. First, know the net floating-rate position at all times, because the Fed may move in bigger steps. Second, review the hedging policy and budget rates early, after a year when the dollar strengthened so much. Third, map tariff exposures across inputs like copper, and plan for relocations if needed. Fourth, keep tightening payment controls as AI-driven fraud grows.
+MICHAEL: And mine would be to plan by segment. Data centres, residential and commercial may all behave differently next year, and one blended forecast can hide that.
+EMMA: Good resolutions. Let's see how we do. Before the calendar, let's do a final year-end checklist.
+MICHAEL: Go ahead.
+EMMA: First, year-end close. Make sure cash balances and intercompany positions are reconciled as of today, and that the team knows the year-end translation rates will be weaker for the euro and the pound.
+MICHAEL: Second?
+EMMA: Second, January plan. Have the first-week actions agreed: any hedges to put on, any funding decisions, and the review of the fixed-floating mix in light of the Fed minutes.
+MICHAEL: Third?
+EMMA: Third, copper. Confirm with procurement how the fifteen percent tariff affects US costs from January, and whether supplier contracts or hedges offer any protection.
+MICHAEL: And fourth?
+EMMA: Fourth, controls. Teams are thin over New Year. Keep payment approvals tight and verify any change in bank details through a known contact.
+MICHAEL: Good list. And the calendar?
+EMMA: Today's calendar is unavailable, and liquidity is very thin on New Year's Eve. Defer any non-urgent FX to the first trading days of January.
+MICHAEL: Let's close.
+EMMA: Here's a question to take into twenty twenty-seven. With the Fed leaning towards more hikes, some of them bigger, what's our net floating-rate position, and how much would fifty or seventy-five basis points cost or earn us?
+MICHAEL: And I'd add: with a fifteen percent copper tariff starting in January and Washington pushing heat pumps, is our US product and sourcing plan ready for both?
+EMMA: Two good questions to start the new year. That's the last brief of twenty twenty-six. Thanks for listening all year, and have a very happy New Year.
+MICHAEL: Happy New Year, everyone. See you in twenty twenty-seven.
