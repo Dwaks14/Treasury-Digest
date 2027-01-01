@@ -1,0 +1,126 @@
+EMMA: Good morning, and happy New Year. It's Friday the first of January, twenty twenty-seven, and this is your Daily Treasury Brief. Today: oil and Treasury yields jumped as President Trump weighed new strikes on Iran, a fifteen percent US tariff on refined copper has taken effect, and Trump is hitting Canadian cars with a thirty-five percent tariff.
+MICHAEL: Happy New Year, Emma, and to everyone listening. The year starts with geopolitics, tariffs and energy, so plenty for a treasury team to think about.
+EMMA: Let's start with the watchlist. Nothing material today. J-P Morgan appears in a CNBC interview with Jack Caffrey on earnings takeaways from twenty twenty-six, and in a correction notice from its Canadian asset management arm. Neither is news for our relationship. Nothing on Carrier, Trane, Lennox, Johnson Controls, H-S-B-C, B-N-P Paribas, UniCredit or Barclays.
+MICHAEL: Then let's go to rates and FX.
+EMMA: A note first: today's snapshot doesn't include Treasury yields, so we'll rely on the FT's report that yields jumped, without quoting levels.
+MICHAEL: Fair. Dollar money markets: SOFR is at four point two percent and effective Fed funds at four point one four percent. The euro short-term rate is at two point six nine nine percent and SONIA at three point nine eight five six percent.
+EMMA: And currencies?
+MICHAEL: The euro ended twenty twenty-six weak. Euro-dollar is at one point zero five eight five, down one point zero three percent on the week. Cable is at one point two seven zero seven, down zero point five three percent on the week. Euro-sterling is at zero point eight three three.
+EMMA: And the others?
+MICHAEL: The peso is back above twenty. Dollar-peso rose zero point five one percent to twenty point zero three. Dollar-yen is at one hundred and sixty-two point six, and dollar-renminbi at six point six six six five.
+EMMA: Let me pause on the year-end euro level, because it sets the tone for twenty twenty-seven.
+MICHAEL: Go ahead.
+EMMA: The euro closing the year at around one point zero six means European earnings and balance sheets will translate into fewer dollars in the year-end accounts. And if the twenty twenty-seven budget was set at a higher euro rate, it's already behind on day one. So the first job in January is to confirm budget rates and hedge ratios for the euro, sterling and the peso.
+MICHAEL: And the peso back above twenty?
+EMMA: Same logic. If Carrier mainly buys pesos for Mexican costs, a weaker peso helps. If it earns pesos, it hurts. Knowing the net position is the starting point.
+MICHAEL: And Barron's lists the one-month SOFR futures contract for October twenty twenty-seven, which is one place the market prices where SOFR will be later in the year.
+EMMA: Useful for anyone building rate assumptions for the budget. Let's go to the big stories.
+MICHAEL: Before the stories, a New Year question on cash. With SOFR at four point two percent, what should treasury do with surplus dollar cash at the start of the year?
+EMMA: Make sure it's working. The first week of a new year is a good moment to review where cash sits. Balances left in operating accounts over the holidays often earn little. Sweeping surplus into a pool or investing it in short-term instruments at around SOFR is an easy win.
+MICHAEL: And the tenor?
+EMMA: Short, given the Fed's lean towards more hikes. Short tenors let cash reprice upward. If the market starts to price cuts later in the year, that's the moment to think about locking in longer terms.
+MICHAEL: And euro cash?
+EMMA: The euro short-term rate is close to two point seven percent now. Euro surplus should also be swept and invested, not left idle. The gap between dollar and euro rates is still large, but euro cash is earning far more than it was a year ago.
+MICHAEL: Story one is Iran. The FT reports oil and Treasury yields jumped as President Trump weighed new strikes on Iran, with traders fretting over a fresh flare-up in the Middle East. Later, the FT reports Trump said there's nothing imminent on Iran, though oil prices had risen on speculation of fresh strikes.
+EMMA: So a spike, then a partial walk-back.
+MICHAEL: Right. But the risk is clearly back in the market. For Carrier, renewed Gulf tension can push up energy and freight costs, and move rates.
+EMMA: What should treasury do?
+MICHAEL: Keep twenty twenty-seven fuel and freight assumptions cautious, and expect volatile US yields in the first week back. If there's a funding decision coming, like fixing some debt, don't rush it on a day of headline-driven moves.
+EMMA: And the energy link?
+MICHAEL: That's story four, but they're connected. Oil rising on Iran fears and European power at a multi-year high both point to energy costs staying elevated.
+EMMA: Let me add a practical point on headline risk. When markets move on geopolitical headlines, spreads widen and prices jump around. For treasury, that means using limit orders rather than market orders for any FX or rate trades, and avoiding executing large trades in the hour after major headlines.
+MICHAEL: Let's turn the Iran risk into a scenario. If tensions escalate into sustained strikes, what happens to a company like Carrier?
+EMMA: Three channels. Energy: oil and power costs rise, hitting plant margins and logistics. Freight: shipping routes near the Gulf can be disrupted, lengthening lead times and pushing up costs. Rates and currencies: safe-haven flows can strengthen the dollar and move yields sharply.
+MICHAEL: And the treasury response?
+EMMA: Before it happens, know the exposures. How much of the cost base is energy-linked? Which supply routes pass near the Gulf? How much unhedged currency exposure is there? If it happens, the priority is liquidity: make sure the company can absorb higher costs and longer lead times without a cash squeeze.
+MICHAEL: So the stress test is about cash, not just margins.
+EMMA: Exactly. Margins matter for earnings. Cash matters for survival. In a shock, cash comes first.
+MICHAEL: Good discipline. Story two is trade. The FT reports Trump will hit Canadian cars with a thirty-five percent tariff, escalating the trade war. It says the decision drew a rebuke from Canada's Mark Carney and threatens to inflame an affordability crisis.
+EMMA: Cars aren't Carrier's business. Why does it matter?
+MICHAEL: Because trade wars tend to spread. If the US and Canada escalate over cars, other industrial goods could get caught up. If Carrier has cross-border flows with Canada, that's worth checking: what goods move across the border, and how exposed would they be if tariffs widened?
+EMMA: And the Canadian dollar?
+MICHAEL: A trade war usually weakens the currency of the smaller economy. If Carrier has Canadian dollar revenue or costs, it's worth reviewing hedges and keeping Canada in the twenty twenty-seven tariff scenarios.
+EMMA: And the affordability angle?
+MICHAEL: Tariffs raise prices for consumers. If affordability is already strained, higher prices for big purchases could weigh on demand, including for residential HVAC. That's analysis, but it's the consumer side of tariffs.
+EMMA: How would you map cross-border exposure to Canada in practice?
+MICHAEL: Start with trade data. Which products and components cross the US-Canada border, in which direction, and in what volumes? Then look at which tariff categories they fall into. Cars are in the headline today, but the question is whether other industrial categories could follow.
+EMMA: And the currency side?
+MICHAEL: Identify Canadian dollar revenue and costs by entity. If Carrier sells into Canada in Canadian dollars, a weaker Canadian dollar reduces dollar revenue. If it buys Canadian goods in Canadian dollars, a weaker currency helps. The net position tells you whether to hedge and how much.
+EMMA: And the customer side?
+MICHAEL: If tariffs raise prices in Canada, Canadian customers may buy less. That's harder to quantify, but worth discussing with the commercial team.
+EMMA: Story three is copper. The FT reports copper surged after Trump imposed the new tariff, a fifteen percent levy on refined metal imports taking effect from January the first.
+MICHAEL: So it's now in force.
+EMMA: Right. Any US plant buying refined copper now faces higher input costs. We don't know from the input exactly how much copper Carrier buys, but the practical steps are clear.
+MICHAEL: Go on.
+EMMA: First, confirm supplier pass-through terms. Do contracts let suppliers pass the tariff through immediately, with a lag, or not at all? Second, US pricing. If costs rise, can Carrier's US prices follow, and how quickly? Third, hedging. A hedge on global copper prices doesn't cover a US-specific tariff, so hedge accounting and effectiveness may need a look.
+MICHAEL: And the budget?
+EMMA: F-P-and-A should build the tariff into US copper cost assumptions from January. If that wasn't in the budget, the cost line is already higher than planned.
+MICHAEL: And is there a sourcing response?
+EMMA: Over time, possibly. If tariffs make imported refined copper more expensive, suppliers may look at domestic sources or different forms of the metal. But those changes take time. In the short term, it's about contracts and pricing.
+MICHAEL: How should treasury approach the pricing conversation with the commercial team?
+EMMA: With data. Treasury and procurement can estimate how much the copper tariff adds to the cost of each major product line. The commercial team can then judge how much of that can be passed on, and when. The worst outcome is absorbing a cost increase without anyone deciding to.
+MICHAEL: And timing?
+EMMA: Price increases usually need notice to customers and distributors. If the tariff took effect on January the first, any price response should be decided quickly, or the margin hit lasts longer.
+MICHAEL: And competitors?
+EMMA: They face the same tariff if they buy imported refined copper, so the whole market may move. That can make price increases easier to push through. But it depends on each competitor's sourcing, so it's worth watching how others respond.
+MICHAEL: Story four is European energy. Bloomberg reports European power prices are ending the year at their highest since the energy crisis.
+EMMA: That's significant for European manufacturing.
+MICHAEL: It is. Higher electricity costs squeeze European plant margins. But they also strengthen the case for efficient heating and cooling, because customers care more about running costs. So watch both the cost line and demand.
+EMMA: And the FT has a related story on UK heating.
+MICHAEL: Right. The FT reports British households are on track to use just six percent less gas in ten years, which it calls a blow to net zero. It says the forecast raises questions about the government's heating strategy and security of gas supplies.
+EMMA: That suggests the shift away from gas heating in the UK is slower than policy hoped.
+MICHAEL: Exactly. For Carrier, the question cuts both ways. Is the UK and European heat pump forecast too optimistic? Or will slow progress push governments to add more support, which could boost demand later?
+EMMA: And high power prices complicate the heat pump case, because heat pumps run on electricity.
+MICHAEL: Right. The relative cost of gas and electricity matters a lot for heat pump economics. With power at multi-year highs, the running-cost argument for heat pumps may be harder to make in some markets, even if the policy argument stays strong. That's analysis, but it's the tension to watch.
+EMMA: Can treasury do anything about European power costs?
+MICHAEL: Some companies hedge part of their electricity costs or use fixed-price supply contracts. Others invest in on-site generation or efficiency. Treasury's role is usually in the hedging and in funding any efficiency investments.
+EMMA: And with prices at their highest since the energy crisis?
+MICHAEL: Locking in prices at a peak is risky, because prices may fall later. A layered approach, fixing part of next year's usage in stages, reduces the risk of locking in at the worst moment. The same principle as currency hedging.
+EMMA: And the budget?
+MICHAEL: European plants' energy costs should be budgeted cautiously, with a scenario for prices staying high through the winter.
+EMMA: Let's do the quick round on treasury, payments and banking.
+MICHAEL: Go ahead.
+EMMA: Cyber first. Finextra, citing FT research, reports UK cyberattacks hit a record in twenty twenty-six, with two hundred and forty-one material cyber incident reports to the F-C-A in the first eleven months of the year. And the FT reports pay for top cyber security chiefs has surged fifty percent as AI threats mount, with salaries stretching into millions of dollars.
+MICHAEL: When security leaders' pay jumps fifty percent, it tells you how seriously companies take the threat.
+EMMA: Right. For treasury, cyber is now a core operational risk. Payment controls, bank connectivity and incident response all need attention in twenty twenty-seven.
+MICHAEL: With UK cyber incidents at a record, what does a good treasury incident plan look like?
+EMMA: Three parts. First, who to call: each bank's fraud and operations contacts, and the internal escalation chain. Second, how to keep paying: a backup bank or channel for critical payments like payroll, tested in advance. Third, how to stop payments quickly: the process for recalling or blocking payments if something looks wrong.
+MICHAEL: And how often should it be tested?
+EMMA: At least once a year, and whenever a major bank or system changes. A plan that's never been tested usually fails at the worst moment.
+MICHAEL: In banking, Barron's says bank stocks are getting battered, and that's a bad omen for the market in twenty twenty-seven.
+EMMA: Which matters for counterparty monitoring. Bank equity weakness can be an early warning, even if no bank is in trouble today.
+MICHAEL: How would you act on that bank-stock warning in practice?
+EMMA: Start the year with a counterparty review. For each bank: how much cash we hold there, what credit lines it provides, its rating and any recent changes. If any bank's share price has fallen sharply, ask why, and whether its credit spreads have widened too.
+MICHAEL: And if something looks weak?
+EMMA: Reduce deposits at that bank, spread cash across stronger counterparties or money market funds, and make sure credit lines from other banks could cover a gap. None of this needs to be dramatic. It's routine hygiene, done early in the year.
+MICHAEL: In UK finance, the FT reports Sixth Street and Bayview are frontrunners to buy the mortgage and motor finance lender Aldermore from FirstRand. And the FT has a question-and-answer piece on what happens next for people in line for car finance compensation, after the regulator said it won't defend legal challenges to its scheme.
+EMMA: And in Switzerland, the FT reports unemployment among bankers has hit a record high, after the collapse of Credit Suisse and the adoption of AI reshaped the jobs market.
+MICHAEL: AI is changing finance jobs everywhere. And in US markets, the FT reports US stocks posted slim gains in their worst year since twenty twenty-two, as rising rates and worries about AI spending brought a storming rally to a halt.
+EMMA: And the Swiss banker story is a reminder that AI is reshaping finance jobs, treasury included.
+MICHAEL: How so?
+EMMA: Routine tasks like reconciliation, cash positioning and report preparation are increasingly automated. That frees treasury teams to focus on analysis, risk and decisions. The teams that adapt will be more valuable. The ones that don't may find their work shrinking.
+MICHAEL: So invest in skills.
+EMMA: Exactly. Data skills, understanding AI tools and their limits, and judgement. Those are what machines can't replace. Michael, the strategy corner.
+MICHAEL: Thanks, Emma. For the first day of the year, three threads: defence and AI, autonomous transport, and what to stop doing. Start with defence. The FT asks whether AI defence company Helsing, described as a European neo prime, can keep up its altitude, noting it looks expensive even for a maker of intelligent hardware.
+EMMA: Defence is a growth area in Europe.
+MICHAEL: It is, and valuations are stretched. That's relevant for industrial companies because defence competes for engineering talent and manufacturing capacity. And in tech, the FT reports chip start-up Groq is seeking to dismiss a lawsuit over its twenty billion dollar Nvidia licensing deal, arguing the acqui-hire was a windfall outside traditional M-and-A law.
+EMMA: And autonomous transport?
+MICHAEL: The FT reports robotaxis will arrive in London in twenty twenty-seven after the UK missed its twenty twenty-six deadline, with Transport for London guidance paving the way early in the year. Not HVAC, but a sign of how quickly automation is moving into everyday services.
+EMMA: And the management thread?
+MICHAEL: H-B-R has seven things to stop doing in twenty twenty-seven, practices that hinder innovation, agility and growth. It's a nice New Year prompt.
+EMMA: For treasury, what would be on your stop list?
+MICHAEL: Good question. Stop relying on a single forecast number when segments are moving differently. Stop treating tariffs as temporary. And stop assuming rates will fall soon. What about you?
+EMMA: Stop using old budget rates because they make the plan look better. Stop leaving idle cash in local accounts earning nothing, when short-term rates are above four percent in dollars. And stop treating cyber as an IT problem, when it's a payments and treasury problem too.
+MICHAEL: That's a good list to start the year with.
+EMMA: And let me add a New Year treasury agenda, pulling together today's stories.
+MICHAEL: Go ahead.
+EMMA: First, tariffs: copper is now in force, and Canada is escalating. Map the exposures and update supplier and pricing terms. Second, energy: fuel, freight and European power costs are elevated, so budget cautiously. Third, currency: confirm budget rates after a weak year-end for the euro and pound. Fourth, banks: watch counterparty health given the bank-stock sell-off, and keep building cyber resilience.
+MICHAEL: Four themes that will likely define the first quarter.
+EMMA: And one more thing for the first week: make sure the team knows who is back and when. Holiday rotas often leave gaps in the first days of January, just when banks reopen and year-end reconciliations are due.
+MICHAEL: A simple point, but easy to miss. Clear ownership in the first week avoids delays and mistakes.
+EMMA: Let's look at the calendar.
+MICHAEL: Today's calendar is unavailable, and New Year's Day liquidity will be thin. Plan any FX and funding trades for the first full trading days of the year.
+EMMA: Let's close. Here's a question to take into the first week of twenty twenty-seven. With a fifteen percent copper tariff now in force and a thirty-five percent tariff on Canadian cars, which of our cross-border flows and input costs are most exposed if the trade war widens?
+MICHAEL: And I'd add: with European power at its highest since the energy crisis and UK gas use barely falling, is our European heat pump forecast realistic?
+EMMA: Two good questions for the new year. That's the first brief of twenty twenty-seven. Thanks for listening, and have a happy New Year.
+MICHAEL: Happy New Year, everyone.
